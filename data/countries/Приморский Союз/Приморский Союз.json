@@ -1,0 +1,26 @@
+{
+  "name": "Приморский Союз",
+  "name_capital": "Приморск",
+  "areas": [
+    "Приморская область"
+  ],
+  "officials": {
+    "ruler": "Мария Волнова Алексеевна",
+    "ministry_of_finance": "Тимофей Якорев Борисович",
+    "ministry_of_internal_affairs": "Константин Штормов Игоревич",
+    "ministry_of_foreign_affairs": "Диана Маякова Сергеевна",
+    "ministry_of_defence": "Валерий Фрегатов Петрович",
+    "ministry_of_social_policy": "Галина Чайкина Андреевна",
+    "ministry_of_justice": "Семён Лотов Ильич",
+    "prime_minister": "Эльдар Прибоев Рустамович",
+    "head_of_cb": "Вероника Жемчужная Дмитриевна"
+  },
+  "budget": 1100000000,
+  "costs": {},
+  "color": "#3388bb",
+  "falsifications": {
+    "ruler": 1.01,
+    "ruling_party": 1.0
+  },
+  "next_vote": "08:00 21.6.2056"
+}

@@ -1,0 +1,63 @@
+{
+    "name": "Алла Солнцева Петровна",
+    "nickname": null,
+    "year": 40,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -1,
+        "freedom": 3
+    },
+    "money": 34000,
+    "party": "Союз берегов",
+    "characteristics": [
+        "charisma",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 67,
+        "middle-aged": 53,
+        "elderly": 65,
+        "in_power": 65,
+        "poor": 65,
+        "rich": 53
+    },
+    "support": {
+        "media": 58,
+        "oligarchs": 25,
+        "military": 0,
+        "foreign": 43,
+        "religious": 26
+    },
+    "track": 0,
+    "mind": 104,
+    "old_age": 81,
+    "citizenship": [
+        "Приморский Союз"
+    ],
+    "place_of_residence": [
+        "Приморская область, Янтарный"
+    ],
+    "nationality": "приморец",
+    "location": "Приморская область, Янтарный",
+    "political_hour": 80,
+    "reputation": 61,
+    "ambitions": 28,
+    "bio": "Родилась в 2013 году в Янтарном.\nВладелица мастерской по обработке янтаря.\nМэр Янтарного с 2048 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Приморская область, Янтарный": 1.25
+    }
+}

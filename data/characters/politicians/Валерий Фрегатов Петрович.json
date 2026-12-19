@@ -1,0 +1,61 @@
+{
+    "name": "Валерий Фрегатов Петрович",
+    "nickname": null,
+    "year": 66,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 2,
+        "freedom": -2
+    },
+    "money": 58000,
+    "party": null,
+    "characteristics": [
+        "paranoia",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 48,
+        "middle-aged": 51,
+        "elderly": 47,
+        "in_power": 63,
+        "poor": 36,
+        "rich": 59
+    },
+    "support": {
+        "media": 56,
+        "oligarchs": 55,
+        "military": 61,
+        "foreign": 23,
+        "religious": 29
+    },
+    "track": 0,
+    "mind": 100,
+    "old_age": 81,
+    "citizenship": [
+        "Приморский Союз"
+    ],
+    "place_of_residence": [
+        "Приморская область, Приморск"
+    ],
+    "nationality": "приморец",
+    "location": "Приморская область, Приморск",
+    "political_hour": 60,
+    "reputation": 81,
+    "ambitions": 74,
+    "bio": "Родился в 1987 году в Приморске.\nАдмирал, создавший военный флот Союза.\nМинистр обороны с 2042 года, беспартийный.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

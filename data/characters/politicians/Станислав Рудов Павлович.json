@@ -1,0 +1,63 @@
+{
+    "name": "Станислав Рудов Павлович",
+    "nickname": null,
+    "year": 50,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": -4
+    },
+    "money": 74000,
+    "party": "Вреконское единство",
+    "characteristics": [
+        "vindictiveness",
+        "charisma"
+    ],
+    "popularity": {
+        "youth": 49,
+        "middle-aged": 63,
+        "elderly": 85,
+        "in_power": 64,
+        "poor": 33,
+        "rich": 70
+    },
+    "support": {
+        "media": 53,
+        "oligarchs": 40,
+        "military": 35,
+        "foreign": 12,
+        "religious": 27
+    },
+    "track": 0,
+    "mind": 101,
+    "old_age": 78,
+    "citizenship": [
+        "Вреконская Республика"
+    ],
+    "place_of_residence": [
+        "Вреконская область, Великоград"
+    ],
+    "nationality": "врекон",
+    "location": "Вреконская область, Великоград",
+    "political_hour": 50,
+    "reputation": 63,
+    "ambitions": 47,
+    "bio": "Родился в 2003 году в Великограде.\nБывший начальник железорудных карьеров.\nГубернатор Вреконской области с 2043 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Вреконская область, Великоград": 1.17
+    }
+}

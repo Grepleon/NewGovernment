@@ -1,0 +1,63 @@
+{
+    "name": "Екатерина Морозова Михайловна",
+    "nickname": null,
+    "year": 49,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 2,
+        "freedom": 1
+    },
+    "money": 84000,
+    "party": "Наше око - Велико",
+    "characteristics": [
+        "clever",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 57,
+        "middle-aged": 56,
+        "elderly": 46,
+        "in_power": 39,
+        "poor": 49,
+        "rich": 60
+    },
+    "support": {
+        "media": 52,
+        "oligarchs": 29,
+        "military": 13,
+        "foreign": 23,
+        "religious": 33
+    },
+    "track": 0,
+    "mind": 116,
+    "old_age": 77,
+    "citizenship": [
+        "Великая Земля"
+    ],
+    "place_of_residence": [
+        "Восточная область, Востокоград"
+    ],
+    "nationality": "великоземец",
+    "location": "Восточная область, Востокоград",
+    "political_hour": 80,
+    "reputation": 82,
+    "ambitions": 64,
+    "bio": "Родилась в 2004 году в Востокограде.\nЭкономист, много лет работавшая в областном правительстве.\nГубернатор Восточной области с 2045 года, союзница Анны Кошкиной.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Восточная область, Востокоград": 1.09
+    }
+}

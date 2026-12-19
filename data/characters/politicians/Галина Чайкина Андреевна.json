@@ -1,0 +1,61 @@
+{
+    "name": "Галина Чайкина Андреевна",
+    "nickname": null,
+    "year": 58,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -3,
+        "freedom": 3
+    },
+    "money": 82000,
+    "party": "Союз берегов",
+    "characteristics": [
+        "generosity",
+        "poor_health"
+    ],
+    "popularity": {
+        "youth": 70,
+        "middle-aged": 68,
+        "elderly": 46,
+        "in_power": 53,
+        "poor": 71,
+        "rich": 51
+    },
+    "support": {
+        "media": 46,
+        "oligarchs": 24,
+        "military": 12,
+        "foreign": 36,
+        "religious": 8
+    },
+    "track": 6,
+    "mind": 107,
+    "old_age": 70,
+    "citizenship": [
+        "Приморский Союз"
+    ],
+    "place_of_residence": [
+        "Приморская область, Приморск"
+    ],
+    "nationality": "приморец",
+    "location": "Приморская область, Приморск",
+    "political_hour": 60,
+    "reputation": 66,
+    "ambitions": 28,
+    "bio": "Родилась в 1995 году в Приморске.\nОрганизатор рыбацких кооперативов.\nМинистр социальной политики с 2046 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

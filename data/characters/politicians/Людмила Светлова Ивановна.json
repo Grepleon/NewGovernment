@@ -1,0 +1,61 @@
+{
+    "name": "Людмила Светлова Ивановна",
+    "nickname": null,
+    "year": 57,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -5,
+        "freedom": 4
+    },
+    "money": 83000,
+    "party": "Федеральный союз",
+    "characteristics": [
+        "generosity",
+        "poor_health"
+    ],
+    "popularity": {
+        "youth": 68,
+        "middle-aged": 53,
+        "elderly": 28,
+        "in_power": 65,
+        "poor": 72,
+        "rich": 44
+    },
+    "support": {
+        "media": 28,
+        "oligarchs": 31,
+        "military": 0,
+        "foreign": 35,
+        "religious": 4
+    },
+    "track": 9,
+    "mind": 101,
+    "old_age": 74,
+    "citizenship": [
+        "Федеративное Алдоанцкое Государство"
+    ],
+    "place_of_residence": [
+        "Малая республика, Алдостол"
+    ],
+    "nationality": "алдоанец",
+    "location": "Малая республика, Алдостол",
+    "political_hour": 120,
+    "reputation": 78,
+    "ambitions": 18,
+    "bio": "Родилась в 1996 году в Алдостоле.\nБывшая заведующая детской больницей.\nМинистр социальной политики с 2045 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

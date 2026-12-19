@@ -1,0 +1,61 @@
+{
+    "name": "Артём Белозёров Игоревич",
+    "nickname": null,
+    "year": 48,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": 4
+    },
+    "money": 63000,
+    "party": "Федеральный союз",
+    "characteristics": [
+        "clever",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 49,
+        "middle-aged": 66,
+        "elderly": 33,
+        "in_power": 61,
+        "poor": 60,
+        "rich": 42
+    },
+    "support": {
+        "media": 57,
+        "oligarchs": 52,
+        "military": 5,
+        "foreign": 37,
+        "religious": 23
+    },
+    "track": 3,
+    "mind": 121,
+    "old_age": 81,
+    "citizenship": [
+        "Федеративное Алдоанцкое Государство"
+    ],
+    "place_of_residence": [
+        "Малая республика, Алдостол"
+    ],
+    "nationality": "алдоанец",
+    "location": "Малая республика, Алдостол",
+    "political_hour": 50,
+    "reputation": 59,
+    "ambitions": 64,
+    "bio": "Родился в 2005 году в Алдостоле.\nЭкономист, восстанавливавший финансовую систему после войны.\nМинистр финансов с 2045 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

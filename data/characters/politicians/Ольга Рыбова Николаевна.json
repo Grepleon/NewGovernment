@@ -1,0 +1,63 @@
+{
+    "name": "Ольга Рыбова Николаевна",
+    "nickname": null,
+    "year": 52,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -8,
+        "freedom": -6
+    },
+    "money": 24000,
+    "party": "К.О.М.М.У.Н.И.З.М.",
+    "characteristics": [
+        "charisma",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 41,
+        "middle-aged": 54,
+        "elderly": 67,
+        "in_power": 57,
+        "poor": 92,
+        "rich": 32
+    },
+    "support": {
+        "media": 47,
+        "oligarchs": 0,
+        "military": 11,
+        "foreign": 15,
+        "religious": 9
+    },
+    "track": 0,
+    "mind": 106,
+    "old_age": 79,
+    "citizenship": [
+        "Великая Земля"
+    ],
+    "place_of_residence": [
+        "Междуречная область, Подречье"
+    ],
+    "nationality": "чернешец",
+    "location": "Междуречная область, Подречье",
+    "political_hour": 80,
+    "reputation": 61,
+    "ambitions": 15,
+    "bio": "Родилась в 2001 году в Подречье.\nОкончила педагогический институт и до 2031 года преподавала историю.\nОткрыла в Подречье бесплатные столовые для малоимущих, благодаря чему в 2038 году стала мэром.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Междуречная область, Подречье": 1.25
+    }
+}

@@ -1,0 +1,63 @@
+{
+    "name": "Светлана Сиренева Сергеевна",
+    "nickname": null,
+    "year": 50,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -3,
+        "freedom": 6
+    },
+    "money": 30000,
+    "party": "Свободная долина",
+    "characteristics": [
+        "charisma",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 76,
+        "middle-aged": 57,
+        "elderly": 40,
+        "in_power": 67,
+        "poor": 71,
+        "rich": 42
+    },
+    "support": {
+        "media": 54,
+        "oligarchs": 30,
+        "military": 0,
+        "foreign": 43,
+        "religious": 9
+    },
+    "track": 0,
+    "mind": 107,
+    "old_age": 81,
+    "citizenship": [
+        "Рубиновая долина"
+    ],
+    "place_of_residence": [
+        "Рубиновая область, Рубинск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Рубиновая область, Рубинск",
+    "political_hour": 70,
+    "reputation": 64,
+    "ambitions": 51,
+    "bio": "Родилась в 2003 году в Рубинске.\nЖурналистка и общественный деятель.\nС 2044 года мэр Рубинска, главная оппонентка президента внутри страны и критик закрытости власти.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Рубиновая область, Рубинск": 1.16
+    }
+}

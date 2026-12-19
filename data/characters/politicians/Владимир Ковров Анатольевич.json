@@ -1,0 +1,64 @@
+{
+    "name": "Владимир Ковров Анатольевич",
+    "nickname": null,
+    "year": 57,
+    "position": "ruler",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -1,
+        "freedom": 3
+    },
+    "money": 400000,
+    "party": "Рубиновый путь",
+    "characteristics": [
+        "charisma",
+        "clever",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 66,
+        "middle-aged": 80,
+        "elderly": 52,
+        "in_power": 80,
+        "poor": 60,
+        "rich": 49
+    },
+    "support": {
+        "media": 54,
+        "oligarchs": 59,
+        "military": 25,
+        "foreign": 21,
+        "religious": 19
+    },
+    "track": 6,
+    "mind": 117,
+    "old_age": 77,
+    "citizenship": [
+        "Рубиновая долина"
+    ],
+    "place_of_residence": [
+        "Рубиновая область, Рубинск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Рубиновая область, Рубинск",
+    "political_hour": 70,
+    "reputation": 87,
+    "ambitions": 41,
+    "bio": "Родился в 1996 году в Рубинске.\nБывший директор рубиновых копей, вошедший в политику после войны 2034 года.\nПрезидент Рубиновой долины с 2041 года, ведёт осторожную политику между Великой Землёй и Алдостолом.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Рубиновая область, Рубинск": 1.08
+    }
+}

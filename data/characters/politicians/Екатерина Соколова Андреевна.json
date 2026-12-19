@@ -1,0 +1,64 @@
+{
+    "name": "Екатерина Соколова Андреевна",
+    "nickname": null,
+    "year": 50,
+    "position": "ruler",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -3,
+        "freedom": 5
+    },
+    "money": 288000,
+    "party": "Федеральный союз",
+    "characteristics": [
+        "charisma",
+        "caution",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 86,
+        "middle-aged": 59,
+        "elderly": 43,
+        "in_power": 63,
+        "poor": 69,
+        "rich": 47
+    },
+    "support": {
+        "media": 50,
+        "oligarchs": 27,
+        "military": 20,
+        "foreign": 32,
+        "religious": 21
+    },
+    "track": 2,
+    "mind": 118,
+    "old_age": 78,
+    "citizenship": [
+        "Федеративное Алдоанцкое Государство"
+    ],
+    "place_of_residence": [
+        "Малая республика, Алдостол"
+    ],
+    "nationality": "алдоанец",
+    "location": "Малая республика, Алдостол",
+    "political_hour": 160,
+    "reputation": 82,
+    "ambitions": 45,
+    "bio": "Родилась в 2003 году в Алдостоле.\nИсторик по образованию, ставшая символом послевоенного возрождения Алдостола.\nПрезидент Федерации с 2044 года, балансирует между республиками.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Малая республика, Алдостол": 1.15
+    }
+}

@@ -1,0 +1,62 @@
+{
+    "name": "Юрий Ратников Борисович",
+    "nickname": null,
+    "year": 56,
+    "position": "deputy",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 3,
+        "freedom": -4
+    },
+    "money": 26000,
+    "party": "Алдоанцкое возрождение",
+    "characteristics": [
+        "vindictiveness",
+        "charisma",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 47,
+        "middle-aged": 65,
+        "elderly": 62,
+        "in_power": 48,
+        "poor": 38,
+        "rich": 59
+    },
+    "support": {
+        "media": 51,
+        "oligarchs": 50,
+        "military": 38,
+        "foreign": 15,
+        "religious": 32
+    },
+    "track": 6,
+    "mind": 101,
+    "old_age": 80,
+    "citizenship": [
+        "Федеративное Алдоанцкое Государство"
+    ],
+    "place_of_residence": [
+        "Малая республика, Алдостол"
+    ],
+    "nationality": "алдоанец",
+    "location": "Малая республика, Алдостол",
+    "political_hour": 120,
+    "reputation": 77,
+    "ambitions": 80,
+    "bio": "Родился в 1997 году в Алдостоле.\nБывший офицер и лидер оппозиционной партии Алдоанцкое возрождение.\nТребует вернуть алдоанцам земли, потерянные в войне 2034 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

@@ -1,0 +1,63 @@
+{
+    "name": "Николай Океанов Семенович",
+    "nickname": null,
+    "year": 64,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -4,
+        "freedom": 1
+    },
+    "money": 77000,
+    "party": "Величие",
+    "characteristics": [
+        "caution",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 65,
+        "middle-aged": 70,
+        "elderly": 63,
+        "in_power": 43,
+        "poor": 68,
+        "rich": 39
+    },
+    "support": {
+        "media": 33,
+        "oligarchs": 14,
+        "military": 3,
+        "foreign": 24,
+        "religious": 12
+    },
+    "track": 0,
+    "mind": 102,
+    "old_age": 82,
+    "citizenship": [
+        "Великая Земля"
+    ],
+    "place_of_residence": [
+        "Междуречная область, Междуречье"
+    ],
+    "nationality": "чернешец",
+    "location": "Междуречная область, Междуречье",
+    "political_hour": 120,
+    "reputation": 77,
+    "ambitions": 42,
+    "bio": "Родился в 1989 году в Подречье.\nБывший капитан речного флота.\nГубернатор Междуречной области с 2033 года, добился для региона самой широкой автономии в стране.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Междуречная область, Междуречье": 1.18
+    }
+}

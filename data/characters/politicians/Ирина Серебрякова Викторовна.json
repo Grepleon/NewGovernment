@@ -1,0 +1,61 @@
+{
+    "name": "Ирина Серебрякова Викторовна",
+    "nickname": null,
+    "year": 47,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 3,
+        "freedom": -2
+    },
+    "money": 54000,
+    "party": "Вреконское единство",
+    "characteristics": [
+        "clever",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 49,
+        "middle-aged": 54,
+        "elderly": 50,
+        "in_power": 46,
+        "poor": 35,
+        "rich": 47
+    },
+    "support": {
+        "media": 45,
+        "oligarchs": 56,
+        "military": 31,
+        "foreign": 18,
+        "religious": 32
+    },
+    "track": 0,
+    "mind": 117,
+    "old_age": 79,
+    "citizenship": [
+        "Вреконская Республика"
+    ],
+    "place_of_residence": [
+        "Вреконская область, Великоград"
+    ],
+    "nationality": "врекон",
+    "location": "Вреконская область, Великоград",
+    "political_hour": 160,
+    "reputation": 90,
+    "ambitions": 44,
+    "bio": "Родилась в 2006 году в Великограде.\nФинансист горнодобывающих компаний.\nМинистр финансов с 2043 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

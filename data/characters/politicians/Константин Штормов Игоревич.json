@@ -1,0 +1,61 @@
+{
+    "name": "Константин Штормов Игоревич",
+    "nickname": null,
+    "year": 49,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": 0
+    },
+    "money": 49000,
+    "party": "Союз берегов",
+    "characteristics": [
+        "caution",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 49,
+        "middle-aged": 67,
+        "elderly": 61,
+        "in_power": 45,
+        "poor": 56,
+        "rich": 59
+    },
+    "support": {
+        "media": 58,
+        "oligarchs": 68,
+        "military": 29,
+        "foreign": 18,
+        "religious": 27
+    },
+    "track": 0,
+    "mind": 104,
+    "old_age": 81,
+    "citizenship": [
+        "Приморский Союз"
+    ],
+    "place_of_residence": [
+        "Приморская область, Приморск"
+    ],
+    "nationality": "приморец",
+    "location": "Приморская область, Приморск",
+    "political_hour": 60,
+    "reputation": 67,
+    "ambitions": 55,
+    "bio": "Родился в 2004 году в Приморске.\nНачальник береговой охраны, затем глава полиции.\nМинистр внутренних дел с 2047 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

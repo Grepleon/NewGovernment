@@ -1,0 +1,61 @@
+{
+    "name": "Евгений Обломов Александрович",
+    "nickname": null,
+    "year": 56,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": 2
+    },
+    "money": 77000,
+    "party": null,
+    "characteristics": [
+        "lawyer",
+        "poor_health"
+    ],
+    "popularity": {
+        "youth": 55,
+        "middle-aged": 41,
+        "elderly": 58,
+        "in_power": 51,
+        "poor": 42,
+        "rich": 46
+    },
+    "support": {
+        "media": 53,
+        "oligarchs": 59,
+        "military": 10,
+        "foreign": 37,
+        "religious": 23
+    },
+    "track": 0,
+    "mind": 106,
+    "old_age": 70,
+    "citizenship": [
+        "Рубиновая долина"
+    ],
+    "place_of_residence": [
+        "Рубиновая область, Рубинск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Рубиновая область, Рубинск",
+    "political_hour": 120,
+    "reputation": 59,
+    "ambitions": 42,
+    "bio": "Родился в 1997 году в Рубинске.\nОпытный судья, известный медлительностью и осторожностью в решениях.\nМинистр юстиции с 2044 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

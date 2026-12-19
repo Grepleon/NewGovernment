@@ -1,0 +1,61 @@
+{
+    "name": "Олег Ветров Анатольевич",
+    "nickname": null,
+    "year": 52,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 3,
+        "freedom": -3
+    },
+    "money": 105000,
+    "party": "Вреконское единство",
+    "characteristics": [
+        "clever",
+        "charisma"
+    ],
+    "popularity": {
+        "youth": 68,
+        "middle-aged": 68,
+        "elderly": 64,
+        "in_power": 57,
+        "poor": 45,
+        "rich": 76
+    },
+    "support": {
+        "media": 55,
+        "oligarchs": 54,
+        "military": 26,
+        "foreign": 24,
+        "religious": 40
+    },
+    "track": 0,
+    "mind": 115,
+    "old_age": 78,
+    "citizenship": [
+        "Вреконская Республика"
+    ],
+    "place_of_residence": [
+        "Вреконская область, Великоград"
+    ],
+    "nationality": "врекон",
+    "location": "Вреконская область, Великоград",
+    "political_hour": 50,
+    "reputation": 84,
+    "ambitions": 58,
+    "bio": "Родился в 2001 году в Великограде.\nБывший директор металлургического комбината.\nПремьер-министр с 2042 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

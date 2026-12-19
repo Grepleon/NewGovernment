@@ -2,23 +2,22 @@
   "name": "Федеративное Алдоанцкое Государство",
   "name_capital": "Алдостол",
   "areas": [
-    "Малая республика"
+    "Малая республика",
+    "Северная республика"
   ],
-  "officials":{
+  "officials": {
     "ruler": "Екатерина Соколова Андреевна",
-    "ministry_of_finance": "",
-    "ministry_of_internal_affairs": "",
-    "ministry_of_foreign_affairs": "",
-    "ministry_of_defence": "",
-    "ministry_of_social_policy": "",
-    "ministry_of_justice": "",
-    "prime_minister": "",
-    "head_of_cb": ""
+    "ministry_of_finance": "Артём Белозёров Игоревич",
+    "ministry_of_internal_affairs": "Павел Стужев Андреевич",
+    "ministry_of_foreign_affairs": "Наталья Заречная Олеговна",
+    "ministry_of_defence": "Георгий Бронев Павлович",
+    "ministry_of_social_policy": "Людмила Светлова Ивановна",
+    "ministry_of_justice": "Игорь Правдин Леонидович",
+    "prime_minister": "Максим Рябинин Витальевич",
+    "head_of_cb": "Алла Золотарёва Дмитриевна"
   },
   "budget": 1400000000,
-  "costs": {
-
-  },
+  "costs": {},
   "color": "#bb6655",
   "falsifications": {
     "ruler": 1.03,

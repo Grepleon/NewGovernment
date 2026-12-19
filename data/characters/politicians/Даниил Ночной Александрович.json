@@ -1,0 +1,63 @@
+{
+    "name": "Даниил Ночной Александрович",
+    "nickname": null,
+    "year": 46,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": -6
+    },
+    "money": 19000,
+    "party": "Единство",
+    "characteristics": [
+        "caution",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 50,
+        "middle-aged": 45,
+        "elderly": 66,
+        "in_power": 47,
+        "poor": 27,
+        "rich": 72
+    },
+    "support": {
+        "media": 27,
+        "oligarchs": 64,
+        "military": 32,
+        "foreign": 15,
+        "religious": 27
+    },
+    "track": 1,
+    "mind": 113,
+    "old_age": 78,
+    "citizenship": [
+        "Великая Земля"
+    ],
+    "place_of_residence": [
+        "Алдоанцкая область, Алдоанцк"
+    ],
+    "nationality": "алдоанец",
+    "location": "Алдоанцкая область, Алдоанцк",
+    "political_hour": 50,
+    "reputation": 89,
+    "ambitions": 32,
+    "bio": "Родился в 2007 году в Алдоанцке.\nРаботал инженером на угольных шахтах.\nВо время войны 2034 года помогал эвакуировать жителей, а после присоединения к Великой Земле одним из первых признал новую власть.\nС 2041 года мэр Алдоанцка.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Алдоанцкая область, Алдоанцк": 1.32
+    }
+}

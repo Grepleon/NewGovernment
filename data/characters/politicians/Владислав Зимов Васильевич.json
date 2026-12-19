@@ -1,0 +1,63 @@
+{
+    "name": "Владислав Зимов Васильевич",
+    "nickname": null,
+    "year": 42,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 6,
+        "freedom": -2
+    },
+    "money": 49000,
+    "party": "Единство",
+    "characteristics": [
+        "clever",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 55,
+        "middle-aged": 53,
+        "elderly": 64,
+        "in_power": 42,
+        "poor": 33,
+        "rich": 71
+    },
+    "support": {
+        "media": 34,
+        "oligarchs": 68,
+        "military": 28,
+        "foreign": 19,
+        "religious": 43
+    },
+    "track": 0,
+    "mind": 119,
+    "old_age": 79,
+    "citizenship": [
+        "Великая Земля"
+    ],
+    "place_of_residence": [
+        "Техноградская область, Инноград"
+    ],
+    "nationality": "великоземец",
+    "location": "Техноградская область, Инноград",
+    "political_hour": 70,
+    "reputation": 71,
+    "ambitions": 24,
+    "bio": "Родился в 2011 году в Иннограде.\nОснователь нескольких технологических компаний.\nС 2041 года работал в администрации Иннограда, а в 2046 году стал мэром, сделав ставку на науку и высокие технологии.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Техноградская область, Инноград": 1.33
+    }
+}

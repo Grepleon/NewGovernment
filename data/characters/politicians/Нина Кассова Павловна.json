@@ -1,0 +1,61 @@
+{
+    "name": "Нина Кассова Павловна",
+    "nickname": null,
+    "year": 59,
+    "position": "head_cb",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": -2
+    },
+    "money": 74000,
+    "party": null,
+    "characteristics": [
+        "erudition",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 37,
+        "middle-aged": 41,
+        "elderly": 56,
+        "in_power": 69,
+        "poor": 39,
+        "rich": 63
+    },
+    "support": {
+        "media": 54,
+        "oligarchs": 55,
+        "military": 32,
+        "foreign": 14,
+        "religious": 29
+    },
+    "track": 7,
+    "mind": 113,
+    "old_age": 78,
+    "citizenship": [
+        "Вреконская Республика"
+    ],
+    "place_of_residence": [
+        "Вреконская область, Великоград"
+    ],
+    "nationality": "врекон",
+    "location": "Вреконская область, Великоград",
+    "political_hour": 80,
+    "reputation": 83,
+    "ambitions": 18,
+    "bio": "Родилась в 1994 году в Великограде.\nБанкир, создавший вреконскую финансовую систему.\nГлава Центробанка с 2038 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

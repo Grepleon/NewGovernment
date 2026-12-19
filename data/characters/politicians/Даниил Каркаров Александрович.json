@@ -1,0 +1,63 @@
+{
+    "name": "Даниил Каркаров Александрович",
+    "nickname": null,
+    "year": 37,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -5,
+        "freedom": 5
+    },
+    "money": 23000,
+    "party": null,
+    "characteristics": [
+        "generosity",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 62,
+        "middle-aged": 68,
+        "elderly": 26,
+        "in_power": 54,
+        "poor": 83,
+        "rich": 41
+    },
+    "support": {
+        "media": 49,
+        "oligarchs": 3,
+        "military": 0,
+        "foreign": 34,
+        "religious": 7
+    },
+    "track": 1,
+    "mind": 100,
+    "old_age": 78,
+    "citizenship": [
+        "Федеративное Алдоанцкое Государство"
+    ],
+    "place_of_residence": [
+        "Северная республика, Светлый"
+    ],
+    "nationality": "алдоанец",
+    "location": "Северная республика, Светлый",
+    "political_hour": 160,
+    "reputation": 70,
+    "ambitions": 43,
+    "bio": "Родился в 2016 году в Светлом.\nБывший геолог, добывавший драгоценные камни в окрестностях города.\nСамый молодой мэр севера, избран в 2048 году.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Северная республика, Светлый": 1.35
+    }
+}

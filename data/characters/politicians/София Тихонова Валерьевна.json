@@ -1,0 +1,63 @@
+{
+    "name": "София Тихонова Валерьевна",
+    "nickname": null,
+    "year": 39,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": -5
+    },
+    "money": 47000,
+    "party": "Вреконское единство",
+    "characteristics": [
+        "clever",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 50,
+        "middle-aged": 49,
+        "elderly": 71,
+        "in_power": 44,
+        "poor": 42,
+        "rich": 58
+    },
+    "support": {
+        "media": 57,
+        "oligarchs": 40,
+        "military": 34,
+        "foreign": 10,
+        "religious": 34
+    },
+    "track": 0,
+    "mind": 111,
+    "old_age": 79,
+    "citizenship": [
+        "Вреконская Республика"
+    ],
+    "place_of_residence": [
+        "Вреконская область, Великоград"
+    ],
+    "nationality": "врекон",
+    "location": "Вреконская область, Великоград",
+    "political_hour": 70,
+    "reputation": 73,
+    "ambitions": 30,
+    "bio": "Родилась в 2014 году в Великограде.\nОкончила горный институт и занималась разработкой редкоземельных месторождений.\nВыступает за сохранение вреконской культуры.\nМэр Великограда с 2046 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Вреконская область, Великоград": 1.31
+    }
+}

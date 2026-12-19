@@ -1,0 +1,63 @@
+{
+    "name": "Сергей Серов Сергеевич",
+    "nickname": null,
+    "year": 58,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 5,
+        "freedom": -5
+    },
+    "money": 69000,
+    "party": "Единство",
+    "characteristics": [
+        "caution",
+        "vindictiveness"
+    ],
+    "popularity": {
+        "youth": 31,
+        "middle-aged": 69,
+        "elderly": 54,
+        "in_power": 48,
+        "poor": 33,
+        "rich": 63
+    },
+    "support": {
+        "media": 32,
+        "oligarchs": 52,
+        "military": 42,
+        "foreign": 6,
+        "religious": 30
+    },
+    "track": 8,
+    "mind": 105,
+    "old_age": 77,
+    "citizenship": [
+        "Великая Земля"
+    ],
+    "place_of_residence": [
+        "Техноградская область, Техноград"
+    ],
+    "nationality": "великоземец",
+    "location": "Техноградская область, Техноград",
+    "political_hour": 160,
+    "reputation": 66,
+    "ambitions": 16,
+    "bio": "Родился в 1995 году в Технограде.\nНачинал в министерстве внутренних дел, затем возглавил областную администрацию.\nГубернатор Техноградской области с 2040 года, лоялен Бабочкину.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Техноградская область, Техноград": 1.15
+    }
+}

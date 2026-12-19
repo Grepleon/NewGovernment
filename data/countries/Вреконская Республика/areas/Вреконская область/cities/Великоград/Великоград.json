@@ -3,7 +3,7 @@
     "mayor": "София Тихонова Валерьевна",
     "population": 500,
     "budget": 3700000,
-    "is_capital": false,
+    "is_capital": true,
     "is_regional_capital": true,
     "location": {
         "x": 720,

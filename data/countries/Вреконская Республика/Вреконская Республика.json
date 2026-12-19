@@ -1,0 +1,26 @@
+{
+  "name": "Вреконская Республика",
+  "name_capital": "Великоград",
+  "areas": [
+    "Вреконская область"
+  ],
+  "officials": {
+    "ruler": "Леонид Кремнев Аркадьевич",
+    "ministry_of_finance": "Ирина Серебрякова Викторовна",
+    "ministry_of_internal_affairs": "Роман Железнов Дмитриевич",
+    "ministry_of_foreign_affairs": "Артур Вестов Эдуардович",
+    "ministry_of_defence": "Генрих Стальнов Олегович",
+    "ministry_of_social_policy": "Вера Тихомирова Сергеевна",
+    "ministry_of_justice": "Борис Судаков Михайлович",
+    "prime_minister": "Олег Ветров Анатольевич",
+    "head_of_cb": "Нина Кассова Павловна"
+  },
+  "budget": 900000000,
+  "costs": {},
+  "color": "#ddcc55",
+  "falsifications": {
+    "ruler": 1.15,
+    "ruling_party": 1.1
+  },
+  "next_vote": "07:00 14.11.2055"
+}

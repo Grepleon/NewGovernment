@@ -1,0 +1,61 @@
+{
+    "name": "Семён Лотов Ильич",
+    "nickname": null,
+    "year": 53,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": 3
+    },
+    "money": 86000,
+    "party": "Союз берегов",
+    "characteristics": [
+        "lawyer",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 45,
+        "middle-aged": 62,
+        "elderly": 35,
+        "in_power": 58,
+        "poor": 61,
+        "rich": 43
+    },
+    "support": {
+        "media": 28,
+        "oligarchs": 53,
+        "military": 12,
+        "foreign": 35,
+        "religious": 8
+    },
+    "track": 0,
+    "mind": 101,
+    "old_age": 80,
+    "citizenship": [
+        "Приморский Союз"
+    ],
+    "place_of_residence": [
+        "Приморская область, Приморск"
+    ],
+    "nationality": "приморец",
+    "location": "Приморская область, Приморск",
+    "political_hour": 60,
+    "reputation": 88,
+    "ambitions": 65,
+    "bio": "Родился в 2000 году в Приморске.\nСпециалист по морскому праву.\nМинистр юстиции с 2046 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

@@ -1,0 +1,74 @@
+{
+    "name": "Приморск",
+    "mayor": "Лев Гаванин Андреевич",
+    "population": 900,
+    "budget": 9800000,
+    "is_capital": true,
+    "is_regional_capital": true,
+    "location": {
+        "x": 650,
+        "y": 290
+    },
+    "infrastructure": {},
+    "nations": {
+        "Приморцы": 0.8,
+        "Великоземцы": 0.1,
+        "Чернешцы": 0.1
+    },
+    "products": 1050000,
+    "geography": {
+        "height": 0,
+        "forests": 0.15,
+        "average_temperature": 16,
+        "purity": 0.85,
+        "resources": {
+            "oil": {
+                "explored": {
+                    "quantity": 1500,
+                    "quality": 0.9
+                },
+                "unexplored": {
+                    "quantity": 5000,
+                    "quality": 0.9
+                },
+                "extracted": {
+                    "quantity": 200,
+                    "quality": 0.9
+                }
+            },
+            "natural_gas": {
+                "explored": {
+                    "quantity": 800,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 2500,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 100,
+                    "quality": 1
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 3000
+                },
+                "extracted": {
+                    "quantity": 500
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 4500
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 1,
+        "freedom": 4
+    },
+    "autonomy": 25,
+    "": ""
+}

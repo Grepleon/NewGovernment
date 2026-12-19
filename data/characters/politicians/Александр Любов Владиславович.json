@@ -1,0 +1,64 @@
+{
+    "name": "Александр Любов Владиславович",
+    "nickname": null,
+    "year": 58,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -4,
+        "freedom": 0
+    },
+    "money": 46000,
+    "party": "Величие",
+    "characteristics": [
+        "caution",
+        "erudition",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 58,
+        "middle-aged": 54,
+        "elderly": 37,
+        "in_power": 56,
+        "poor": 80,
+        "rich": 48
+    },
+    "support": {
+        "media": 32,
+        "oligarchs": 10,
+        "military": 10,
+        "foreign": 15,
+        "religious": 15
+    },
+    "track": 0,
+    "mind": 107,
+    "old_age": 77,
+    "citizenship": [
+        "Великая Земля"
+    ],
+    "place_of_residence": [
+        "Междуречная область, Междуречье"
+    ],
+    "nationality": "великоземец",
+    "location": "Междуречная область, Междуречье",
+    "political_hour": 120,
+    "reputation": 77,
+    "ambitions": 58,
+    "bio": "Родился в 1995 году в Междуречье.\nБывший директор угольного разреза.\nС 2037 года мэр Междуречья, сохраняющий баланс между угольной промышленностью и социальными программами.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Междуречная область, Междуречье": 1.21
+    }
+}

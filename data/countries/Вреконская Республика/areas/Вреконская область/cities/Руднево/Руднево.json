@@ -1,0 +1,94 @@
+{
+    "name": "Руднево",
+    "mayor": "Артём Шахтёров Васильевич",
+    "population": 250,
+    "budget": 1900000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 750,
+        "y": 95
+    },
+    "infrastructure": {},
+    "nations": {
+        "Вреконы": 0.8,
+        "Алдоанцы": 0.1,
+        "Великоземцы": 0.1
+    },
+    "products": 190000,
+    "geography": {
+        "height": 140,
+        "forests": 0.3,
+        "average_temperature": -2,
+        "purity": 0.85,
+        "resources": {
+            "iron": {
+                "explored": {
+                    "quantity": 800,
+                    "quality": 0.6,
+                    "open-pit_extraction": 0.9
+                },
+                "unexplored": {
+                    "quantity": 2000,
+                    "quality": 0.6,
+                    "open-pit_extraction": 0.9
+                },
+                "extracted": {
+                    "quantity": 100,
+                    "quality": 0.6
+                }
+            },
+            "rare_earths": {
+                "explored": {
+                    "quantity": 600,
+                    "quality": 0.55,
+                    "open-pit_extraction": 1
+                },
+                "unexplored": {
+                    "quantity": 2500,
+                    "quality": 0.55,
+                    "open-pit_extraction": 1
+                },
+                "extracted": {
+                    "quantity": 60,
+                    "quality": 0.55
+                }
+            },
+            "gold": {
+                "explored": {
+                    "quantity": 100,
+                    "quality": 0.2,
+                    "open-pit_extraction": 0.95
+                },
+                "unexplored": {
+                    "quantity": 800,
+                    "quality": 0.2,
+                    "open-pit_extraction": 0.95
+                },
+                "extracted": {
+                    "quantity": 5,
+                    "quality": 0.2
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 20000
+                },
+                "extracted": {
+                    "quantity": 3000
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 1500
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 4,
+        "freedom": -5
+    },
+    "autonomy": 25,
+    "": ""
+}

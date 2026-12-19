@@ -1,0 +1,63 @@
+{
+    "name": "Артём Шахтёров Васильевич",
+    "nickname": null,
+    "year": 45,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": -5
+    },
+    "money": 17000,
+    "party": "Вреконское единство",
+    "characteristics": [
+        "good_health",
+        "stupid"
+    ],
+    "popularity": {
+        "youth": 25,
+        "middle-aged": 51,
+        "elderly": 61,
+        "in_power": 50,
+        "poor": 39,
+        "rich": 69
+    },
+    "support": {
+        "media": 31,
+        "oligarchs": 51,
+        "military": 37,
+        "foreign": 11,
+        "religious": 27
+    },
+    "track": 0,
+    "mind": 93,
+    "old_age": 79,
+    "citizenship": [
+        "Вреконская Республика"
+    ],
+    "place_of_residence": [
+        "Вреконская область, Руднево"
+    ],
+    "nationality": "врекон",
+    "location": "Вреконская область, Руднево",
+    "political_hour": 120,
+    "reputation": 58,
+    "ambitions": 20,
+    "bio": "Родился в 2008 году в Рудневе.\nБывший бригадир горняков.\nС 2047 года мэр Руднева, любим рабочими, но слаб в управлении бюджетом.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Вреконская область, Руднево": 1.2
+    }
+}

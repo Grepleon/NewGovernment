@@ -1,0 +1,63 @@
+{
+    "name": "Иван Змеев Григорьевич",
+    "nickname": null,
+    "year": 67,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 3,
+        "freedom": -4
+    },
+    "money": 28000,
+    "party": null,
+    "characteristics": [
+        "good_health",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 47,
+        "middle-aged": 40,
+        "elderly": 58,
+        "in_power": 57,
+        "poor": 47,
+        "rich": 67
+    },
+    "support": {
+        "media": 56,
+        "oligarchs": 55,
+        "military": 30,
+        "foreign": 13,
+        "religious": 26
+    },
+    "track": 0,
+    "mind": 101,
+    "old_age": 82,
+    "citizenship": [
+        "Великая Земля"
+    ],
+    "place_of_residence": [
+        "Техноградская область, Святолюб"
+    ],
+    "nationality": "великоземец",
+    "location": "Техноградская область, Святолюб",
+    "political_hour": 120,
+    "reputation": 67,
+    "ambitions": 29,
+    "bio": "Родился в 1986 году в Святолюбе.\nЛесничий, ставший главой маленького лесного города.\nС 2030 года мэр Святолюба, пользуется уважением старшего поколения.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Техноградская область, Святолюб": 1.2
+    }
+}

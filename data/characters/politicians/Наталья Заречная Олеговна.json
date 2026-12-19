@@ -1,0 +1,61 @@
+{
+    "name": "Наталья Заречная Олеговна",
+    "nickname": null,
+    "year": 46,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -2,
+        "freedom": 6
+    },
+    "money": 49000,
+    "party": "Федеральный союз",
+    "characteristics": [
+        "charisma",
+        "lisp_speech"
+    ],
+    "popularity": {
+        "youth": 83,
+        "middle-aged": 57,
+        "elderly": 38,
+        "in_power": 64,
+        "poor": 61,
+        "rich": 49
+    },
+    "support": {
+        "media": 70,
+        "oligarchs": 46,
+        "military": 5,
+        "foreign": 40,
+        "religious": 22
+    },
+    "track": 0,
+    "mind": 101,
+    "old_age": 79,
+    "citizenship": [
+        "Федеративное Алдоанцкое Государство"
+    ],
+    "place_of_residence": [
+        "Малая республика, Алдостол"
+    ],
+    "nationality": "алдоанец",
+    "location": "Малая республика, Алдостол",
+    "political_hour": 120,
+    "reputation": 63,
+    "ambitions": 62,
+    "bio": "Родилась в 2007 году в Северограде.\nДипломат, добившаяся международного признания Федерации.\nМинистр иностранных дел с 2046 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

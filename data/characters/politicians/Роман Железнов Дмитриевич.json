@@ -1,0 +1,61 @@
+{
+    "name": "Роман Железнов Дмитриевич",
+    "nickname": null,
+    "year": 54,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 5,
+        "freedom": -5
+    },
+    "money": 47000,
+    "party": "Вреконское единство",
+    "characteristics": [
+        "vindictiveness",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 32,
+        "middle-aged": 60,
+        "elderly": 54,
+        "in_power": 44,
+        "poor": 26,
+        "rich": 57
+    },
+    "support": {
+        "media": 63,
+        "oligarchs": 83,
+        "military": 48,
+        "foreign": 19,
+        "religious": 25
+    },
+    "track": 6,
+    "mind": 107,
+    "old_age": 84,
+    "citizenship": [
+        "Вреконская Республика"
+    ],
+    "place_of_residence": [
+        "Вреконская область, Великоград"
+    ],
+    "nationality": "врекон",
+    "location": "Вреконская область, Великоград",
+    "political_hour": 120,
+    "reputation": 47,
+    "ambitions": 51,
+    "bio": "Родился в 1999 году в Великограде.\nБывший начальник охраны рудников.\nМинистр внутренних дел с 2040 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

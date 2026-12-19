@@ -1,0 +1,61 @@
+{
+    "name": "Федор Храбров Владимирович",
+    "nickname": null,
+    "year": 58,
+    "position": "deputy",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -8,
+        "freedom": -8
+    },
+    "money": 55000,
+    "party": "К.О.М.М.У.Н.И.З.М.",
+    "characteristics": [
+        "erudition",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 30,
+        "middle-aged": 64,
+        "elderly": 61,
+        "in_power": 24,
+        "poor": 83,
+        "rich": 16
+    },
+    "support": {
+        "media": 19,
+        "oligarchs": 16,
+        "military": 23,
+        "foreign": 2,
+        "religious": 9
+    },
+    "track": 2,
+    "mind": 113,
+    "old_age": 77,
+    "citizenship": [
+        "Великая Земля"
+    ],
+    "place_of_residence": [
+        "Междуречная область, Междуречье"
+    ],
+    "nationality": "чернешец",
+    "location": "Междуречная область, Междуречье",
+    "political_hour": 50,
+    "reputation": 84,
+    "ambitions": 64,
+    "bio": "Родился в 1995 году в Междуречье.\nОснователь и председатель партии К.О.М.М.У.Н.И.З.М., теоретик движения.\nУступает в популярности Карлу Маркову, из-за чего между ними растёт напряжение.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

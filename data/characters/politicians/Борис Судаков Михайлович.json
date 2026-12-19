@@ -1,0 +1,61 @@
+{
+    "name": "Борис Судаков Михайлович",
+    "nickname": null,
+    "year": 57,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 3,
+        "freedom": -3
+    },
+    "money": 45000,
+    "party": null,
+    "characteristics": [
+        "lawyer",
+        "poor_health"
+    ],
+    "popularity": {
+        "youth": 41,
+        "middle-aged": 53,
+        "elderly": 70,
+        "in_power": 57,
+        "poor": 30,
+        "rich": 49
+    },
+    "support": {
+        "media": 51,
+        "oligarchs": 81,
+        "military": 31,
+        "foreign": 17,
+        "religious": 24
+    },
+    "track": 0,
+    "mind": 105,
+    "old_age": 72,
+    "citizenship": [
+        "Вреконская Республика"
+    ],
+    "place_of_residence": [
+        "Вреконская область, Великоград"
+    ],
+    "nationality": "врекон",
+    "location": "Вреконская область, Великоград",
+    "political_hour": 120,
+    "reputation": 74,
+    "ambitions": 61,
+    "bio": "Родился в 1996 году в Великограде.\nСудья с тридцатилетним стажем.\nМинистр юстиции с 2039 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

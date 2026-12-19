@@ -1,0 +1,61 @@
+{
+    "name": "Максим Рябинин Витальевич",
+    "nickname": null,
+    "year": 49,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -2,
+        "freedom": 5
+    },
+    "money": 104000,
+    "party": "Федеральный союз",
+    "characteristics": [
+        "clever",
+        "charisma"
+    ],
+    "popularity": {
+        "youth": 84,
+        "middle-aged": 55,
+        "elderly": 45,
+        "in_power": 54,
+        "poor": 60,
+        "rich": 61
+    },
+    "support": {
+        "media": 52,
+        "oligarchs": 51,
+        "military": 0,
+        "foreign": 42,
+        "religious": 0
+    },
+    "track": 7,
+    "mind": 115,
+    "old_age": 77,
+    "citizenship": [
+        "Федеративное Алдоанцкое Государство"
+    ],
+    "place_of_residence": [
+        "Малая республика, Алдостол"
+    ],
+    "nationality": "алдоанец",
+    "location": "Малая республика, Алдостол",
+    "political_hour": 60,
+    "reputation": 70,
+    "ambitions": 37,
+    "bio": "Родился в 2004 году в Алдостоле.\nБывший руководитель газодобывающей компании.\nПремьер-министр с 2046 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

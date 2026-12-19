@@ -1,0 +1,64 @@
+{
+    "name": "Леонид Кремнев Аркадьевич",
+    "nickname": null,
+    "year": 61,
+    "position": "ruler",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": -4
+    },
+    "money": 310000,
+    "party": "Вреконское единство",
+    "characteristics": [
+        "paranoia",
+        "caution",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 55,
+        "middle-aged": 50,
+        "elderly": 58,
+        "in_power": 66,
+        "poor": 37,
+        "rich": 67
+    },
+    "support": {
+        "media": 32,
+        "oligarchs": 80,
+        "military": 64,
+        "foreign": 26,
+        "religious": 41
+    },
+    "track": 4,
+    "mind": 111,
+    "old_age": 81,
+    "citizenship": [
+        "Вреконская Республика"
+    ],
+    "place_of_residence": [
+        "Вреконская область, Великоград"
+    ],
+    "nationality": "врекон",
+    "location": "Вреконская область, Великоград",
+    "political_hour": 50,
+    "reputation": 88,
+    "ambitions": 68,
+    "bio": "Родился в 1992 году в Великограде.\nИнженер-металлург, возглавивший вреконское движение за самоуправление после войны 2034 года.\nПрезидент Вреконской Республики с 2038 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Вреконская область, Великоград": 1.15
+    }
+}

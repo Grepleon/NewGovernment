@@ -1,0 +1,61 @@
+{
+    "name": "Екатерина Лукова Максимовна",
+    "nickname": null,
+    "year": 41,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -4,
+        "freedom": 3
+    },
+    "money": 92000,
+    "party": "Рубиновый путь",
+    "characteristics": [
+        "generosity",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 57,
+        "middle-aged": 45,
+        "elderly": 39,
+        "in_power": 55,
+        "poor": 68,
+        "rich": 45
+    },
+    "support": {
+        "media": 53,
+        "oligarchs": 29,
+        "military": 0,
+        "foreign": 38,
+        "religious": 14
+    },
+    "track": 2,
+    "mind": 106,
+    "old_age": 80,
+    "citizenship": [
+        "Рубиновая долина"
+    ],
+    "place_of_residence": [
+        "Рубиновая область, Рубинск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Рубиновая область, Рубинск",
+    "political_hour": 120,
+    "reputation": 56,
+    "ambitions": 21,
+    "bio": "Родилась в 2012 году в Рубинске.\nВрач, главная сторонница бесплатной медицины в долине.\nМинистр социальной политики с 2046 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

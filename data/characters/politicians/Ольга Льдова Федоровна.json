@@ -1,0 +1,63 @@
+{
+    "name": "Ольга Льдова Федоровна",
+    "nickname": null,
+    "year": 52,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -5,
+        "freedom": 5
+    },
+    "money": 88000,
+    "party": "Федеральный союз",
+    "characteristics": [
+        "caution",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 72,
+        "middle-aged": 62,
+        "elderly": 48,
+        "in_power": 53,
+        "poor": 56,
+        "rich": 32
+    },
+    "support": {
+        "media": 55,
+        "oligarchs": 9,
+        "military": 2,
+        "foreign": 31,
+        "religious": 0
+    },
+    "track": 0,
+    "mind": 105,
+    "old_age": 81,
+    "citizenship": [
+        "Федеративное Алдоанцкое Государство"
+    ],
+    "place_of_residence": [
+        "Северная республика, Североград"
+    ],
+    "nationality": "алдоанец",
+    "location": "Северная республика, Североград",
+    "political_hour": 160,
+    "reputation": 87,
+    "ambitions": 39,
+    "bio": "Родилась в 2001 году в Северограде.\nБывшая начальница северного порта.\nГубернатор Северной республики с 2041 года, отстаивает самостоятельность региона.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Северная республика, Североград": 1.19
+    }
+}

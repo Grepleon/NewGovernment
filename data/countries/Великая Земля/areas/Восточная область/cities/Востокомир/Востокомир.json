@@ -22,7 +22,7 @@
         "average_temperature": 4,
         "purity": 0.85,
         "resources": {
-           "iron": {
+            "iron": {
                 "explored": {
                     "quantity": 0,
                     "quality": 0.5,

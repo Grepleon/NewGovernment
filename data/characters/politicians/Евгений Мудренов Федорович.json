@@ -1,0 +1,63 @@
+{
+    "name": "Евгений Мудренов Федорович",
+    "nickname": null,
+    "year": 63,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": 0
+    },
+    "money": 49000,
+    "party": null,
+    "characteristics": [
+        "clever",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 59,
+        "middle-aged": 42,
+        "elderly": 59,
+        "in_power": 39,
+        "poor": 55,
+        "rich": 59
+    },
+    "support": {
+        "media": 52,
+        "oligarchs": 43,
+        "military": 20,
+        "foreign": 33,
+        "religious": 17
+    },
+    "track": 0,
+    "mind": 116,
+    "old_age": 80,
+    "citizenship": [
+        "Великая Земля"
+    ],
+    "place_of_residence": [
+        "Алдоанцкая область, Алдоград"
+    ],
+    "nationality": "алдоанец",
+    "location": "Алдоанцкая область, Алдоград",
+    "political_hour": 50,
+    "reputation": 71,
+    "ambitions": 55,
+    "bio": "Родился в 1990 году в Алдограде.\nБеспартийный управленец, переживший смену власти в 2034 году.\nРуководит маленьким Алдоградом уже больше двадцати лет и славится умением ладить со всеми сторонами.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Алдоанцкая область, Алдоград": 1.33
+    }
+}

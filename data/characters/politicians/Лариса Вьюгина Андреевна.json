@@ -1,0 +1,61 @@
+{
+    "name": "Лариса Вьюгина Андреевна",
+    "nickname": null,
+    "year": 47,
+    "position": "deputy",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -4,
+        "freedom": 7
+    },
+    "money": 42000,
+    "party": "Свободная долина",
+    "characteristics": [
+        "charisma",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 83,
+        "middle-aged": 71,
+        "elderly": 47,
+        "in_power": 43,
+        "poor": 73,
+        "rich": 37
+    },
+    "support": {
+        "media": 64,
+        "oligarchs": 26,
+        "military": 0,
+        "foreign": 47,
+        "religious": 13
+    },
+    "track": 0,
+    "mind": 115,
+    "old_age": 81,
+    "citizenship": [
+        "Рубиновая долина"
+    ],
+    "place_of_residence": [
+        "Рубиновая область, Рубинск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Рубиновая область, Рубинск",
+    "political_hour": 60,
+    "reputation": 80,
+    "ambitions": 37,
+    "bio": "Родилась в 2006 году в Рубинске.\nДепутат парламента и лидер оппозиционной партии Свободная долина.\nВыступает за прозрачные выборы и открытость экономики.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

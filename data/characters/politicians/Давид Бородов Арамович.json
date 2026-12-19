@@ -1,0 +1,63 @@
+{
+    "name": "Давид Бородов Арамович",
+    "nickname": null,
+    "year": 49,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -7,
+        "freedom": -7
+    },
+    "money": 50000,
+    "party": "К.О.М.М.У.Н.И.З.М.",
+    "characteristics": [
+        "charisma",
+        "vindictiveness"
+    ],
+    "popularity": {
+        "youth": 56,
+        "middle-aged": 79,
+        "elderly": 89,
+        "in_power": 52,
+        "poor": 78,
+        "rich": 42
+    },
+    "support": {
+        "media": 60,
+        "oligarchs": 0,
+        "military": 23,
+        "foreign": 0,
+        "religious": 11
+    },
+    "track": 0,
+    "mind": 108,
+    "old_age": 78,
+    "citizenship": [
+        "Великая Земля"
+    ],
+    "place_of_residence": [
+        "Междуречная область, Черноречье"
+    ],
+    "nationality": "чернешец",
+    "location": "Междуречная область, Черноречье",
+    "political_hour": 160,
+    "reputation": 61,
+    "ambitions": 49,
+    "bio": "Родился в 2004 году в Черноречье.\nБывший профсоюзный лидер нефтяников.\nЗнаком с Карлом Марковым с юности и разделяет его взгляды, но предпочитает работать через профсоюзы.\nС 2039 года мэр Черноречья.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Междуречная область, Черноречье": 1.29
+    }
+}

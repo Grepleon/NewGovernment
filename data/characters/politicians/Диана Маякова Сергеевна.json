@@ -1,0 +1,61 @@
+{
+    "name": "Диана Маякова Сергеевна",
+    "nickname": null,
+    "year": 44,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": 6
+    },
+    "money": 73000,
+    "party": "Союз берегов",
+    "characteristics": [
+        "charisma",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 64,
+        "middle-aged": 73,
+        "elderly": 39,
+        "in_power": 64,
+        "poor": 66,
+        "rich": 50
+    },
+    "support": {
+        "media": 46,
+        "oligarchs": 53,
+        "military": 0,
+        "foreign": 55,
+        "religious": 5
+    },
+    "track": 9,
+    "mind": 111,
+    "old_age": 81,
+    "citizenship": [
+        "Приморский Союз"
+    ],
+    "place_of_residence": [
+        "Приморская область, Приморск"
+    ],
+    "nationality": "приморец",
+    "location": "Приморская область, Приморск",
+    "political_hour": 70,
+    "reputation": 79,
+    "ambitions": 61,
+    "bio": "Родилась в 2009 году в Приморске.\nДипломат и переводчица.\nМинистр иностранных дел с 2046 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

@@ -1,0 +1,63 @@
+{
+    "name": "Виктор Северов Алексеевич",
+    "nickname": null,
+    "year": 61,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -5,
+        "freedom": 5
+    },
+    "money": 28000,
+    "party": "Федеральный союз",
+    "characteristics": [
+        "good_health",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 53,
+        "middle-aged": 67,
+        "elderly": 43,
+        "in_power": 49,
+        "poor": 85,
+        "rich": 46
+    },
+    "support": {
+        "media": 51,
+        "oligarchs": 7,
+        "military": 1,
+        "foreign": 44,
+        "religious": 10
+    },
+    "track": 0,
+    "mind": 102,
+    "old_age": 81,
+    "citizenship": [
+        "Федеративное Алдоанцкое Государство"
+    ],
+    "place_of_residence": [
+        "Северная республика, Североград"
+    ],
+    "nationality": "алдоанец",
+    "location": "Северная республика, Североград",
+    "political_hour": 50,
+    "reputation": 68,
+    "ambitions": 35,
+    "bio": "Родился в 1992 году в Северограде.\nГазодобытчик, затем профсоюзный деятель.\nС 2036 года мэр Северограда, защищает интересы северных городов.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Северная республика, Североград": 1.35
+    }
+}

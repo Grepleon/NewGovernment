@@ -59,7 +59,5 @@
         "mayor": false,
         "deputy": false
     },
-    "local_popularity": {
-
-    }
+    "local_popularity": {}
 }

@@ -1,0 +1,61 @@
+{
+    "name": "Ольга Порохова Владиславовна",
+    "nickname": null,
+    "year": 45,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -2,
+        "freedom": 5
+    },
+    "money": 64000,
+    "party": "Рубиновый путь",
+    "characteristics": [
+        "charisma",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 73,
+        "middle-aged": 73,
+        "elderly": 55,
+        "in_power": 59,
+        "poor": 61,
+        "rich": 55
+    },
+    "support": {
+        "media": 63,
+        "oligarchs": 55,
+        "military": 0,
+        "foreign": 58,
+        "religious": 2
+    },
+    "track": 0,
+    "mind": 113,
+    "old_age": 77,
+    "citizenship": [
+        "Рубиновая долина"
+    ],
+    "place_of_residence": [
+        "Рубиновая область, Рубинск"
+    ],
+    "nationality": "великоземец",
+    "location": "Рубиновая область, Рубинск",
+    "political_hour": 120,
+    "reputation": 62,
+    "ambitions": 53,
+    "bio": "Родилась в 2008 году в Рубинске.\nДипломат, вела переговоры о нейтралитете долины.\nМинистр иностранных дел с 2045 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

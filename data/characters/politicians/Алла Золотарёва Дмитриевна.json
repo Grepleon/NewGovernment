@@ -1,0 +1,61 @@
+{
+    "name": "Алла Золотарёва Дмитриевна",
+    "nickname": null,
+    "year": 60,
+    "position": "head_cb",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": 3
+    },
+    "money": 104000,
+    "party": null,
+    "characteristics": [
+        "erudition",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 63,
+        "middle-aged": 41,
+        "elderly": 42,
+        "in_power": 51,
+        "poor": 44,
+        "rich": 62
+    },
+    "support": {
+        "media": 32,
+        "oligarchs": 44,
+        "military": 15,
+        "foreign": 31,
+        "religious": 30
+    },
+    "track": 0,
+    "mind": 110,
+    "old_age": 79,
+    "citizenship": [
+        "Федеративное Алдоанцкое Государство"
+    ],
+    "place_of_residence": [
+        "Малая республика, Алдостол"
+    ],
+    "nationality": "алдоанец",
+    "location": "Малая республика, Алдостол",
+    "political_hour": 120,
+    "reputation": 90,
+    "ambitions": 31,
+    "bio": "Родилась в 1993 году в Алдостоле.\nБанковский аналитик, пережившая крах финансовой системы в годы войны.\nГлава Центробанка с 2044 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

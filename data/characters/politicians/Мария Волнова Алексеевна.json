@@ -1,0 +1,64 @@
+{
+    "name": "Мария Волнова Алексеевна",
+    "nickname": null,
+    "year": 55,
+    "position": "ruler",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": 4
+    },
+    "money": 351000,
+    "party": "Союз берегов",
+    "characteristics": [
+        "charisma",
+        "generosity",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 75,
+        "middle-aged": 76,
+        "elderly": 62,
+        "in_power": 71,
+        "poor": 73,
+        "rich": 46
+    },
+    "support": {
+        "media": 81,
+        "oligarchs": 39,
+        "military": 33,
+        "foreign": 22,
+        "religious": 6
+    },
+    "track": 0,
+    "mind": 119,
+    "old_age": 77,
+    "citizenship": [
+        "Приморский Союз"
+    ],
+    "place_of_residence": [
+        "Приморская область, Приморск"
+    ],
+    "nationality": "приморец",
+    "location": "Приморская область, Приморск",
+    "political_hour": 70,
+    "reputation": 68,
+    "ambitions": 79,
+    "bio": "Родилась в 1998 году в Приморске.\nКапитан дальнего плавания, ставшая политиком.\nПрезидент Приморского Союза с 2046 года, поддерживает торговлю и открытые порты.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Приморская область, Приморск": 1.06
+    }
+}

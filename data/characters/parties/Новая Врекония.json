@@ -1,0 +1,11 @@
+{
+  "name": "Новая Врекония",
+  "leader": "Алиса Вернская Романовна",
+  "participants": [
+    "Алиса Вернская Романовна"
+  ],
+  "political_ideas": {
+    "left-right": -1,
+    "freedom": 4
+  }
+}

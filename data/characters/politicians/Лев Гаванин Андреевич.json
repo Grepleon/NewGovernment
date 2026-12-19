@@ -1,0 +1,63 @@
+{
+    "name": "Лев Гаванин Андреевич",
+    "nickname": null,
+    "year": 48,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": 4
+    },
+    "money": 29000,
+    "party": "Союз берегов",
+    "characteristics": [
+        "caution",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 71,
+        "middle-aged": 62,
+        "elderly": 44,
+        "in_power": 50,
+        "poor": 53,
+        "rich": 60
+    },
+    "support": {
+        "media": 33,
+        "oligarchs": 36,
+        "military": 10,
+        "foreign": 29,
+        "religious": 25
+    },
+    "track": 2,
+    "mind": 115,
+    "old_age": 80,
+    "citizenship": [
+        "Приморский Союз"
+    ],
+    "place_of_residence": [
+        "Приморская область, Приморск"
+    ],
+    "nationality": "приморец",
+    "location": "Приморская область, Приморск",
+    "political_hour": 70,
+    "reputation": 83,
+    "ambitions": 35,
+    "bio": "Родился в 2005 году в Приморске.\nСтроитель портовой инфраструктуры.\nМэр Приморска с 2042 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Приморская область, Приморск": 1.32
+    }
+}

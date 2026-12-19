@@ -1,0 +1,61 @@
+{
+    "name": "Вероника Жемчужная Дмитриевна",
+    "nickname": null,
+    "year": 41,
+    "position": "head_cb",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": 4
+    },
+    "money": 75000,
+    "party": null,
+    "characteristics": [
+        "clever",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 67,
+        "middle-aged": 60,
+        "elderly": 32,
+        "in_power": 59,
+        "poor": 47,
+        "rich": 62
+    },
+    "support": {
+        "media": 58,
+        "oligarchs": 47,
+        "military": 14,
+        "foreign": 27,
+        "religious": 12
+    },
+    "track": 0,
+    "mind": 120,
+    "old_age": 79,
+    "citizenship": [
+        "Приморский Союз"
+    ],
+    "place_of_residence": [
+        "Приморская область, Приморск"
+    ],
+    "nationality": "приморец",
+    "location": "Приморская область, Приморск",
+    "political_hour": 50,
+    "reputation": 66,
+    "ambitions": 16,
+    "bio": "Родилась в 2012 году в Приморске.\nЭкономист, специалист по внешней торговле.\nГлава Центробанка с 2047 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

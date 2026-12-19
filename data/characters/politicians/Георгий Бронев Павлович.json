@@ -1,0 +1,61 @@
+{
+    "name": "Георгий Бронев Павлович",
+    "nickname": null,
+    "year": 63,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 3,
+        "freedom": -3
+    },
+    "money": 48000,
+    "party": null,
+    "characteristics": [
+        "paranoia",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 56,
+        "middle-aged": 42,
+        "elderly": 56,
+        "in_power": 49,
+        "poor": 52,
+        "rich": 64
+    },
+    "support": {
+        "media": 22,
+        "oligarchs": 72,
+        "military": 62,
+        "foreign": 8,
+        "religious": 25
+    },
+    "track": 7,
+    "mind": 101,
+    "old_age": 82,
+    "citizenship": [
+        "Федеративное Алдоанцкое Государство"
+    ],
+    "place_of_residence": [
+        "Малая республика, Алдостол"
+    ],
+    "nationality": "алдоанец",
+    "location": "Малая республика, Алдостол",
+    "political_hour": 120,
+    "reputation": 77,
+    "ambitions": 31,
+    "bio": "Родился в 1990 году в Алдостоле.\nОфицер, командовавший остатками алдоанцкой армии в 2034 году.\nМинистр обороны с 2044 года, не состоит в партиях.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

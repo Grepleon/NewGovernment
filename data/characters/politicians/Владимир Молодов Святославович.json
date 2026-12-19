@@ -1,0 +1,63 @@
+{
+    "name": "Владимир Молодов Святославович",
+    "nickname": null,
+    "year": 44,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": -3
+    },
+    "money": 19000,
+    "party": "Единство",
+    "characteristics": [
+        "charisma",
+        "lawyer"
+    ],
+    "popularity": {
+        "youth": 45,
+        "middle-aged": 81,
+        "elderly": 65,
+        "in_power": 46,
+        "poor": 34,
+        "rich": 60
+    },
+    "support": {
+        "media": 73,
+        "oligarchs": 47,
+        "military": 19,
+        "foreign": 8,
+        "religious": 24
+    },
+    "track": 0,
+    "mind": 104,
+    "old_age": 78,
+    "citizenship": [
+        "Великая Земля"
+    ],
+    "place_of_residence": [
+        "Восточная область, Востокоград"
+    ],
+    "nationality": "великоземец",
+    "location": "Восточная область, Востокоград",
+    "political_hour": 120,
+    "reputation": 76,
+    "ambitions": 30,
+    "bio": "Родился в 2009 году в Востокограде.\nЗемляк и давний сторонник Антона Кулакова.\nОкончил юридический факультет, вошёл в городскую администрацию, а с 2043 года возглавляет Востокоград.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Восточная область, Востокоград": 1.14
+    }
+}

@@ -1,0 +1,61 @@
+{
+    "name": "Михаил Белов Вадимович",
+    "nickname": null,
+    "year": 53,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": 2
+    },
+    "money": 70000,
+    "party": "Рубиновый путь",
+    "characteristics": [
+        "clever",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 51,
+        "middle-aged": 41,
+        "elderly": 50,
+        "in_power": 54,
+        "poor": 45,
+        "rich": 63
+    },
+    "support": {
+        "media": 43,
+        "oligarchs": 53,
+        "military": 17,
+        "foreign": 24,
+        "religious": 30
+    },
+    "track": 0,
+    "mind": 123,
+    "old_age": 77,
+    "citizenship": [
+        "Рубиновая долина"
+    ],
+    "place_of_residence": [
+        "Рубиновая область, Рубинск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Рубиновая область, Рубинск",
+    "political_hour": 70,
+    "reputation": 55,
+    "ambitions": 39,
+    "bio": "Родился в 2000 году в Рубинске.\nБанкир, много лет управлявший сбережениями горняков.\nМинистр финансов с 2041 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

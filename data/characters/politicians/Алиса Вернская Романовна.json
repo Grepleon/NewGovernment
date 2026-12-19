@@ -1,0 +1,61 @@
+{
+    "name": "Алиса Вернская Романовна",
+    "nickname": null,
+    "year": 38,
+    "position": "deputy",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -1,
+        "freedom": 4
+    },
+    "money": 35000,
+    "party": "Новая Врекония",
+    "characteristics": [
+        "charisma",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 72,
+        "middle-aged": 78,
+        "elderly": 48,
+        "in_power": 38,
+        "poor": 52,
+        "rich": 61
+    },
+    "support": {
+        "media": 71,
+        "oligarchs": 27,
+        "military": 3,
+        "foreign": 36,
+        "religious": 25
+    },
+    "track": 0,
+    "mind": 116,
+    "old_age": 82,
+    "citizenship": [
+        "Вреконская Республика"
+    ],
+    "place_of_residence": [
+        "Вреконская область, Великоград"
+    ],
+    "nationality": "врекон",
+    "location": "Вреконская область, Великоград",
+    "political_hour": 70,
+    "reputation": 61,
+    "ambitions": 65,
+    "bio": "Родилась в 2015 году в Великограде.\nМолодой депутат и лидер оппозиции.\nПартия Новая Врекония требует свободных выборов и открытых рынков.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

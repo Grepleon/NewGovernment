@@ -7,7 +7,7 @@
     "Алдоанцкая область",
     "Междуречная область"
   ],
-  "officials":{
+  "officials": {
     "ruler": "Алексей Бабочкин Федорович",
     "ministry_of_finance": "Федор Мирской Александрович",
     "ministry_of_internal_affairs": "Елена Сердечная Михайловна",
@@ -19,9 +19,7 @@
     "head_of_cb": "Елена Орлова Иванова"
   },
   "budget": 3600000000,
-  "costs": {
-
-  },
+  "costs": {},
   "color": "#55aa33",
   "falsifications": {
     "ruler": 1.5,

@@ -1,0 +1,61 @@
+{
+    "name": "Эльдар Прибоев Рустамович",
+    "nickname": null,
+    "year": 47,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": 3
+    },
+    "money": 83000,
+    "party": "Союз берегов",
+    "characteristics": [
+        "clever",
+        "charisma"
+    ],
+    "popularity": {
+        "youth": 59,
+        "middle-aged": 66,
+        "elderly": 68,
+        "in_power": 64,
+        "poor": 58,
+        "rich": 66
+    },
+    "support": {
+        "media": 82,
+        "oligarchs": 68,
+        "military": 19,
+        "foreign": 34,
+        "religious": 26
+    },
+    "track": 0,
+    "mind": 110,
+    "old_age": 80,
+    "citizenship": [
+        "Приморский Союз"
+    ],
+    "place_of_residence": [
+        "Приморская область, Приморск"
+    ],
+    "nationality": "приморец",
+    "location": "Приморская область, Приморск",
+    "political_hour": 120,
+    "reputation": 65,
+    "ambitions": 25,
+    "bio": "Родился в 2006 году в Янтарном.\nБывший мэр Янтарного и руководитель портовых компаний.\nПремьер-министр с 2046 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

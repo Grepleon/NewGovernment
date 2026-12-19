@@ -1,0 +1,63 @@
+{
+    "name": "Антон Лисов Игнатьевич",
+    "nickname": null,
+    "year": 56,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 7,
+        "freedom": -5
+    },
+    "money": 38000,
+    "party": "Единство",
+    "characteristics": [
+        "charisma",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 60,
+        "middle-aged": 58,
+        "elderly": 83,
+        "in_power": 61,
+        "poor": 47,
+        "rich": 70
+    },
+    "support": {
+        "media": 75,
+        "oligarchs": 49,
+        "military": 41,
+        "foreign": 17,
+        "religious": 45
+    },
+    "track": 0,
+    "mind": 100,
+    "old_age": 78,
+    "citizenship": [
+        "Великая Земля"
+    ],
+    "place_of_residence": [
+        "Техноградская область, Техноград"
+    ],
+    "nationality": "великоземец",
+    "location": "Техноградская область, Техноград",
+    "political_hour": 120,
+    "reputation": 90,
+    "ambitions": 42,
+    "bio": "Родился в 1997 году в Технограде.\nПрошёл путь от районного чиновника до мэра столицы.\nСчитается выдвиженцем Алексея Бабочкина.\nМэр Технограда с 2038 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Техноградская область, Техноград": 1.24
+    }
+}

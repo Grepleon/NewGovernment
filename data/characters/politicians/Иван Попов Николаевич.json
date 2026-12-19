@@ -1,0 +1,63 @@
+{
+    "name": "Иван Попов Николаевич",
+    "nickname": null,
+    "year": 60,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -3,
+        "freedom": 6
+    },
+    "money": 51000,
+    "party": "Федеральный союз",
+    "characteristics": [
+        "charisma",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 75,
+        "middle-aged": 57,
+        "elderly": 43,
+        "in_power": 47,
+        "poor": 70,
+        "rich": 44
+    },
+    "support": {
+        "media": 54,
+        "oligarchs": 30,
+        "military": 0,
+        "foreign": 36,
+        "religious": 14
+    },
+    "track": 0,
+    "mind": 108,
+    "old_age": 77,
+    "citizenship": [
+        "Федеративное Алдоанцкое Государство"
+    ],
+    "place_of_residence": [
+        "Малая республика, Алдостол"
+    ],
+    "nationality": "алдоанец",
+    "location": "Малая республика, Алдостол",
+    "political_hour": 80,
+    "reputation": 63,
+    "ambitions": 20,
+    "bio": "Родился в 1993 году в Алдостоле.\nОдин из организаторов республики после войны.\nГубернатор Малой республики с 2036 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Малая республика, Алдостол": 1.09
+    }
+}

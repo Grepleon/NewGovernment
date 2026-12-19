@@ -1,0 +1,61 @@
+{
+    "name": "Дмитрий Угрюмов Иванович",
+    "nickname": null,
+    "year": 59,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": 1
+    },
+    "money": 69000,
+    "party": "Рубиновый путь",
+    "characteristics": [
+        "caution",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 61,
+        "middle-aged": 44,
+        "elderly": 57,
+        "in_power": 65,
+        "poor": 47,
+        "rich": 44
+    },
+    "support": {
+        "media": 30,
+        "oligarchs": 55,
+        "military": 11,
+        "foreign": 25,
+        "religious": 23
+    },
+    "track": 7,
+    "mind": 105,
+    "old_age": 81,
+    "citizenship": [
+        "Рубиновая долина"
+    ],
+    "place_of_residence": [
+        "Рубиновая область, Рубинск"
+    ],
+    "nationality": "великоземец",
+    "location": "Рубиновая область, Рубинск",
+    "political_hour": 120,
+    "reputation": 77,
+    "ambitions": 35,
+    "bio": "Родился в 1994 году в Рубинске.\nУгрюмый, но надёжный управленец, много лет возглавлявший администрацию президента.\nПремьер-министр с 2043 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

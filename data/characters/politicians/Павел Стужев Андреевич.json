@@ -1,0 +1,61 @@
+{
+    "name": "Павел Стужев Андреевич",
+    "nickname": null,
+    "year": 52,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 2,
+        "freedom": -3
+    },
+    "money": 45000,
+    "party": "Федеральный союз",
+    "characteristics": [
+        "vindictiveness",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 43,
+        "middle-aged": 45,
+        "elderly": 50,
+        "in_power": 58,
+        "poor": 36,
+        "rich": 62
+    },
+    "support": {
+        "media": 34,
+        "oligarchs": 43,
+        "military": 38,
+        "foreign": 10,
+        "religious": 23
+    },
+    "track": 0,
+    "mind": 108,
+    "old_age": 80,
+    "citizenship": [
+        "Федеративное Алдоанцкое Государство"
+    ],
+    "place_of_residence": [
+        "Малая республика, Алдостол"
+    ],
+    "nationality": "алдоанец",
+    "location": "Малая республика, Алдостол",
+    "political_hour": 60,
+    "reputation": 64,
+    "ambitions": 50,
+    "bio": "Родился в 2001 году в Алдостоле.\nБывший командир спецподразделения полиции.\nМинистр внутренних дел с 2044 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

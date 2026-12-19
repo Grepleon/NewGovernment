@@ -1,0 +1,63 @@
+{
+    "name": "Василий Золотов Алексеевич",
+    "nickname": null,
+    "year": 60,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 5,
+        "freedom": -5
+    },
+    "money": 32000,
+    "party": "Единство",
+    "characteristics": [
+        "vindictiveness",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 34,
+        "middle-aged": 69,
+        "elderly": 72,
+        "in_power": 59,
+        "poor": 31,
+        "rich": 57
+    },
+    "support": {
+        "media": 54,
+        "oligarchs": 63,
+        "military": 40,
+        "foreign": 6,
+        "religious": 34
+    },
+    "track": 0,
+    "mind": 107,
+    "old_age": 84,
+    "citizenship": [
+        "Великая Земля"
+    ],
+    "place_of_residence": [
+        "Техноградская область, Шахтинск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Техноградская область, Шахтинск",
+    "political_hour": 120,
+    "reputation": 62,
+    "ambitions": 17,
+    "bio": "Родился в 1993 году в Шахтинске.\nБывший начальник шахты.\nС 2035 года мэр Шахтинска, жёстко поддерживает порядок в промышленном городе.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Техноградская область, Шахтинск": 1.33
+    }
+}

@@ -1,0 +1,61 @@
+{
+    "name": "Михаил Думов Сергеевич",
+    "nickname": null,
+    "year": 66,
+    "position": "head_cb",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 2,
+        "freedom": 2
+    },
+    "money": 106000,
+    "party": null,
+    "characteristics": [
+        "erudition",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 65,
+        "middle-aged": 56,
+        "elderly": 44,
+        "in_power": 51,
+        "poor": 56,
+        "rich": 49
+    },
+    "support": {
+        "media": 65,
+        "oligarchs": 62,
+        "military": 12,
+        "foreign": 40,
+        "religious": 30
+    },
+    "track": 6,
+    "mind": 114,
+    "old_age": 81,
+    "citizenship": [
+        "Рубиновая долина"
+    ],
+    "place_of_residence": [
+        "Рубиновая область, Рубинск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Рубиновая область, Рубинск",
+    "political_hour": 120,
+    "reputation": 67,
+    "ambitions": 52,
+    "bio": "Родился в 1987 году в Рубинске.\nЭкономист старой школы.\nГлава Центробанка Рубиновой долины с 2041 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

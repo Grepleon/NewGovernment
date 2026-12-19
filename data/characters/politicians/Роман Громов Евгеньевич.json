@@ -1,0 +1,63 @@
+{
+    "name": "Роман Громов Евгеньевич",
+    "nickname": null,
+    "year": 54,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -3,
+        "freedom": 7
+    },
+    "money": 49000,
+    "party": "Федеральный союз",
+    "characteristics": [
+        "lawyer",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 76,
+        "middle-aged": 42,
+        "elderly": 32,
+        "in_power": 60,
+        "poor": 58,
+        "rich": 51
+    },
+    "support": {
+        "media": 52,
+        "oligarchs": 23,
+        "military": 0,
+        "foreign": 33,
+        "religious": 0
+    },
+    "track": 8,
+    "mind": 111,
+    "old_age": 79,
+    "citizenship": [
+        "Федеративное Алдоанцкое Государство"
+    ],
+    "place_of_residence": [
+        "Малая республика, Алдостол"
+    ],
+    "nationality": "алдоанец",
+    "location": "Малая республика, Алдостол",
+    "political_hour": 120,
+    "reputation": 78,
+    "ambitions": 45,
+    "bio": "Родился в 1999 году в Алдостоле.\nЮрист, участвовавший в создании конституции Федерации.\nМэр столицы с 2041 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Малая республика, Алдостол": 1.21
+    }
+}

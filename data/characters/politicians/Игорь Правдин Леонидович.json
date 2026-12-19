@@ -1,0 +1,61 @@
+{
+    "name": "Игорь Правдин Леонидович",
+    "nickname": null,
+    "year": 55,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -1,
+        "freedom": 4
+    },
+    "money": 105000,
+    "party": "Федеральный союз",
+    "characteristics": [
+        "lawyer",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 57,
+        "middle-aged": 47,
+        "elderly": 55,
+        "in_power": 57,
+        "poor": 45,
+        "rich": 35
+    },
+    "support": {
+        "media": 34,
+        "oligarchs": 43,
+        "military": 6,
+        "foreign": 22,
+        "religious": 4
+    },
+    "track": 1,
+    "mind": 105,
+    "old_age": 79,
+    "citizenship": [
+        "Федеративное Алдоанцкое Государство"
+    ],
+    "place_of_residence": [
+        "Малая республика, Алдостол"
+    ],
+    "nationality": "алдоанец",
+    "location": "Малая республика, Алдостол",
+    "political_hour": 70,
+    "reputation": 79,
+    "ambitions": 61,
+    "bio": "Родился в 1998 году в Алдостоле.\nЮрист, участвовавший в разработке федеральной конституции.\nМинистр юстиции с 2044 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

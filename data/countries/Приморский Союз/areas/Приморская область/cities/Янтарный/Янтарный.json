@@ -1,0 +1,78 @@
+{
+    "name": "Янтарный",
+    "mayor": "Алла Солнцева Петровна",
+    "population": 420,
+    "budget": 3100000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 705,
+        "y": 275
+    },
+    "infrastructure": {},
+    "nations": {
+        "Приморцы": 0.7,
+        "Великоземцы": 0.2,
+        "Чернешцы": 0.1
+    },
+    "products": 340000,
+    "geography": {
+        "height": 10,
+        "forests": 0.2,
+        "average_temperature": 14,
+        "purity": 0.85,
+        "resources": {
+            "gems": {
+                "explored": {
+                    "quantity": 200,
+                    "quality": 0.7,
+                    "open-pit_extraction": 0.9
+                },
+                "unexplored": {
+                    "quantity": 1500,
+                    "quality": 0.7,
+                    "open-pit_extraction": 0.9
+                },
+                "extracted": {
+                    "quantity": 30,
+                    "quality": 0.7
+                }
+            },
+            "non-ferrous_metals": {
+                "explored": {
+                    "quantity": 60,
+                    "quality": 0.25,
+                    "open-pit_extraction": 1
+                },
+                "unexplored": {
+                    "quantity": 200,
+                    "quality": 0.25,
+                    "open-pit_extraction": 1
+                },
+                "extracted": {
+                    "quantity": 5,
+                    "quality": 0.25
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 10000
+                },
+                "extracted": {
+                    "quantity": 1500
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 1800
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": -1,
+        "freedom": 3
+    },
+    "autonomy": 25,
+    "": ""
+}
