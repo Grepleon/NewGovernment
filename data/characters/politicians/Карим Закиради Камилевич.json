@@ -1,0 +1,65 @@
+{
+    "name": "Карим Закиради Камилевич",
+    "nickname": null,
+    "year": 45,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 8,
+        "freedom": -8
+    },
+    "money": 31000,
+    "party": null,
+    "characteristics": [
+        "stupid",
+        "lisp_speech",
+        "poor_health",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 17,
+        "middle-aged": 41,
+        "elderly": 64,
+        "in_power": 53,
+        "poor": 40,
+        "rich": 71
+    },
+    "support": {
+        "media": 58,
+        "oligarchs": 53,
+        "military": 42,
+        "foreign": 1,
+        "religious": 39
+    },
+    "track": 10,
+    "mind": 92,
+    "old_age": 71,
+    "citizenship": [
+        "Мирзатский Эмират"
+    ],
+    "place_of_residence": [
+        "Прибрежный вилайет, Бахр-Ташт"
+    ],
+    "nationality": "мирзат",
+    "location": "Прибрежный вилайет, Бахр-Ташт",
+    "political_hour": 80,
+    "reputation": 77,
+    "ambitions": 16,
+    "bio": "Родился в 2008 году (родной город — Бахр-Ташт).\nБыл капитаном рыболовного судна.\nМэр с 2047 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Прибрежный вилайет, Бахр-Ташт": 1.35
+    }
+}

@@ -1,0 +1,73 @@
+{
+    "name": "Руб-Эль-Хазар",
+    "mayor": "Елена Бондарина Станиславовна",
+    "population": 140,
+    "budget": 213000,
+    "is_capital": false,
+    "is_regional_capital": true,
+    "location": {
+        "x": 455,
+        "y": 565
+    },
+    "infrastructure": {},
+    "nations": {
+        "Мирзаты": 0.87,
+        "Чернешцы": 0.13
+    },
+    "products": 34000,
+    "geography": {
+        "height": 135,
+        "forests": 0.01,
+        "average_temperature": 32,
+        "purity": 0.85,
+        "resources": {
+            "oil": {
+                "explored": {
+                    "quantity": 1600,
+                    "quality": 0.44
+                },
+                "unexplored": {
+                    "quantity": 6000,
+                    "quality": 0.44
+                },
+                "extracted": {
+                    "quantity": 306,
+                    "quality": 0.44
+                }
+            },
+            "natural_gas": {
+                "explored": {
+                    "quantity": 400,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 2239,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 64,
+                    "quality": 1
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 557
+                },
+                "extracted": {
+                    "quantity": 34
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 1350
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 5,
+        "freedom": -8
+    },
+    "autonomy": 25,
+    "": ""
+}

@@ -1,0 +1,62 @@
+{
+    "name": "Благина Пчелова Велимировна",
+    "nickname": null,
+    "year": 40,
+    "position": "deputy",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -4,
+        "freedom": 1
+    },
+    "money": 27000,
+    "party": "Лесное вече",
+    "characteristics": [
+        "vindictiveness",
+        "erudition",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 38,
+        "middle-aged": 62,
+        "elderly": 36,
+        "in_power": 27,
+        "poor": 71,
+        "rich": 29
+    },
+    "support": {
+        "media": 27,
+        "oligarchs": 31,
+        "military": 2,
+        "foreign": 21,
+        "religious": 14
+    },
+    "track": 10,
+    "mind": 106,
+    "old_age": 81,
+    "citizenship": [
+        "Берендейская Империя"
+    ],
+    "place_of_residence": [
+        "Дубравная область, Берендеево"
+    ],
+    "nationality": "берендей",
+    "location": "Дубравная область, Берендеево",
+    "political_hour": 160,
+    "reputation": 71,
+    "ambitions": 43,
+    "bio": "Родилась в 2013 году (родной город — Берендеево).\nБыла депутатом и критиком правительства.\nЛидер партии «Лесное вече».",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

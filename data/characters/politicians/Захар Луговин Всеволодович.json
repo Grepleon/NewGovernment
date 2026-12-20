@@ -1,0 +1,62 @@
+{
+    "name": "Захар Луговин Всеволодович",
+    "nickname": null,
+    "year": 52,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": 9
+    },
+    "money": 98000,
+    "party": null,
+    "characteristics": [
+        "paranoia",
+        "generosity",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 53,
+        "middle-aged": 42,
+        "elderly": 27,
+        "in_power": 47,
+        "poor": 51,
+        "rich": 38
+    },
+    "support": {
+        "media": 25,
+        "oligarchs": 44,
+        "military": 0,
+        "foreign": 61,
+        "religious": 12
+    },
+    "track": 0,
+    "mind": 110,
+    "old_age": 80,
+    "citizenship": [
+        "Алдорская Вольница"
+    ],
+    "place_of_residence": [
+        "Вольная область, Алдор"
+    ],
+    "nationality": "алдоанец",
+    "location": "Вольная область, Алдор",
+    "political_hour": 70,
+    "reputation": 78,
+    "ambitions": 40,
+    "bio": "Родился в 2001 году (родной город — Алдор).\nМного лет служил послом в соседних странах.\nМинистр иностранных дел с 2032 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

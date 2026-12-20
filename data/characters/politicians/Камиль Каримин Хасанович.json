@@ -1,0 +1,65 @@
+{
+    "name": "Камиль Каримин Хасанович",
+    "nickname": null,
+    "year": 53,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -2,
+        "freedom": 1
+    },
+    "money": 43000,
+    "party": "Союз торговцев",
+    "characteristics": [
+        "vindictiveness",
+        "clever",
+        "generosity",
+        "charisma"
+    ],
+    "popularity": {
+        "youth": 50,
+        "middle-aged": 60,
+        "elderly": 56,
+        "in_power": 55,
+        "poor": 77,
+        "rich": 42
+    },
+    "support": {
+        "media": 82,
+        "oligarchs": 17,
+        "military": 9,
+        "foreign": 25,
+        "religious": 23
+    },
+    "track": 0,
+    "mind": 114,
+    "old_age": 82,
+    "citizenship": [
+        "Мирзатский Эмират"
+    ],
+    "place_of_residence": [
+        "Песчаный вилайет, Дар-Сафи"
+    ],
+    "nationality": "мирзат",
+    "location": "Песчаный вилайет, Дар-Сафи",
+    "political_hour": 50,
+    "reputation": 62,
+    "ambitions": 16,
+    "bio": "Родился в 2000 году (родной город — Дар-Сафи).\nВодил караваны.\nМэр с 2036 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Песчаный вилайет, Дар-Сафи": 1.25
+    }
+}

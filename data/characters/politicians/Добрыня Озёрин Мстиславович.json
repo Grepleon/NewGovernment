@@ -1,0 +1,64 @@
+{
+    "name": "Добрыня Озёрин Мстиславович",
+    "nickname": null,
+    "year": 54,
+    "position": "ruler",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -7,
+        "freedom": 0
+    },
+    "money": 294000,
+    "party": "Общинный круг",
+    "characteristics": [
+        "lisp_speech",
+        "erudition",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 46,
+        "middle-aged": 54,
+        "elderly": 65,
+        "in_power": 76,
+        "poor": 75,
+        "rich": 25
+    },
+    "support": {
+        "media": 45,
+        "oligarchs": 16,
+        "military": 34,
+        "foreign": 31,
+        "religious": 12
+    },
+    "track": 8,
+    "mind": 117,
+    "old_age": 82,
+    "citizenship": [
+        "Алдинский Союз Общин"
+    ],
+    "place_of_residence": [
+        "Общинная область, Алдинск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Общинная область, Алдинск",
+    "political_hour": 120,
+    "reputation": 72,
+    "ambitions": 51,
+    "bio": "Родился в 1999 году (родной город — Алдинск).\nВыдвинулся на волне народных волнений.\nК власти пришёл по решению общинного круга.\nСтарейшина с 2036 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Общинная область, Алдинск": 1.07
+    }
+}

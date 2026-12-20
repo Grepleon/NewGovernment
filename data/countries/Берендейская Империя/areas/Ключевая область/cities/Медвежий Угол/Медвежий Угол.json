@@ -1,0 +1,78 @@
+{
+    "name": "Медвежий Угол",
+    "mayor": "Велимир Липов Тихонович",
+    "population": 60,
+    "budget": 144000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 985,
+        "y": 305
+    },
+    "infrastructure": {},
+    "nations": {
+        "Берендеи": 0.91,
+        "Великоземцы": 0.02,
+        "Нордяне": 0.07
+    },
+    "products": 15000,
+    "geography": {
+        "height": 154,
+        "forests": 0.78,
+        "average_temperature": 7,
+        "purity": 0.85,
+        "resources": {
+            "coal": {
+                "explored": {
+                    "quantity": 2150,
+                    "quality": 0.32,
+                    "open-pit_extraction": 0.83
+                },
+                "unexplored": {
+                    "quantity": 6403,
+                    "quality": 0.32,
+                    "open-pit_extraction": 0.83
+                },
+                "extracted": {
+                    "quantity": 128,
+                    "quality": 0.32
+                }
+            },
+            "iron": {
+                "explored": {
+                    "quantity": 2850,
+                    "quality": 0.56,
+                    "open-pit_extraction": 0.38
+                },
+                "unexplored": {
+                    "quantity": 13944,
+                    "quality": 0.56,
+                    "open-pit_extraction": 0.38
+                },
+                "extracted": {
+                    "quantity": 634,
+                    "quality": 0.56
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 45706
+                },
+                "extracted": {
+                    "quantity": 6926
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 520
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 6,
+        "freedom": -6
+    },
+    "autonomy": 25,
+    "": ""
+}

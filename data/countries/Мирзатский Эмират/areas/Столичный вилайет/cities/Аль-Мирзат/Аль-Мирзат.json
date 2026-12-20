@@ -1,0 +1,107 @@
+{
+    "name": "Аль-Мирзат",
+    "mayor": "Лейла Ясинова Рашидовна",
+    "population": 650,
+    "budget": 5919000,
+    "is_capital": true,
+    "is_regional_capital": true,
+    "location": {
+        "x": 560,
+        "y": 580
+    },
+    "infrastructure": {},
+    "nations": {
+        "Мирзаты": 0.97,
+        "Фарийцы": 0.01,
+        "Таргуты": 0.01,
+        "Великоземцы": 0.01
+    },
+    "products": 402000,
+    "geography": {
+        "height": 63,
+        "forests": 0.03,
+        "average_temperature": 33,
+        "purity": 0.85,
+        "resources": {
+            "natural_gas": {
+                "explored": {
+                    "quantity": 1000,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 3935,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 203,
+                    "quality": 1
+                }
+            },
+            "gold": {
+                "explored": {
+                    "quantity": 2950,
+                    "quality": 0.83,
+                    "open-pit_extraction": 0.71
+                },
+                "unexplored": {
+                    "quantity": 13443,
+                    "quality": 0.83,
+                    "open-pit_extraction": 0.71
+                },
+                "extracted": {
+                    "quantity": 355,
+                    "quality": 0.83
+                }
+            },
+            "oil": {
+                "explored": {
+                    "quantity": 1500,
+                    "quality": 0.38
+                },
+                "unexplored": {
+                    "quantity": 5553,
+                    "quality": 0.38
+                },
+                "extracted": {
+                    "quantity": 42,
+                    "quality": 0.38
+                }
+            },
+            "uranium": {
+                "explored": {
+                    "quantity": 1650,
+                    "quality": 0.82,
+                    "open-pit_extraction": 0.91
+                },
+                "unexplored": {
+                    "quantity": 7200,
+                    "quality": 0.82,
+                    "open-pit_extraction": 0.91
+                },
+                "extracted": {
+                    "quantity": 314,
+                    "quality": 0.82
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 1766
+                },
+                "extracted": {
+                    "quantity": 168
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 5260
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 6,
+        "freedom": -7
+    },
+    "autonomy": 25,
+    "": ""
+}

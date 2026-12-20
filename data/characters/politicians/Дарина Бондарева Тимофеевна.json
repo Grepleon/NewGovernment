@@ -1,0 +1,62 @@
+{
+    "name": "Дарина Бондарева Тимофеевна",
+    "nickname": null,
+    "year": 52,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -4,
+        "freedom": 9
+    },
+    "money": 85000,
+    "party": "Вольный круг",
+    "characteristics": [
+        "generosity",
+        "vindictiveness",
+        "poor_health"
+    ],
+    "popularity": {
+        "youth": 68,
+        "middle-aged": 49,
+        "elderly": 22,
+        "in_power": 44,
+        "poor": 60,
+        "rich": 34
+    },
+    "support": {
+        "media": 42,
+        "oligarchs": 29,
+        "military": 0,
+        "foreign": 38,
+        "religious": 0
+    },
+    "track": 8,
+    "mind": 102,
+    "old_age": 71,
+    "citizenship": [
+        "Алдорская Вольница"
+    ],
+    "place_of_residence": [
+        "Вольная область, Алдор"
+    ],
+    "nationality": "алдоанец",
+    "location": "Вольная область, Алдор",
+    "political_hour": 60,
+    "reputation": 52,
+    "ambitions": 52,
+    "bio": "Родилась в 2001 году (родной город — Алдор).\nБыла председателем профсоюза.\nМинистр социальной политики с 2040 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

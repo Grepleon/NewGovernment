@@ -1,0 +1,63 @@
+{
+    "name": "Наталья Пастухова Ярославовна",
+    "nickname": null,
+    "year": 49,
+    "position": "deputy",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -5,
+        "freedom": 2
+    },
+    "money": 54000,
+    "party": "Вольные стрелки",
+    "characteristics": [
+        "vindictiveness",
+        "clever",
+        "charisma",
+        "lisp_speech"
+    ],
+    "popularity": {
+        "youth": 79,
+        "middle-aged": 70,
+        "elderly": 57,
+        "in_power": 39,
+        "poor": 82,
+        "rich": 36
+    },
+    "support": {
+        "media": 44,
+        "oligarchs": 9,
+        "military": 10,
+        "foreign": 29,
+        "religious": 11
+    },
+    "track": 0,
+    "mind": 116,
+    "old_age": 79,
+    "citizenship": [
+        "Олдоанская Марка"
+    ],
+    "place_of_residence": [
+        "Пограничная область, Олдоанск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Пограничная область, Олдоанск",
+    "political_hour": 160,
+    "reputation": 77,
+    "ambitions": 32,
+    "bio": "Родилась в 2004 году (родной город — Олдоанск).\nВела независимую газету.\nЛидер партии «Вольные стрелки».",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

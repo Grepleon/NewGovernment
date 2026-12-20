@@ -1,0 +1,63 @@
+{
+    "name": "Богдан Хлебников Ярославович",
+    "nickname": null,
+    "year": 52,
+    "position": "head_cb",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 3,
+        "freedom": 2
+    },
+    "money": 89000,
+    "party": null,
+    "characteristics": [
+        "generosity",
+        "charisma",
+        "poor_health",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 59,
+        "middle-aged": 74,
+        "elderly": 55,
+        "in_power": 63,
+        "poor": 55,
+        "rich": 58
+    },
+    "support": {
+        "media": 66,
+        "oligarchs": 71,
+        "military": 21,
+        "foreign": 26,
+        "religious": 19
+    },
+    "track": 0,
+    "mind": 102,
+    "old_age": 72,
+    "citizenship": [
+        "Алдеция"
+    ],
+    "place_of_residence": [
+        "Герцогская область, Алдеград"
+    ],
+    "nationality": "алдоанец",
+    "location": "Герцогская область, Алдеград",
+    "political_hour": 120,
+    "reputation": 83,
+    "ambitions": 37,
+    "bio": "Родился в 2001 году (родной город — Алдеград).\nМного лет управлял резервами страны.\nГлава Центробанка с 2042 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

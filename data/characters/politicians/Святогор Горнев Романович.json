@@ -1,0 +1,63 @@
+{
+    "name": "Святогор Горнев Романович",
+    "nickname": null,
+    "year": 51,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -4,
+        "freedom": 2
+    },
+    "money": 83000,
+    "party": "Общинный круг",
+    "characteristics": [
+        "erudition",
+        "generosity",
+        "clever",
+        "poor_health"
+    ],
+    "popularity": {
+        "youth": 42,
+        "middle-aged": 46,
+        "elderly": 49,
+        "in_power": 47,
+        "poor": 69,
+        "rich": 47
+    },
+    "support": {
+        "media": 26,
+        "oligarchs": 20,
+        "military": 12,
+        "foreign": 34,
+        "religious": 9
+    },
+    "track": 0,
+    "mind": 118,
+    "old_age": 72,
+    "citizenship": [
+        "Алдинский Союз Общин"
+    ],
+    "place_of_residence": [
+        "Общинная область, Алдинск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Общинная область, Алдинск",
+    "political_hour": 60,
+    "reputation": 62,
+    "ambitions": 57,
+    "bio": "Родился в 2002 году (родной город — Алдинск).\nБыл председателем профсоюза.\nМинистр социальной политики с 2042 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

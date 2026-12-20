@@ -1,0 +1,93 @@
+{
+    "name": "Бортное",
+    "mayor": "Забава Ягодова Бериславовна",
+    "population": 140,
+    "budget": 222000,
+    "is_capital": false,
+    "is_regional_capital": true,
+    "location": {
+        "x": 850,
+        "y": 375
+    },
+    "infrastructure": {},
+    "nations": {
+        "Берендеи": 0.96,
+        "Великоземцы": 0.02,
+        "Нордяне": 0.01,
+        "Чернешцы": 0.01
+    },
+    "products": 54000,
+    "geography": {
+        "height": 183,
+        "forests": 0.17,
+        "average_temperature": 15,
+        "purity": 0.85,
+        "resources": {
+            "oil": {
+                "explored": {
+                    "quantity": 550,
+                    "quality": 0.57
+                },
+                "unexplored": {
+                    "quantity": 1672,
+                    "quality": 0.57
+                },
+                "extracted": {
+                    "quantity": 85,
+                    "quality": 0.57
+                }
+            },
+            "coal": {
+                "explored": {
+                    "quantity": 300,
+                    "quality": 0.69,
+                    "open-pit_extraction": 0.68
+                },
+                "unexplored": {
+                    "quantity": 980,
+                    "quality": 0.69,
+                    "open-pit_extraction": 0.68
+                },
+                "extracted": {
+                    "quantity": 50,
+                    "quality": 0.69
+                }
+            },
+            "iron": {
+                "explored": {
+                    "quantity": 1450,
+                    "quality": 0.39,
+                    "open-pit_extraction": 0.54
+                },
+                "unexplored": {
+                    "quantity": 5027,
+                    "quality": 0.39,
+                    "open-pit_extraction": 0.54
+                },
+                "extracted": {
+                    "quantity": 93,
+                    "quality": 0.39
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 7943
+                },
+                "extracted": {
+                    "quantity": 1189
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 1310
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 8,
+        "freedom": -8
+    },
+    "autonomy": 25,
+    "": ""
+}

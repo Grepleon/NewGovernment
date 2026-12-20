@@ -1,0 +1,77 @@
+{
+    "name": "Хан-Алдав",
+    "mayor": "Прохор Северов Прохорович",
+    "population": 45,
+    "budget": 148000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 590,
+        "y": 165
+    },
+    "infrastructure": {},
+    "nations": {
+        "Алдоанцы": 0.99,
+        "Таргуты": 0.01
+    },
+    "products": 22000,
+    "geography": {
+        "height": 198,
+        "forests": 0.88,
+        "average_temperature": -13,
+        "purity": 0.85,
+        "resources": {
+            "coal": {
+                "explored": {
+                    "quantity": 1800,
+                    "quality": 0.47,
+                    "open-pit_extraction": 0.58
+                },
+                "unexplored": {
+                    "quantity": 4770,
+                    "quality": 0.47,
+                    "open-pit_extraction": 0.58
+                },
+                "extracted": {
+                    "quantity": 184,
+                    "quality": 0.47
+                }
+            },
+            "iron": {
+                "explored": {
+                    "quantity": 1500,
+                    "quality": 0.4,
+                    "open-pit_extraction": 0.92
+                },
+                "unexplored": {
+                    "quantity": 3973,
+                    "quality": 0.4,
+                    "open-pit_extraction": 0.92
+                },
+                "extracted": {
+                    "quantity": 179,
+                    "quality": 0.4
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 53465
+                },
+                "extracted": {
+                    "quantity": 7191
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 430
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 3,
+        "freedom": -7
+    },
+    "autonomy": 25,
+    "": ""
+}

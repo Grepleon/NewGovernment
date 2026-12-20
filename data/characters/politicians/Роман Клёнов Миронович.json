@@ -1,0 +1,62 @@
+{
+    "name": "Роман Клёнов Миронович",
+    "nickname": null,
+    "year": 57,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 2,
+        "freedom": 3
+    },
+    "money": 98000,
+    "party": "Герцогский совет",
+    "characteristics": [
+        "good_health",
+        "caution",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 51,
+        "middle-aged": 67,
+        "elderly": 54,
+        "in_power": 56,
+        "poor": 37,
+        "rich": 63
+    },
+    "support": {
+        "media": 51,
+        "oligarchs": 63,
+        "military": 17,
+        "foreign": 40,
+        "religious": 24
+    },
+    "track": 0,
+    "mind": 107,
+    "old_age": 84,
+    "citizenship": [
+        "Алдеция"
+    ],
+    "place_of_residence": [
+        "Герцогская область, Алдеград"
+    ],
+    "nationality": "алдоанец",
+    "location": "Герцогская область, Алдеград",
+    "political_hour": 160,
+    "reputation": 61,
+    "ambitions": 24,
+    "bio": "Родился в 1996 году (родной город — Алдеград).\nОрганизовывал помощь семьям рабочих.\nМинистр социальной политики с 2033 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

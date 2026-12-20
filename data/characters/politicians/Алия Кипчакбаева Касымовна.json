@@ -1,0 +1,65 @@
+{
+    "name": "Алия Кипчакбаева Касымовна",
+    "nickname": null,
+    "year": 34,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": -3
+    },
+    "money": 21000,
+    "party": "Золотой курултай",
+    "characteristics": [
+        "erudition",
+        "clever",
+        "good_health",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 52,
+        "middle-aged": 64,
+        "elderly": 57,
+        "in_power": 54,
+        "poor": 40,
+        "rich": 57
+    },
+    "support": {
+        "media": 24,
+        "oligarchs": 45,
+        "military": 14,
+        "foreign": 21,
+        "religious": 25
+    },
+    "track": 0,
+    "mind": 121,
+    "old_age": 82,
+    "citizenship": [
+        "Таргутская Конфедерация"
+    ],
+    "place_of_residence": [
+        "Восточные пастбища, Булгарсай"
+    ],
+    "nationality": "таргут",
+    "location": "Восточные пастбища, Булгарсай",
+    "political_hour": 80,
+    "reputation": 62,
+    "ambitions": 57,
+    "bio": "Родилась в 2019 году (родной город — Булгарсай).\nРуководила фермерским хозяйством.\nМэр с 2050 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Восточные пастбища, Булгарсай": 1.18
+    }
+}

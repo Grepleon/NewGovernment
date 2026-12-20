@@ -1,0 +1,63 @@
+{
+    "name": "Радомир Морозев Вадимович",
+    "nickname": null,
+    "year": 57,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": 7
+    },
+    "money": 91000,
+    "party": "Вольный круг",
+    "characteristics": [
+        "charisma",
+        "paranoia",
+        "good_health",
+        "vindictiveness"
+    ],
+    "popularity": {
+        "youth": 73,
+        "middle-aged": 67,
+        "elderly": 51,
+        "in_power": 61,
+        "poor": 66,
+        "rich": 66
+    },
+    "support": {
+        "media": 71,
+        "oligarchs": 49,
+        "military": 24,
+        "foreign": 44,
+        "religious": 21
+    },
+    "track": 5,
+    "mind": 106,
+    "old_age": 84,
+    "citizenship": [
+        "Алдорская Вольница"
+    ],
+    "place_of_residence": [
+        "Вольная область, Алдор"
+    ],
+    "nationality": "алдоанец",
+    "location": "Вольная область, Алдор",
+    "political_hour": 60,
+    "reputation": 55,
+    "ambitions": 49,
+    "bio": "Родился в 1996 году (родной город — Алдор).\nБыл следователем по особо важным делам.\nМинистр внутренних дел с 2033 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

@@ -1,0 +1,62 @@
+{
+    "name": "Глеб Клёнев Прохорович",
+    "nickname": null,
+    "year": 63,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -6,
+        "freedom": -7
+    },
+    "money": 75000,
+    "party": null,
+    "characteristics": [
+        "caution",
+        "lisp_speech",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 51,
+        "middle-aged": 54,
+        "elderly": 54,
+        "in_power": 65,
+        "poor": 68,
+        "rich": 39
+    },
+    "support": {
+        "media": 52,
+        "oligarchs": 36,
+        "military": 13,
+        "foreign": 16,
+        "religious": 8
+    },
+    "track": 0,
+    "mind": 100,
+    "old_age": 80,
+    "citizenship": [
+        "Чернешская Федерация"
+    ],
+    "place_of_residence": [
+        "Черноводная область, Черноводск"
+    ],
+    "nationality": "чернешец",
+    "location": "Черноводная область, Черноводск",
+    "political_hour": 80,
+    "reputation": 70,
+    "ambitions": 37,
+    "bio": "Родился в 1990 году (родной город — Черноводск).\nВозглавлял парламентскую фракцию.\nПремьер-министр с 2032 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

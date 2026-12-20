@@ -1,0 +1,91 @@
+{
+    "name": "Алдун",
+    "mayor": "Ярина Рябинева Родионовна",
+    "population": 140,
+    "budget": 1473000,
+    "is_capital": true,
+    "is_regional_capital": true,
+    "location": {
+        "x": 725,
+        "y": 140
+    },
+    "infrastructure": {},
+    "nations": {
+        "Алдоанцы": 0.98,
+        "Вреконы": 0.02
+    },
+    "products": 70000,
+    "geography": {
+        "height": 178,
+        "forests": 0.37,
+        "average_temperature": -15,
+        "purity": 0.85,
+        "resources": {
+            "oil": {
+                "explored": {
+                    "quantity": 400,
+                    "quality": 0.52
+                },
+                "unexplored": {
+                    "quantity": 1093,
+                    "quality": 0.52
+                },
+                "extracted": {
+                    "quantity": 85,
+                    "quality": 0.52
+                }
+            },
+            "iron": {
+                "explored": {
+                    "quantity": 1600,
+                    "quality": 0.68,
+                    "open-pit_extraction": 0.69
+                },
+                "unexplored": {
+                    "quantity": 4491,
+                    "quality": 0.68,
+                    "open-pit_extraction": 0.69
+                },
+                "extracted": {
+                    "quantity": 293,
+                    "quality": 0.68
+                }
+            },
+            "coal": {
+                "explored": {
+                    "quantity": 850,
+                    "quality": 0.42,
+                    "open-pit_extraction": 0.5
+                },
+                "unexplored": {
+                    "quantity": 2147,
+                    "quality": 0.42,
+                    "open-pit_extraction": 0.5
+                },
+                "extracted": {
+                    "quantity": 186,
+                    "quality": 0.42
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 22455
+                },
+                "extracted": {
+                    "quantity": 3117
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 980
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 7,
+        "freedom": -8
+    },
+    "autonomy": 25,
+    "": ""
+}

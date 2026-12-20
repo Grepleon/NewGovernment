@@ -1,0 +1,63 @@
+{
+    "name": "Касым Тулпаров Темирович",
+    "nickname": null,
+    "year": 68,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -4,
+        "freedom": -1
+    },
+    "money": 73000,
+    "party": "Союз трудящихся",
+    "characteristics": [
+        "poor_health",
+        "vindictiveness",
+        "paranoia",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 61,
+        "middle-aged": 42,
+        "elderly": 44,
+        "in_power": 60,
+        "poor": 74,
+        "rich": 41
+    },
+    "support": {
+        "media": 17,
+        "oligarchs": 39,
+        "military": 2,
+        "foreign": 25,
+        "religious": 5
+    },
+    "track": 1,
+    "mind": 103,
+    "old_age": 71,
+    "citizenship": [
+        "Чернешская Федерация"
+    ],
+    "place_of_residence": [
+        "Черноводная область, Черноводск"
+    ],
+    "nationality": "таргут",
+    "location": "Черноводная область, Черноводск",
+    "political_hour": 80,
+    "reputation": 70,
+    "ambitions": 50,
+    "bio": "Родился в 1985 году (родной город — Черноводск).\nБыл прокурором.\nМинистр юстиции с 2047 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

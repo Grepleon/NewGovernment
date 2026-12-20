@@ -1,0 +1,77 @@
+{
+    "name": "Дар-Сафи",
+    "mayor": "Камиль Каримин Хасанович",
+    "population": 100,
+    "budget": 230000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 495,
+        "y": 598
+    },
+    "infrastructure": {},
+    "nations": {
+        "Мирзаты": 0.97,
+        "Фарийцы": 0.01,
+        "Таргуты": 0.01,
+        "Великоземцы": 0.01
+    },
+    "products": 43000,
+    "geography": {
+        "height": 140,
+        "forests": 0.01,
+        "average_temperature": 36,
+        "purity": 0.85,
+        "resources": {
+            "gold": {
+                "explored": {
+                    "quantity": 1700,
+                    "quality": 0.82,
+                    "open-pit_extraction": 0.92
+                },
+                "unexplored": {
+                    "quantity": 3015,
+                    "quality": 0.82,
+                    "open-pit_extraction": 0.92
+                },
+                "extracted": {
+                    "quantity": 298,
+                    "quality": 0.82
+                }
+            },
+            "natural_gas": {
+                "explored": {
+                    "quantity": 150,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 782,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 24,
+                    "quality": 1
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 686
+                },
+                "extracted": {
+                    "quantity": 139
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 980
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 6,
+        "freedom": -8
+    },
+    "autonomy": 25,
+    "": ""
+}

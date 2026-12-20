@@ -1,0 +1,64 @@
+{
+    "name": "Лубава Ельникина Игнатовна",
+    "nickname": null,
+    "year": 55,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -4,
+        "freedom": 2
+    },
+    "money": 43000,
+    "party": "Общинный круг",
+    "characteristics": [
+        "generosity",
+        "erudition",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 66,
+        "middle-aged": 58,
+        "elderly": 36,
+        "in_power": 41,
+        "poor": 64,
+        "rich": 28
+    },
+    "support": {
+        "media": 52,
+        "oligarchs": 11,
+        "military": 10,
+        "foreign": 25,
+        "religious": 16
+    },
+    "track": 5,
+    "mind": 112,
+    "old_age": 79,
+    "citizenship": [
+        "Алдинский Союз Общин"
+    ],
+    "place_of_residence": [
+        "Общинная область, Общинное"
+    ],
+    "nationality": "берендей",
+    "location": "Общинная область, Общинное",
+    "political_hour": 50,
+    "reputation": 75,
+    "ambitions": 65,
+    "bio": "Родилась в 1998 году (родной город — Общинное).\nРаботала на речных перевозках.\nМэр с 2045 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Общинная область, Общинное": 1.16
+    }
+}

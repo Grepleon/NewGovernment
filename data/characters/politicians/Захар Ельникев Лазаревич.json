@@ -1,0 +1,65 @@
+{
+    "name": "Захар Ельникев Лазаревич",
+    "nickname": null,
+    "year": 46,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 6,
+        "freedom": -5
+    },
+    "money": 48000,
+    "party": null,
+    "characteristics": [
+        "generosity",
+        "lisp_speech",
+        "good_health",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 44,
+        "middle-aged": 66,
+        "elderly": 58,
+        "in_power": 43,
+        "poor": 44,
+        "rich": 70
+    },
+    "support": {
+        "media": 40,
+        "oligarchs": 67,
+        "military": 28,
+        "foreign": 3,
+        "religious": 49
+    },
+    "track": 0,
+    "mind": 110,
+    "old_age": 81,
+    "citizenship": [
+        "Берендейская Империя"
+    ],
+    "place_of_residence": [
+        "Смоляная область, Смолянка"
+    ],
+    "nationality": "берендей",
+    "location": "Смоляная область, Смолянка",
+    "political_hour": 80,
+    "reputation": 66,
+    "ambitions": 46,
+    "bio": "Родился в 2007 году (родной город — Смолянка).\nБыл лесничим.\nМэр с 2050 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Смоляная область, Смолянка": 1.27
+    }
+}

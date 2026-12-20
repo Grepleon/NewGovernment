@@ -1,0 +1,63 @@
+{
+    "name": "Добрыня Морозин Всеволодович",
+    "nickname": null,
+    "year": 59,
+    "position": "deputy",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 3,
+        "freedom": -1
+    },
+    "money": 20000,
+    "party": "Союз реформ",
+    "characteristics": [
+        "caution",
+        "charisma",
+        "vindictiveness",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 69,
+        "middle-aged": 55,
+        "elderly": 51,
+        "in_power": 41,
+        "poor": 42,
+        "rich": 69
+    },
+    "support": {
+        "media": 58,
+        "oligarchs": 55,
+        "military": 23,
+        "foreign": 20,
+        "religious": 29
+    },
+    "track": 1,
+    "mind": 112,
+    "old_age": 78,
+    "citizenship": [
+        "Алдонская Республика"
+    ],
+    "place_of_residence": [
+        "Алдонская земля, Алдон"
+    ],
+    "nationality": "алдоанец",
+    "location": "Алдонская земля, Алдон",
+    "political_hour": 70,
+    "reputation": 64,
+    "ambitions": 32,
+    "bio": "Родился в 1994 году (родной город — Алдон).\nВёл независимую газету.\nЛидер партии «Союз реформ».",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

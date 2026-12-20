@@ -1,0 +1,76 @@
+{
+    "name": "Улу-Сарт",
+    "mayor": "Диляра Караина Тимуровна",
+    "population": 240,
+    "budget": 674000,
+    "is_capital": false,
+    "is_regional_capital": true,
+    "location": {
+        "x": 425,
+        "y": 335
+    },
+    "infrastructure": {},
+    "nations": {
+        "Таргуты": 0.92,
+        "Кармиры": 0.01,
+        "Алдоанцы": 0.01,
+        "Великоземцы": 0.04,
+        "Чернешцы": 0.02
+    },
+    "products": 119000,
+    "geography": {
+        "height": 263,
+        "forests": 0.01,
+        "average_temperature": 10,
+        "purity": 0.85,
+        "resources": {
+            "oil": {
+                "explored": {
+                    "quantity": 350,
+                    "quality": 0.4
+                },
+                "unexplored": {
+                    "quantity": 2422,
+                    "quality": 0.4
+                },
+                "extracted": {
+                    "quantity": 7,
+                    "quality": 0.4
+                }
+            },
+            "natural_gas": {
+                "explored": {
+                    "quantity": 850,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 1813,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 68,
+                    "quality": 1
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 534
+                },
+                "extracted": {
+                    "quantity": 131
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 2300
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 3,
+        "freedom": -4
+    },
+    "autonomy": 25,
+    "": ""
+}

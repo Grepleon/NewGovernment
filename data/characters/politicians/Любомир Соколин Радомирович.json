@@ -1,0 +1,62 @@
+{
+    "name": "Любомир Соколин Радомирович",
+    "nickname": null,
+    "year": 58,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 7,
+        "freedom": -4
+    },
+    "money": 99000,
+    "party": "Пограничная стража",
+    "characteristics": [
+        "caution",
+        "erudition",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 30,
+        "middle-aged": 66,
+        "elderly": 53,
+        "in_power": 63,
+        "poor": 22,
+        "rich": 64
+    },
+    "support": {
+        "media": 60,
+        "oligarchs": 70,
+        "military": 52,
+        "foreign": 13,
+        "religious": 36
+    },
+    "track": 0,
+    "mind": 123,
+    "old_age": 79,
+    "citizenship": [
+        "Олдоанская Марка"
+    ],
+    "place_of_residence": [
+        "Пограничная область, Олдоанск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Пограничная область, Олдоанск",
+    "political_hour": 70,
+    "reputation": 76,
+    "ambitions": 40,
+    "bio": "Родился в 1995 году (родной город — Олдоанск).\nКомандовал внутренними войсками.\nМинистр внутренних дел с 2042 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

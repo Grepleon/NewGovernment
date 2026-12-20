@@ -1,0 +1,79 @@
+{
+    "name": "Кораллис",
+    "mayor": "Тахия Парусова Миреновна",
+    "population": 110,
+    "budget": 406000,
+    "is_capital": false,
+    "is_regional_capital": true,
+    "location": {
+        "x": 850,
+        "y": 550
+    },
+    "infrastructure": {},
+    "nations": {
+        "Фарийцы": 0.96,
+        "Приморцы": 0.02,
+        "Мирзаты": 0.01,
+        "Великоземцы": 0.01
+    },
+    "products": 27000,
+    "geography": {
+        "height": 9,
+        "forests": 0.38,
+        "average_temperature": 31,
+        "purity": 0.85,
+        "resources": {
+            "non-ferrous_metals": {
+                "explored": {
+                    "quantity": 1100,
+                    "quality": 0.7,
+                    "open-pit_extraction": 0.75
+                },
+                "unexplored": {
+                    "quantity": 4192,
+                    "quality": 0.7,
+                    "open-pit_extraction": 0.75
+                },
+                "extracted": {
+                    "quantity": 66,
+                    "quality": 0.7
+                }
+            },
+            "gems": {
+                "explored": {
+                    "quantity": 2500,
+                    "quality": 0.61,
+                    "open-pit_extraction": 0.93
+                },
+                "unexplored": {
+                    "quantity": 5426,
+                    "quality": 0.61,
+                    "open-pit_extraction": 0.93
+                },
+                "extracted": {
+                    "quantity": 528,
+                    "quality": 0.61
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 16283
+                },
+                "extracted": {
+                    "quantity": 854
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 1060
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 2,
+        "freedom": 7
+    },
+    "autonomy": 25,
+    "": ""
+}

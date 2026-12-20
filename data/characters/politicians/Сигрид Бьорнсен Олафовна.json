@@ -1,0 +1,64 @@
+{
+    "name": "Сигрид Бьорнсен Олафовна",
+    "nickname": null,
+    "year": 38,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -4,
+        "freedom": 4
+    },
+    "money": 54000,
+    "party": "Ледяной тинг",
+    "characteristics": [
+        "vindictiveness",
+        "charisma",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 67,
+        "middle-aged": 60,
+        "elderly": 57,
+        "in_power": 53,
+        "poor": 66,
+        "rich": 33
+    },
+    "support": {
+        "media": 63,
+        "oligarchs": 32,
+        "military": 0,
+        "foreign": 39,
+        "religious": 8
+    },
+    "track": 7,
+    "mind": 103,
+    "old_age": 80,
+    "citizenship": [
+        "Нордянский Союз"
+    ],
+    "place_of_residence": [
+        "Фьордовая область, Северный Фьорд"
+    ],
+    "nationality": "нордянин",
+    "location": "Фьордовая область, Северный Фьорд",
+    "political_hour": 50,
+    "reputation": 70,
+    "ambitions": 26,
+    "bio": "Родилась в 2015 году (родной город — Северный Фьорд).\nБыла директором крупного предприятия.\nГубернатор области с 2045 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Фьордовая область, Северный Фьорд": 1.06
+    }
+}

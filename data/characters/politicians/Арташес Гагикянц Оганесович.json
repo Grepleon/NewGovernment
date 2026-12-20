@@ -1,0 +1,65 @@
+{
+    "name": "Арташес Гагикянц Оганесович",
+    "nickname": null,
+    "year": 34,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": 2
+    },
+    "money": 16000,
+    "party": "Нагорный союз",
+    "characteristics": [
+        "caution",
+        "paranoia",
+        "lisp_speech",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 60,
+        "middle-aged": 52,
+        "elderly": 39,
+        "in_power": 48,
+        "poor": 49,
+        "rich": 49
+    },
+    "support": {
+        "media": 56,
+        "oligarchs": 27,
+        "military": 7,
+        "foreign": 21,
+        "religious": 28
+    },
+    "track": 1,
+    "mind": 108,
+    "old_age": 81,
+    "citizenship": [
+        "Кармирское Нагорье"
+    ],
+    "place_of_residence": [
+        "Нижнее нагорье, Вардаван"
+    ],
+    "nationality": "кармир",
+    "location": "Нижнее нагорье, Вардаван",
+    "political_hour": 70,
+    "reputation": 91,
+    "ambitions": 26,
+    "bio": "Родился в 2019 году (родной город — Вардаван).\nРаботал на речных перевозках.\nМэр с 2050 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Нижнее нагорье, Вардаван": 1.16
+    }
+}

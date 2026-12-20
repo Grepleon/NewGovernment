@@ -1,0 +1,63 @@
+{
+    "name": "Родион Воронев Семёнович",
+    "nickname": null,
+    "year": 43,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": -6
+    },
+    "money": 89000,
+    "party": "Княжья дружина",
+    "characteristics": [
+        "caution",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 35,
+        "middle-aged": 47,
+        "elderly": 69,
+        "in_power": 61,
+        "poor": 47,
+        "rich": 59
+    },
+    "support": {
+        "media": 44,
+        "oligarchs": 49,
+        "military": 34,
+        "foreign": 10,
+        "religious": 22
+    },
+    "track": 5,
+    "mind": 105,
+    "old_age": 79,
+    "citizenship": [
+        "Алдарское Княжество"
+    ],
+    "place_of_residence": [
+        "Княжеская область, Алдар"
+    ],
+    "nationality": "алдоанец",
+    "location": "Княжеская область, Алдар",
+    "political_hour": 60,
+    "reputation": 67,
+    "ambitions": 31,
+    "bio": "Родился в 2010 году (родной город — Алдар).\nВыдвинулся на выборах от местных жителей.\nГубернатор области с 2045 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Княжеская область, Алдар": 1.11
+    }
+}

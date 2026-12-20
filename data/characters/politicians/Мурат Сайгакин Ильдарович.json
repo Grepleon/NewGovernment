@@ -1,0 +1,62 @@
+{
+    "name": "Мурат Сайгакин Ильдарович",
+    "nickname": null,
+    "year": 44,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 2,
+        "freedom": -7
+    },
+    "money": 86000,
+    "party": "Ханская орда",
+    "characteristics": [
+        "vindictiveness",
+        "lisp_speech",
+        "poor_health"
+    ],
+    "popularity": {
+        "youth": 45,
+        "middle-aged": 69,
+        "elderly": 58,
+        "in_power": 59,
+        "poor": 51,
+        "rich": 47
+    },
+    "support": {
+        "media": 37,
+        "oligarchs": 64,
+        "military": 43,
+        "foreign": 2,
+        "religious": 36
+    },
+    "track": 6,
+    "mind": 100,
+    "old_age": 71,
+    "citizenship": [
+        "Алдавское Ханство"
+    ],
+    "place_of_residence": [
+        "Ханская область, Алдавск"
+    ],
+    "nationality": "таргут",
+    "location": "Ханская область, Алдавск",
+    "political_hour": 70,
+    "reputation": 54,
+    "ambitions": 53,
+    "bio": "Родился в 2009 году (родной город — Алдавск).\nРуководил службой безопасности порта.\nМинистр внутренних дел с 2047 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

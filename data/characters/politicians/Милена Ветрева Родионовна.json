@@ -1,0 +1,63 @@
+{
+    "name": "Милена Ветрева Родионовна",
+    "nickname": null,
+    "year": 62,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -4,
+        "freedom": 6
+    },
+    "money": 102000,
+    "party": "Ледяной тинг",
+    "characteristics": [
+        "generosity",
+        "lisp_speech",
+        "vindictiveness",
+        "poor_health"
+    ],
+    "popularity": {
+        "youth": 47,
+        "middle-aged": 54,
+        "elderly": 36,
+        "in_power": 61,
+        "poor": 71,
+        "rich": 35
+    },
+    "support": {
+        "media": 56,
+        "oligarchs": 24,
+        "military": 0,
+        "foreign": 29,
+        "religious": 0
+    },
+    "track": 0,
+    "mind": 103,
+    "old_age": 74,
+    "citizenship": [
+        "Нордянский Союз"
+    ],
+    "place_of_residence": [
+        "Фьордовая область, Северный Фьорд"
+    ],
+    "nationality": "великоземец",
+    "location": "Фьордовая область, Северный Фьорд",
+    "political_hour": 160,
+    "reputation": 64,
+    "ambitions": 57,
+    "bio": "Родилась в 1991 году (родной город — Северный Фьорд).\nСлужила судьёй.\nМинистр юстиции с 2024 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

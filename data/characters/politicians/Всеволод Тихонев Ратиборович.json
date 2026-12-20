@@ -1,0 +1,63 @@
+{
+    "name": "Всеволод Тихонев Ратиборович",
+    "nickname": null,
+    "year": 39,
+    "position": "deputy",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -2,
+        "freedom": 4
+    },
+    "money": 55000,
+    "party": "Вече Алдара",
+    "characteristics": [
+        "caution",
+        "generosity",
+        "good_health",
+        "charisma"
+    ],
+    "popularity": {
+        "youth": 78,
+        "middle-aged": 78,
+        "elderly": 66,
+        "in_power": 32,
+        "poor": 81,
+        "rich": 41
+    },
+    "support": {
+        "media": 52,
+        "oligarchs": 21,
+        "military": 1,
+        "foreign": 37,
+        "religious": 15
+    },
+    "track": 0,
+    "mind": 101,
+    "old_age": 83,
+    "citizenship": [
+        "Алдарское Княжество"
+    ],
+    "place_of_residence": [
+        "Княжеская область, Алдар"
+    ],
+    "nationality": "алдоанец",
+    "location": "Княжеская область, Алдар",
+    "political_hour": 160,
+    "reputation": 78,
+    "ambitions": 79,
+    "bio": "Родился в 2014 году (родной город — Алдар).\nВыступал с речами против коррупции.\nЛидер партии «Вече Алдара».",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

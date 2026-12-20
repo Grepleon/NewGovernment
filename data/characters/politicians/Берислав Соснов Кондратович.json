@@ -1,0 +1,62 @@
+{
+    "name": "Берислав Соснов Кондратович",
+    "nickname": null,
+    "year": 57,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": 2
+    },
+    "money": 55000,
+    "party": "Герцогский совет",
+    "characteristics": [
+        "paranoia",
+        "good_health",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 65,
+        "middle-aged": 44,
+        "elderly": 53,
+        "in_power": 47,
+        "poor": 35,
+        "rich": 44
+    },
+    "support": {
+        "media": 26,
+        "oligarchs": 61,
+        "military": 14,
+        "foreign": 18,
+        "religious": 16
+    },
+    "track": 0,
+    "mind": 109,
+    "old_age": 81,
+    "citizenship": [
+        "Алдеция"
+    ],
+    "place_of_residence": [
+        "Герцогская область, Алдеград"
+    ],
+    "nationality": "берендей",
+    "location": "Герцогская область, Алдеград",
+    "political_hour": 120,
+    "reputation": 58,
+    "ambitions": 65,
+    "bio": "Родился в 1996 году (родной город — Алдеград).\nВозглавлял парламентскую фракцию.\nПремьер-министр с 2045 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

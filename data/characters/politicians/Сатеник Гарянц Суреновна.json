@@ -1,0 +1,62 @@
+{
+    "name": "Сатеник Гарянц Суреновна",
+    "nickname": null,
+    "year": 65,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -1,
+        "freedom": 4
+    },
+    "money": 109000,
+    "party": "Нагорный союз",
+    "characteristics": [
+        "vindictiveness",
+        "clever",
+        "lawyer"
+    ],
+    "popularity": {
+        "youth": 51,
+        "middle-aged": 67,
+        "elderly": 52,
+        "in_power": 44,
+        "poor": 63,
+        "rich": 45
+    },
+    "support": {
+        "media": 35,
+        "oligarchs": 52,
+        "military": 12,
+        "foreign": 24,
+        "religious": 26
+    },
+    "track": 0,
+    "mind": 118,
+    "old_age": 82,
+    "citizenship": [
+        "Кармирское Нагорье"
+    ],
+    "place_of_residence": [
+        "Верхнее нагорье, Эребан"
+    ],
+    "nationality": "кармир",
+    "location": "Верхнее нагорье, Эребан",
+    "political_hour": 120,
+    "reputation": 72,
+    "ambitions": 16,
+    "bio": "Родилась в 1988 году (родной город — Эребан).\nПреподавала право.\nМинистр юстиции с 2037 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

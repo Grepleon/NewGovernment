@@ -1,0 +1,65 @@
+{
+    "name": "Рашид Джабаради Азизович",
+    "nickname": null,
+    "year": 65,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 9,
+        "freedom": -8
+    },
+    "money": 29000,
+    "party": "Диван эмира",
+    "characteristics": [
+        "vindictiveness",
+        "good_health",
+        "lisp_speech",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 38,
+        "middle-aged": 58,
+        "elderly": 73,
+        "in_power": 39,
+        "poor": 20,
+        "rich": 82
+    },
+    "support": {
+        "media": 56,
+        "oligarchs": 77,
+        "military": 57,
+        "foreign": 7,
+        "religious": 44
+    },
+    "track": 0,
+    "mind": 110,
+    "old_age": 81,
+    "citizenship": [
+        "Мирзатский Эмират"
+    ],
+    "place_of_residence": [
+        "Песчаный вилайет, Эль-Оазис"
+    ],
+    "nationality": "мирзат",
+    "location": "Песчаный вилайет, Эль-Оазис",
+    "political_hour": 160,
+    "reputation": 56,
+    "ambitions": 53,
+    "bio": "Родился в 1988 году (родной город — Эль-Оазис).\nВодил караваны.\nМэр с 2042 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Песчаный вилайет, Эль-Оазис": 1.3
+    }
+}

@@ -1,0 +1,65 @@
+{
+    "name": "Святогор Вьюгин Глебович",
+    "nickname": null,
+    "year": 58,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -5,
+        "freedom": 0
+    },
+    "money": 87000,
+    "party": "Общинный круг",
+    "characteristics": [
+        "caution",
+        "lisp_speech",
+        "charisma",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 54,
+        "middle-aged": 75,
+        "elderly": 48,
+        "in_power": 46,
+        "poor": 78,
+        "rich": 51
+    },
+    "support": {
+        "media": 72,
+        "oligarchs": 13,
+        "military": 5,
+        "foreign": 31,
+        "religious": 14
+    },
+    "track": 1,
+    "mind": 107,
+    "old_age": 82,
+    "citizenship": [
+        "Алдинский Союз Общин"
+    ],
+    "place_of_residence": [
+        "Общинная область, Алдинск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Общинная область, Алдинск",
+    "political_hour": 80,
+    "reputation": 79,
+    "ambitions": 51,
+    "bio": "Родился в 1995 году (родной город — Алдинск).\nВыдвинулся на выборах от местных жителей.\nГубернатор области с 2043 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Общинная область, Алдинск": 1.18
+    }
+}

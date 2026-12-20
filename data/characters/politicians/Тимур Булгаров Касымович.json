@@ -1,0 +1,62 @@
+{
+    "name": "Тимур Булгаров Касымович",
+    "nickname": null,
+    "year": 43,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": -4
+    },
+    "money": 95000,
+    "party": "Золотой курултай",
+    "characteristics": [
+        "paranoia",
+        "caution",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 41,
+        "middle-aged": 68,
+        "elderly": 66,
+        "in_power": 66,
+        "poor": 43,
+        "rich": 65
+    },
+    "support": {
+        "media": 39,
+        "oligarchs": 55,
+        "military": 45,
+        "foreign": 10,
+        "religious": 32
+    },
+    "track": 0,
+    "mind": 107,
+    "old_age": 82,
+    "citizenship": [
+        "Таргутская Конфедерация"
+    ],
+    "place_of_residence": [
+        "Серебряная степь, Ак-Тарган"
+    ],
+    "nationality": "таргут",
+    "location": "Серебряная степь, Ак-Тарган",
+    "political_hour": 60,
+    "reputation": 82,
+    "ambitions": 71,
+    "bio": "Родился в 2010 году (родной город — Ак-Тарган).\nСлужил в полиции и дослужился до начальника управления.\nМинистр внутренних дел с 2046 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

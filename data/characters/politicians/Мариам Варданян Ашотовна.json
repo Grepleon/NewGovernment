@@ -1,0 +1,65 @@
+{
+    "name": "Мариам Варданян Ашотовна",
+    "nickname": null,
+    "year": 65,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 2,
+        "freedom": 0
+    },
+    "money": 43000,
+    "party": "Свободные вершины",
+    "characteristics": [
+        "paranoia",
+        "poor_health",
+        "vindictiveness",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 49,
+        "middle-aged": 69,
+        "elderly": 42,
+        "in_power": 54,
+        "poor": 49,
+        "rich": 65
+    },
+    "support": {
+        "media": 20,
+        "oligarchs": 49,
+        "military": 21,
+        "foreign": 34,
+        "religious": 14
+    },
+    "track": 7,
+    "mind": 112,
+    "old_age": 69,
+    "citizenship": [
+        "Кармирское Нагорье"
+    ],
+    "place_of_residence": [
+        "Верхнее нагорье, Эребан"
+    ],
+    "nationality": "кармир",
+    "location": "Верхнее нагорье, Эребан",
+    "political_hour": 120,
+    "reputation": 61,
+    "ambitions": 36,
+    "bio": "Родилась в 1988 году (родной город — Эребан).\nРаботала на горных рудниках.\nМэр с 2027 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Верхнее нагорье, Эребан": 1.34
+    }
+}

@@ -1,0 +1,63 @@
+{
+    "name": "Злата Воронова Ярославовна",
+    "nickname": null,
+    "year": 47,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": 9
+    },
+    "money": 55000,
+    "party": "Прибрежная коалиция",
+    "characteristics": [
+        "caution",
+        "vindictiveness",
+        "erudition",
+        "lawyer"
+    ],
+    "popularity": {
+        "youth": 82,
+        "middle-aged": 46,
+        "elderly": 45,
+        "in_power": 48,
+        "poor": 51,
+        "rich": 55
+    },
+    "support": {
+        "media": 25,
+        "oligarchs": 70,
+        "military": 3,
+        "foreign": 54,
+        "religious": 23
+    },
+    "track": 0,
+    "mind": 114,
+    "old_age": 82,
+    "citizenship": [
+        "Фарийская Республика"
+    ],
+    "place_of_residence": [
+        "Западные острова, Порт-Фар"
+    ],
+    "nationality": "великоземец",
+    "location": "Западные острова, Порт-Фар",
+    "political_hour": 120,
+    "reputation": 74,
+    "ambitions": 40,
+    "bio": "Родилась в 2006 году (родной город — Порт-Фар).\nСлужила судьёй.\nМинистр юстиции с 2036 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

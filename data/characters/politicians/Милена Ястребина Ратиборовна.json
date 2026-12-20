@@ -1,0 +1,62 @@
+{
+    "name": "Милена Ястребина Ратиборовна",
+    "nickname": null,
+    "year": 64,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": -3
+    },
+    "money": 85000,
+    "party": "Пограничная стража",
+    "characteristics": [
+        "generosity",
+        "charisma",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 69,
+        "middle-aged": 69,
+        "elderly": 73,
+        "in_power": 72,
+        "poor": 54,
+        "rich": 69
+    },
+    "support": {
+        "media": 43,
+        "oligarchs": 66,
+        "military": 72,
+        "foreign": 20,
+        "religious": 37
+    },
+    "track": 5,
+    "mind": 103,
+    "old_age": 79,
+    "citizenship": [
+        "Олдоанская Марка"
+    ],
+    "place_of_residence": [
+        "Пограничная область, Олдоанск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Пограничная область, Олдоанск",
+    "political_hour": 70,
+    "reputation": 82,
+    "ambitions": 37,
+    "bio": "Родилась в 1989 году (родной город — Олдоанск).\nСоздавала армию страны с нуля.\nМинистр обороны с 2042 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

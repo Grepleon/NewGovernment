@@ -1,0 +1,91 @@
+{
+    "name": "Тигранаван",
+    "mayor": "Арам Хачянц Тигранович",
+    "population": 100,
+    "budget": 121000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 395,
+        "y": 240
+    },
+    "infrastructure": {},
+    "nations": {
+        "Кармиры": 0.74,
+        "Таргуты": 0.26
+    },
+    "products": 24000,
+    "geography": {
+        "height": 99,
+        "forests": 0.2,
+        "average_temperature": -3,
+        "purity": 0.85,
+        "resources": {
+            "coal": {
+                "explored": {
+                    "quantity": 2250,
+                    "quality": 0.41,
+                    "open-pit_extraction": 0.93
+                },
+                "unexplored": {
+                    "quantity": 4216,
+                    "quality": 0.41,
+                    "open-pit_extraction": 0.93
+                },
+                "extracted": {
+                    "quantity": 185,
+                    "quality": 0.41
+                }
+            },
+            "oil": {
+                "explored": {
+                    "quantity": 1500,
+                    "quality": 0.7
+                },
+                "unexplored": {
+                    "quantity": 5382,
+                    "quality": 0.7
+                },
+                "extracted": {
+                    "quantity": 315,
+                    "quality": 0.7
+                }
+            },
+            "iron": {
+                "explored": {
+                    "quantity": 1450,
+                    "quality": 0.43,
+                    "open-pit_extraction": 0.23
+                },
+                "unexplored": {
+                    "quantity": 6632,
+                    "quality": 0.43,
+                    "open-pit_extraction": 0.23
+                },
+                "extracted": {
+                    "quantity": 334,
+                    "quality": 0.43
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 10133
+                },
+                "extracted": {
+                    "quantity": 858
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 1150
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 1,
+        "freedom": 3
+    },
+    "autonomy": 25,
+    "": ""
+}

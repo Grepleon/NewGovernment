@@ -1,0 +1,62 @@
+{
+    "name": "Темир Тохтамбаев Азатович",
+    "nickname": null,
+    "year": 43,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 3,
+        "freedom": -5
+    },
+    "money": 68000,
+    "party": "Золотой курултай",
+    "characteristics": [
+        "lisp_speech",
+        "generosity",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 28,
+        "middle-aged": 50,
+        "elderly": 65,
+        "in_power": 56,
+        "poor": 47,
+        "rich": 66
+    },
+    "support": {
+        "media": 31,
+        "oligarchs": 51,
+        "military": 74,
+        "foreign": 19,
+        "religious": 26
+    },
+    "track": 0,
+    "mind": 101,
+    "old_age": 80,
+    "citizenship": [
+        "Таргутская Конфедерация"
+    ],
+    "place_of_residence": [
+        "Серебряная степь, Ак-Тарган"
+    ],
+    "nationality": "таргут",
+    "location": "Серебряная степь, Ак-Тарган",
+    "political_hour": 70,
+    "reputation": 68,
+    "ambitions": 61,
+    "bio": "Родился в 2010 году (родной город — Ак-Тарган).\nУчаствовал в войне 2034 года на стороне своей страны.\nМинистр обороны с 2040 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

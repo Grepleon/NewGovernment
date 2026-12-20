@@ -1,0 +1,65 @@
+{
+    "name": "Торвальд Сигурсон Бьорнович",
+    "nickname": null,
+    "year": 71,
+    "position": "ruler",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -5,
+        "freedom": 5
+    },
+    "money": 305000,
+    "party": "Ледяной тинг",
+    "characteristics": [
+        "generosity",
+        "poor_health",
+        "lisp_speech",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 58,
+        "middle-aged": 45,
+        "elderly": 36,
+        "in_power": 58,
+        "poor": 74,
+        "rich": 33
+    },
+    "support": {
+        "media": 41,
+        "oligarchs": 19,
+        "military": 28,
+        "foreign": 34,
+        "religious": 7
+    },
+    "track": 3,
+    "mind": 106,
+    "old_age": 74,
+    "citizenship": [
+        "Нордянский Союз"
+    ],
+    "place_of_residence": [
+        "Фьордовая область, Северный Фьорд"
+    ],
+    "nationality": "нордянин",
+    "location": "Фьордовая область, Северный Фьорд",
+    "political_hour": 160,
+    "reputation": 69,
+    "ambitions": 68,
+    "bio": "Родился в 1982 году (родной город — Северный Фьорд).\nБыл купцом и общественным деятелем, стал лицом нации.\nК власти пришёл объединив прибрежные кланы в союз.\nВерховный ярл с 2038 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Фьордовая область, Северный Фьорд": 1.05
+    }
+}

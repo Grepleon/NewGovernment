@@ -1,0 +1,74 @@
+{
+    "name": "Горькая Пристань",
+    "mayor": "Ратибор Руднин Игоревич",
+    "population": 200,
+    "budget": 375000,
+    "is_capital": false,
+    "is_regional_capital": true,
+    "location": {
+        "x": 440,
+        "y": 505
+    },
+    "infrastructure": {},
+    "nations": {
+        "Чернешцы": 0.82,
+        "Великоземцы": 0.02,
+        "Мирзаты": 0.16
+    },
+    "products": 86000,
+    "geography": {
+        "height": 5,
+        "forests": 0.12,
+        "average_temperature": 29,
+        "purity": 0.85,
+        "resources": {
+            "natural_gas": {
+                "explored": {
+                    "quantity": 250,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 1694,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 5,
+                    "quality": 1
+                }
+            },
+            "oil": {
+                "explored": {
+                    "quantity": 1400,
+                    "quality": 0.82
+                },
+                "unexplored": {
+                    "quantity": 6458,
+                    "quality": 0.82
+                },
+                "extracted": {
+                    "quantity": 165,
+                    "quality": 0.82
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 7173
+                },
+                "extracted": {
+                    "quantity": 959
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 1940
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": -3,
+        "freedom": -2
+    },
+    "autonomy": 25,
+    "": ""
+}

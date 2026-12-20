@@ -1,0 +1,65 @@
+{
+    "name": "Прохор Леснин Тихонович",
+    "nickname": null,
+    "year": 65,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 3,
+        "freedom": -6
+    },
+    "money": 70000,
+    "party": null,
+    "characteristics": [
+        "poor_health",
+        "generosity",
+        "caution",
+        "charisma"
+    ],
+    "popularity": {
+        "youth": 62,
+        "middle-aged": 53,
+        "elderly": 69,
+        "in_power": 54,
+        "poor": 68,
+        "rich": 62
+    },
+    "support": {
+        "media": 77,
+        "oligarchs": 55,
+        "military": 28,
+        "foreign": 16,
+        "religious": 26
+    },
+    "track": 7,
+    "mind": 105,
+    "old_age": 70,
+    "citizenship": [
+        "Берендейская Империя"
+    ],
+    "place_of_residence": [
+        "Дубравная область, Берендеево"
+    ],
+    "nationality": "берендей",
+    "location": "Дубравная область, Берендеево",
+    "political_hour": 160,
+    "reputation": 85,
+    "ambitions": 27,
+    "bio": "Родился в 1988 году (родной город — Берендеево).\nУправлял областным хозяйством.\nГубернатор области с 2024 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Дубравная область, Берендеево": 1.18
+    }
+}

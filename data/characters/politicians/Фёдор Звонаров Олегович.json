@@ -1,0 +1,62 @@
+{
+    "name": "Фёдор Звонаров Олегович",
+    "nickname": null,
+    "year": 68,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": -4
+    },
+    "money": 91000,
+    "party": "Княжья дружина",
+    "characteristics": [
+        "poor_health",
+        "generosity",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 27,
+        "middle-aged": 40,
+        "elderly": 64,
+        "in_power": 64,
+        "poor": 60,
+        "rich": 64
+    },
+    "support": {
+        "media": 55,
+        "oligarchs": 45,
+        "military": 22,
+        "foreign": 8,
+        "religious": 29
+    },
+    "track": 0,
+    "mind": 102,
+    "old_age": 74,
+    "citizenship": [
+        "Алдарское Княжество"
+    ],
+    "place_of_residence": [
+        "Княжеская область, Алдар"
+    ],
+    "nationality": "алдоанец",
+    "location": "Княжеская область, Алдар",
+    "political_hour": 160,
+    "reputation": 84,
+    "ambitions": 47,
+    "bio": "Родился в 1985 году (родной город — Алдар).\nРуководил крупной компанией.\nПремьер-министр с 2018 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

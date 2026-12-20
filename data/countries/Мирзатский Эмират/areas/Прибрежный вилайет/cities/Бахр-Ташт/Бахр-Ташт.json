@@ -1,0 +1,75 @@
+{
+    "name": "Бахр-Ташт",
+    "mayor": "Карим Закиради Камилевич",
+    "population": 260,
+    "budget": 703000,
+    "is_capital": false,
+    "is_regional_capital": true,
+    "location": {
+        "x": 662,
+        "y": 588
+    },
+    "infrastructure": {},
+    "nations": {
+        "Мирзаты": 0.97,
+        "Фарийцы": 0.01,
+        "Таргуты": 0.01,
+        "Великоземцы": 0.01
+    },
+    "products": 128000,
+    "geography": {
+        "height": 18,
+        "forests": 0.35,
+        "average_temperature": 34,
+        "purity": 0.85,
+        "resources": {
+            "natural_gas": {
+                "explored": {
+                    "quantity": 2400,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 6812,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 457,
+                    "quality": 1
+                }
+            },
+            "oil": {
+                "explored": {
+                    "quantity": 1250,
+                    "quality": 0.9
+                },
+                "unexplored": {
+                    "quantity": 5080,
+                    "quality": 0.9
+                },
+                "extracted": {
+                    "quantity": 206,
+                    "quality": 0.9
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 19380
+                },
+                "extracted": {
+                    "quantity": 1980
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 1940
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 8,
+        "freedom": -9
+    },
+    "autonomy": 25,
+    "": ""
+}

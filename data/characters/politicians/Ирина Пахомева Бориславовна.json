@@ -1,0 +1,63 @@
+{
+    "name": "Ирина Пахомева Бориславовна",
+    "nickname": null,
+    "year": 45,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": 7
+    },
+    "money": 82000,
+    "party": "Вольный круг",
+    "characteristics": [
+        "poor_health",
+        "generosity",
+        "charisma",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 64,
+        "middle-aged": 70,
+        "elderly": 60,
+        "in_power": 61,
+        "poor": 75,
+        "rich": 49
+    },
+    "support": {
+        "media": 66,
+        "oligarchs": 45,
+        "military": 39,
+        "foreign": 33,
+        "religious": 18
+    },
+    "track": 0,
+    "mind": 103,
+    "old_age": 72,
+    "citizenship": [
+        "Алдорская Вольница"
+    ],
+    "place_of_residence": [
+        "Вольная область, Алдор"
+    ],
+    "nationality": "алдоанец",
+    "location": "Вольная область, Алдор",
+    "political_hour": 160,
+    "reputation": 60,
+    "ambitions": 28,
+    "bio": "Родилась в 2008 году (родной город — Алдор).\nУчаствовала в войне 2034 года на стороне своей страны.\nМинистр обороны с 2038 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

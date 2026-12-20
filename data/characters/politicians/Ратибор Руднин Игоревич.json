@@ -1,0 +1,65 @@
+{
+    "name": "Ратибор Руднин Игоревич",
+    "nickname": null,
+    "year": 59,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": 2
+    },
+    "money": 26000,
+    "party": "Чернешские либералы",
+    "characteristics": [
+        "clever",
+        "paranoia",
+        "charisma",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 79,
+        "middle-aged": 59,
+        "elderly": 67,
+        "in_power": 64,
+        "poor": 65,
+        "rich": 67
+    },
+    "support": {
+        "media": 41,
+        "oligarchs": 40,
+        "military": 15,
+        "foreign": 36,
+        "religious": 23
+    },
+    "track": 0,
+    "mind": 117,
+    "old_age": 78,
+    "citizenship": [
+        "Чернешская Федерация"
+    ],
+    "place_of_residence": [
+        "Южная область, Горькая Пристань"
+    ],
+    "nationality": "чернешец",
+    "location": "Южная область, Горькая Пристань",
+    "political_hour": 50,
+    "reputation": 63,
+    "ambitions": 64,
+    "bio": "Родился в 1994 году (родной город — Горькая Пристань).\nБыл капитаном рыболовного судна.\nМэр с 2028 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Южная область, Горькая Пристань": 1.26
+    }
+}

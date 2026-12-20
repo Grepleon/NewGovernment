@@ -1,0 +1,27 @@
+{
+  "name": "Чернешская Федерация",
+  "name_capital": "Черноводск",
+  "areas": [
+    "Черноводная область",
+    "Южная область"
+  ],
+  "officials": {
+    "ruler": "Ильдар Булгарев Темирович",
+    "ministry_of_finance": "Фёдор Глухаров Милошович",
+    "ministry_of_internal_affairs": "Добрыня Туманин Миронович",
+    "ministry_of_foreign_affairs": "Зорана Озёрева Радомировна",
+    "ministry_of_defence": "Любомир Стрельцов Платонович",
+    "ministry_of_social_policy": "Милош Озёров Семёнович",
+    "ministry_of_justice": "Касым Тулпаров Темирович",
+    "prime_minister": "Глеб Клёнев Прохорович",
+    "head_of_cb": "Лада Стужева Матвеевна"
+  },
+  "budget": 335000000,
+  "costs": {},
+  "color": "#64c8c8",
+  "falsifications": {
+    "ruler": 1.2,
+    "ruling_party": 1.15
+  },
+  "next_vote": "07:00 25.9.2055"
+}

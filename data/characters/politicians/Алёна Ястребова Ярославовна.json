@@ -1,0 +1,62 @@
+{
+    "name": "Алёна Ястребова Ярославовна",
+    "nickname": null,
+    "year": 48,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 8,
+        "freedom": -7
+    },
+    "money": 107000,
+    "party": "Царская воля",
+    "characteristics": [
+        "lisp_speech",
+        "clever",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 40,
+        "middle-aged": 54,
+        "elderly": 79,
+        "in_power": 55,
+        "poor": 31,
+        "rich": 80
+    },
+    "support": {
+        "media": 46,
+        "oligarchs": 92,
+        "military": 48,
+        "foreign": 5,
+        "religious": 38
+    },
+    "track": 0,
+    "mind": 121,
+    "old_age": 82,
+    "citizenship": [
+        "Алдунское Царство"
+    ],
+    "place_of_residence": [
+        "Царская область, Алдун"
+    ],
+    "nationality": "великоземец",
+    "location": "Царская область, Алдун",
+    "political_hour": 60,
+    "reputation": 70,
+    "ambitions": 27,
+    "bio": "Родилась в 2005 году (родной город — Алдун).\nПрошла путь от чиновника до главы правительства.\nПремьер-министр с 2037 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

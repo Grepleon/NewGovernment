@@ -1,0 +1,79 @@
+{
+    "name": "Порт-Фар",
+    "mayor": "Иола Лагунова Ровеновна",
+    "population": 380,
+    "budget": 1746000,
+    "is_capital": true,
+    "is_regional_capital": true,
+    "location": {
+        "x": 795,
+        "y": 530
+    },
+    "infrastructure": {},
+    "nations": {
+        "Фарийцы": 0.96,
+        "Приморцы": 0.02,
+        "Мирзаты": 0.01,
+        "Великоземцы": 0.01
+    },
+    "products": 244000,
+    "geography": {
+        "height": 82,
+        "forests": 0.36,
+        "average_temperature": 30,
+        "purity": 0.85,
+        "resources": {
+            "non-ferrous_metals": {
+                "explored": {
+                    "quantity": 2950,
+                    "quality": 0.9,
+                    "open-pit_extraction": 0.88
+                },
+                "unexplored": {
+                    "quantity": 8765,
+                    "quality": 0.9,
+                    "open-pit_extraction": 0.88
+                },
+                "extracted": {
+                    "quantity": 360,
+                    "quality": 0.9
+                }
+            },
+            "gold": {
+                "explored": {
+                    "quantity": 2950,
+                    "quality": 0.37,
+                    "open-pit_extraction": 0.89
+                },
+                "unexplored": {
+                    "quantity": 6279,
+                    "quality": 0.37,
+                    "open-pit_extraction": 0.89
+                },
+                "extracted": {
+                    "quantity": 177,
+                    "quality": 0.37
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 19855
+                },
+                "extracted": {
+                    "quantity": 4303
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 3880
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 0,
+        "freedom": 7
+    },
+    "autonomy": 25,
+    "": ""
+}

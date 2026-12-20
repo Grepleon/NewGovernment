@@ -1,0 +1,63 @@
+{
+    "name": "Наира Арамян Суреновна",
+    "nickname": null,
+    "year": 49,
+    "position": "head_cb",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": 1
+    },
+    "money": 120000,
+    "party": null,
+    "characteristics": [
+        "vindictiveness",
+        "generosity",
+        "erudition",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 60,
+        "middle-aged": 41,
+        "elderly": 41,
+        "in_power": 68,
+        "poor": 39,
+        "rich": 64
+    },
+    "support": {
+        "media": 43,
+        "oligarchs": 70,
+        "military": 18,
+        "foreign": 34,
+        "religious": 37
+    },
+    "track": 8,
+    "mind": 107,
+    "old_age": 82,
+    "citizenship": [
+        "Кармирское Нагорье"
+    ],
+    "place_of_residence": [
+        "Верхнее нагорье, Эребан"
+    ],
+    "nationality": "кармир",
+    "location": "Верхнее нагорье, Эребан",
+    "political_hour": 60,
+    "reputation": 62,
+    "ambitions": 47,
+    "bio": "Родилась в 2004 году (родной город — Эребан).\nМного лет управляла резервами страны.\nГлава Центробанка с 2048 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

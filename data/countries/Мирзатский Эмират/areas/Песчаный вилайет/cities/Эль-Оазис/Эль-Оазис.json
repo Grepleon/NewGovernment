@@ -1,0 +1,77 @@
+{
+    "name": "Эль-Оазис",
+    "mayor": "Рашид Джабаради Азизович",
+    "population": 90,
+    "budget": 350000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 505,
+        "y": 550
+    },
+    "infrastructure": {},
+    "nations": {
+        "Мирзаты": 0.86,
+        "Чернешцы": 0.14
+    },
+    "products": 16000,
+    "geography": {
+        "height": 275,
+        "forests": 0.0,
+        "average_temperature": 30,
+        "purity": 0.85,
+        "resources": {
+            "uranium": {
+                "explored": {
+                    "quantity": 150,
+                    "quality": 0.35,
+                    "open-pit_extraction": 1.0
+                },
+                "unexplored": {
+                    "quantity": 461,
+                    "quality": 0.35,
+                    "open-pit_extraction": 1.0
+                },
+                "extracted": {
+                    "quantity": 15,
+                    "quality": 0.35
+                }
+            },
+            "gold": {
+                "explored": {
+                    "quantity": 2700,
+                    "quality": 0.54,
+                    "open-pit_extraction": 0.95
+                },
+                "unexplored": {
+                    "quantity": 7458,
+                    "quality": 0.54,
+                    "open-pit_extraction": 0.95
+                },
+                "extracted": {
+                    "quantity": 411,
+                    "quality": 0.54
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 0
+                },
+                "extracted": {
+                    "quantity": 0
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 1050
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 5,
+        "freedom": -6
+    },
+    "autonomy": 25,
+    "": ""
+}

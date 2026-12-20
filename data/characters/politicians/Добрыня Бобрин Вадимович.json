@@ -1,0 +1,65 @@
+{
+    "name": "Добрыня Бобрин Вадимович",
+    "nickname": null,
+    "year": 32,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": 3
+    },
+    "money": 40000,
+    "party": "Чернешские либералы",
+    "characteristics": [
+        "caution",
+        "poor_health",
+        "clever",
+        "charisma"
+    ],
+    "popularity": {
+        "youth": 69,
+        "middle-aged": 72,
+        "elderly": 43,
+        "in_power": 58,
+        "poor": 63,
+        "rich": 57
+    },
+    "support": {
+        "media": 47,
+        "oligarchs": 54,
+        "military": 20,
+        "foreign": 41,
+        "religious": 30
+    },
+    "track": 7,
+    "mind": 118,
+    "old_age": 74,
+    "citizenship": [
+        "Чернешская Федерация"
+    ],
+    "place_of_residence": [
+        "Южная область, Угольный"
+    ],
+    "nationality": "чернешец",
+    "location": "Южная область, Угольный",
+    "political_hour": 80,
+    "reputation": 82,
+    "ambitions": 39,
+    "bio": "Родился в 2021 году (родной город — Угольный).\nРуководил фермерским хозяйством.\nМэр с 2052 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Южная область, Угольный": 1.17
+    }
+}

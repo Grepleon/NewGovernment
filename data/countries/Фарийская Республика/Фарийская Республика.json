@@ -1,0 +1,27 @@
+{
+  "name": "Фарийская Республика",
+  "name_capital": "Порт-Фар",
+  "areas": [
+    "Западные острова",
+    "Восточные острова"
+  ],
+  "officials": {
+    "ruler": "Салим Маликади Рашидович",
+    "ministry_of_finance": "Савар Бухтин Лаванович",
+    "ministry_of_internal_affairs": "Тахия Шхерина Лавановна",
+    "ministry_of_foreign_affairs": "Мирен Атоллов Саварович",
+    "ministry_of_defence": "Нала Пенова Саваровна",
+    "ministry_of_social_policy": "Мирана Дельфинина Миреновна",
+    "ministry_of_justice": "Злата Воронова Ярославовна",
+    "prime_minister": "Орен Якоров Миренович",
+    "head_of_cb": "Мелия Коралова Тавасовна"
+  },
+  "budget": 304000000,
+  "costs": {},
+  "color": "#ff78aa",
+  "falsifications": {
+    "ruler": 1.0,
+    "ruling_party": 1.0
+  },
+  "next_vote": "07:00 13.3.2055"
+}

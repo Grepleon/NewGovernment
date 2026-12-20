@@ -1,0 +1,63 @@
+{
+    "name": "Фрида Гуннарсен Гуннаровна",
+    "nickname": null,
+    "year": 37,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 3,
+        "freedom": 0
+    },
+    "money": 34000,
+    "party": "Сыны фьордов",
+    "characteristics": [
+        "stupid",
+        "lisp_speech"
+    ],
+    "popularity": {
+        "youth": 35,
+        "middle-aged": 59,
+        "elderly": 65,
+        "in_power": 51,
+        "poor": 43,
+        "rich": 58
+    },
+    "support": {
+        "media": 42,
+        "oligarchs": 58,
+        "military": 25,
+        "foreign": 21,
+        "religious": 29
+    },
+    "track": 12,
+    "mind": 96,
+    "old_age": 82,
+    "citizenship": [
+        "Нордянский Союз"
+    ],
+    "place_of_residence": [
+        "Ледяная область, Ингварбург"
+    ],
+    "nationality": "нордянин",
+    "location": "Ледяная область, Ингварбург",
+    "political_hour": 120,
+    "reputation": 70,
+    "ambitions": 55,
+    "bio": "Родилась в 2016 году (родной город — Ингварбург).\nХодила на промысел во льдах.\nМэр с 2047 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Ледяная область, Ингварбург": 1.11
+    }
+}

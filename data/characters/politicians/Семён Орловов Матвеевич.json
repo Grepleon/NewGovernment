@@ -1,0 +1,64 @@
+{
+    "name": "Семён Орловов Матвеевич",
+    "nickname": null,
+    "year": 38,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -4,
+        "freedom": -2
+    },
+    "money": 50000,
+    "party": null,
+    "characteristics": [
+        "charisma",
+        "clever",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 57,
+        "middle-aged": 68,
+        "elderly": 73,
+        "in_power": 58,
+        "poor": 77,
+        "rich": 39
+    },
+    "support": {
+        "media": 52,
+        "oligarchs": 15,
+        "military": 20,
+        "foreign": 14,
+        "religious": 21
+    },
+    "track": 0,
+    "mind": 111,
+    "old_age": 84,
+    "citizenship": [
+        "Чернешская Федерация"
+    ],
+    "place_of_residence": [
+        "Черноводная область, Тёмный Яр"
+    ],
+    "nationality": "чернешец",
+    "location": "Черноводная область, Тёмный Яр",
+    "political_hour": 50,
+    "reputation": 71,
+    "ambitions": 43,
+    "bio": "Родился в 2015 году (родной город — Тёмный Яр).\nРуководил фермерским хозяйством.\nМэр с 2048 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Черноводная область, Тёмный Яр": 1.15
+    }
+}

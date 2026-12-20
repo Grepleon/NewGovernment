@@ -1,0 +1,63 @@
+{
+    "name": "Наталья Ловчева Добрыняовна",
+    "nickname": null,
+    "year": 43,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -7,
+        "freedom": 3
+    },
+    "money": 89000,
+    "party": "Общинный круг",
+    "characteristics": [
+        "paranoia",
+        "good_health",
+        "lisp_speech",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 43,
+        "middle-aged": 64,
+        "elderly": 54,
+        "in_power": 49,
+        "poor": 81,
+        "rich": 31
+    },
+    "support": {
+        "media": 48,
+        "oligarchs": 32,
+        "military": 5,
+        "foreign": 51,
+        "religious": 0
+    },
+    "track": 3,
+    "mind": 111,
+    "old_age": 83,
+    "citizenship": [
+        "Алдинский Союз Общин"
+    ],
+    "place_of_residence": [
+        "Общинная область, Алдинск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Общинная область, Алдинск",
+    "political_hour": 80,
+    "reputation": 67,
+    "ambitions": 40,
+    "bio": "Родилась в 2010 году (родной город — Алдинск).\nМного лет служила послом в соседних странах.\nМинистр иностранных дел с 2050 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

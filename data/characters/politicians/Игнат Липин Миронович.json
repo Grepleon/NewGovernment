@@ -1,0 +1,65 @@
+{
+    "name": "Игнат Липин Миронович",
+    "nickname": null,
+    "year": 60,
+    "position": "ruler",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": 1
+    },
+    "money": 448000,
+    "party": "Герцогский совет",
+    "characteristics": [
+        "paranoia",
+        "clever",
+        "caution",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 66,
+        "middle-aged": 62,
+        "elderly": 58,
+        "in_power": 71,
+        "poor": 50,
+        "rich": 55
+    },
+    "support": {
+        "media": 24,
+        "oligarchs": 61,
+        "military": 38,
+        "foreign": 30,
+        "religious": 20
+    },
+    "track": 6,
+    "mind": 118,
+    "old_age": 83,
+    "citizenship": [
+        "Алдеция"
+    ],
+    "place_of_residence": [
+        "Герцогская область, Алдеград"
+    ],
+    "nationality": "берендей",
+    "location": "Герцогская область, Алдеград",
+    "political_hour": 120,
+    "reputation": 85,
+    "ambitions": 70,
+    "bio": "Родился в 1993 году (родной город — Алдеград).\nНачинал карьеру офицером, затем возглавил политическое движение.\nК власти пришёл после раздела алдоанцких земель.\nГерцог с 2046 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Герцогская область, Алдеград": 1.07
+    }
+}

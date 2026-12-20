@@ -1,0 +1,64 @@
+{
+    "name": "Велимир Липов Тихонович",
+    "nickname": null,
+    "year": 49,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 8,
+        "freedom": -2
+    },
+    "money": 19000,
+    "party": null,
+    "characteristics": [
+        "generosity",
+        "charisma",
+        "poor_health"
+    ],
+    "popularity": {
+        "youth": 52,
+        "middle-aged": 69,
+        "elderly": 59,
+        "in_power": 60,
+        "poor": 38,
+        "rich": 68
+    },
+    "support": {
+        "media": 45,
+        "oligarchs": 72,
+        "military": 37,
+        "foreign": 21,
+        "religious": 37
+    },
+    "track": 0,
+    "mind": 108,
+    "old_age": 73,
+    "citizenship": [
+        "Берендейская Империя"
+    ],
+    "place_of_residence": [
+        "Ключевая область, Медвежий Угол"
+    ],
+    "nationality": "берендей",
+    "location": "Ключевая область, Медвежий Угол",
+    "political_hour": 60,
+    "reputation": 77,
+    "ambitions": 28,
+    "bio": "Родился в 2004 году (родной город — Медвежий Угол).\nБыл лесничим.\nМэр с 2041 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Ключевая область, Медвежий Угол": 1.21
+    }
+}

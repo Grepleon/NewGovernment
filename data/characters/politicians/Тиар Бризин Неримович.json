@@ -1,0 +1,64 @@
+{
+    "name": "Тиар Бризин Неримович",
+    "nickname": null,
+    "year": 38,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -1,
+        "freedom": 8
+    },
+    "money": 87000,
+    "party": "Прибрежная коалиция",
+    "characteristics": [
+        "vindictiveness",
+        "erudition",
+        "lisp_speech"
+    ],
+    "popularity": {
+        "youth": 81,
+        "middle-aged": 58,
+        "elderly": 48,
+        "in_power": 39,
+        "poor": 60,
+        "rich": 49
+    },
+    "support": {
+        "media": 30,
+        "oligarchs": 39,
+        "military": 2,
+        "foreign": 35,
+        "religious": 2
+    },
+    "track": 0,
+    "mind": 111,
+    "old_age": 78,
+    "citizenship": [
+        "Фарийская Республика"
+    ],
+    "place_of_residence": [
+        "Восточные острова, Кораллис"
+    ],
+    "nationality": "фариец",
+    "location": "Восточные острова, Кораллис",
+    "political_hour": 60,
+    "reputation": 63,
+    "ambitions": 19,
+    "bio": "Родился в 2015 году (родной город — Кораллис).\nСлужил в областной администрации.\nГубернатор области с 2049 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Восточные острова, Кораллис": 1.1
+    }
+}

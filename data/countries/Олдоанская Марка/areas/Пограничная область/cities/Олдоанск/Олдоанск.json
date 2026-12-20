@@ -1,0 +1,93 @@
+{
+    "name": "Олдоанск",
+    "mayor": "Игорь Щукев Мстиславович",
+    "population": 55,
+    "budget": 565000,
+    "is_capital": true,
+    "is_regional_capital": true,
+    "location": {
+        "x": 630,
+        "y": 140
+    },
+    "infrastructure": {},
+    "nations": {
+        "Алдоанцы": 0.99,
+        "Великоземцы": 0.01
+    },
+    "products": 27000,
+    "geography": {
+        "height": 2102,
+        "forests": 0.13,
+        "average_temperature": -22,
+        "purity": 0.85,
+        "resources": {
+            "gold": {
+                "explored": {
+                    "quantity": 1450,
+                    "quality": 0.43,
+                    "open-pit_extraction": 0.94
+                },
+                "unexplored": {
+                    "quantity": 6508,
+                    "quality": 0.43,
+                    "open-pit_extraction": 0.94
+                },
+                "extracted": {
+                    "quantity": 330,
+                    "quality": 0.43
+                }
+            },
+            "iron": {
+                "explored": {
+                    "quantity": 1100,
+                    "quality": 0.53,
+                    "open-pit_extraction": 0.26
+                },
+                "unexplored": {
+                    "quantity": 1953,
+                    "quality": 0.53,
+                    "open-pit_extraction": 0.26
+                },
+                "extracted": {
+                    "quantity": 134,
+                    "quality": 0.53
+                }
+            },
+            "rare_earths": {
+                "explored": {
+                    "quantity": 2700,
+                    "quality": 0.94,
+                    "open-pit_extraction": 0.75
+                },
+                "unexplored": {
+                    "quantity": 11232,
+                    "quality": 0.94,
+                    "open-pit_extraction": 0.75
+                },
+                "extracted": {
+                    "quantity": 508,
+                    "quality": 0.94
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 6166
+                },
+                "extracted": {
+                    "quantity": 1390
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 600
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 6,
+        "freedom": -1
+    },
+    "autonomy": 25,
+    "": ""
+}

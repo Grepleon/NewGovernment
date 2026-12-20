@@ -1,0 +1,64 @@
+{
+    "name": "Назар Сафиади Идрисович",
+    "nickname": null,
+    "year": 50,
+    "position": "ruler",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 5,
+        "freedom": -5
+    },
+    "money": 252000,
+    "party": "Диван эмира",
+    "characteristics": [
+        "vindictiveness",
+        "generosity",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 34,
+        "middle-aged": 42,
+        "elderly": 63,
+        "in_power": 60,
+        "poor": 52,
+        "rich": 60
+    },
+    "support": {
+        "media": 33,
+        "oligarchs": 68,
+        "military": 63,
+        "foreign": 13,
+        "religious": 24
+    },
+    "track": 0,
+    "mind": 106,
+    "old_age": 84,
+    "citizenship": [
+        "Мирзатский Эмират"
+    ],
+    "place_of_residence": [
+        "Столичный вилайет, Аль-Мирзат"
+    ],
+    "nationality": "мирзат",
+    "location": "Столичный вилайет, Аль-Мирзат",
+    "political_hour": 80,
+    "reputation": 53,
+    "ambitions": 81,
+    "bio": "Родился в 2003 году (родной город — Аль-Мирзат).\nНачинал карьеру офицером, затем возглавил политическое движение.\nК власти пришёл после падения старой султанской династии.\nЭмир с 2038 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Столичный вилайет, Аль-Мирзат": 1.16
+    }
+}

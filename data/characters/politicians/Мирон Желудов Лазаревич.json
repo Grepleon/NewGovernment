@@ -1,0 +1,62 @@
+{
+    "name": "Мирон Желудов Лазаревич",
+    "nickname": null,
+    "year": 46,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -7,
+        "freedom": 2
+    },
+    "money": 73000,
+    "party": "Общинный круг",
+    "characteristics": [
+        "generosity",
+        "clever",
+        "poor_health"
+    ],
+    "popularity": {
+        "youth": 66,
+        "middle-aged": 42,
+        "elderly": 57,
+        "in_power": 54,
+        "poor": 91,
+        "rich": 36
+    },
+    "support": {
+        "media": 63,
+        "oligarchs": 32,
+        "military": 39,
+        "foreign": 41,
+        "religious": 8
+    },
+    "track": 0,
+    "mind": 113,
+    "old_age": 71,
+    "citizenship": [
+        "Алдинский Союз Общин"
+    ],
+    "place_of_residence": [
+        "Общинная область, Алдинск"
+    ],
+    "nationality": "берендей",
+    "location": "Общинная область, Алдинск",
+    "political_hour": 70,
+    "reputation": 67,
+    "ambitions": 28,
+    "bio": "Родился в 2007 году (родной город — Алдинск).\nСлужил в армии и дослужился до генерала.\nМинистр обороны с 2038 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

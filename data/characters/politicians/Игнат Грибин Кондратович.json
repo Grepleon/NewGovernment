@@ -1,0 +1,65 @@
+{
+    "name": "Игнат Грибин Кондратович",
+    "nickname": null,
+    "year": 67,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 8,
+        "freedom": -4
+    },
+    "money": 73000,
+    "party": "Дубовый престол",
+    "characteristics": [
+        "charisma",
+        "paranoia",
+        "clever",
+        "lisp_speech"
+    ],
+    "popularity": {
+        "youth": 54,
+        "middle-aged": 74,
+        "elderly": 70,
+        "in_power": 53,
+        "poor": 37,
+        "rich": 84
+    },
+    "support": {
+        "media": 45,
+        "oligarchs": 60,
+        "military": 31,
+        "foreign": 7,
+        "religious": 38
+    },
+    "track": 0,
+    "mind": 115,
+    "old_age": 81,
+    "citizenship": [
+        "Берендейская Империя"
+    ],
+    "place_of_residence": [
+        "Бортевая область, Бортное"
+    ],
+    "nationality": "берендей",
+    "location": "Бортевая область, Бортное",
+    "political_hour": 80,
+    "reputation": 65,
+    "ambitions": 35,
+    "bio": "Родился в 1986 году (родной город — Бортное).\nВыдвинулся на выборах от местных жителей.\nГубернатор области с 2023 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Бортевая область, Бортное": 1.16
+    }
+}

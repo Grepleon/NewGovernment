@@ -1,0 +1,64 @@
+{
+    "name": "Олаф Свенсон Свенович",
+    "nickname": null,
+    "year": 36,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": 6
+    },
+    "money": 28000,
+    "party": null,
+    "characteristics": [
+        "caution",
+        "generosity",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 63,
+        "middle-aged": 56,
+        "elderly": 32,
+        "in_power": 47,
+        "poor": 70,
+        "rich": 59
+    },
+    "support": {
+        "media": 29,
+        "oligarchs": 45,
+        "military": 9,
+        "foreign": 45,
+        "religious": 24
+    },
+    "track": 0,
+    "mind": 113,
+    "old_age": 79,
+    "citizenship": [
+        "Нордянский Союз"
+    ],
+    "place_of_residence": [
+        "Фьордовая область, Северный Фьорд"
+    ],
+    "nationality": "нордянин",
+    "location": "Фьордовая область, Северный Фьорд",
+    "political_hour": 160,
+    "reputation": 68,
+    "ambitions": 24,
+    "bio": "Родился в 2017 году (родной город — Северный Фьорд).\nБыл капитаном рыболовного судна.\nМэр с 2049 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Фьордовая область, Северный Фьорд": 1.1
+    }
+}

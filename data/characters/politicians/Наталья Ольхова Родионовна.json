@@ -1,0 +1,62 @@
+{
+    "name": "Наталья Ольхова Родионовна",
+    "nickname": null,
+    "year": 45,
+    "position": "deputy",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": -3
+    },
+    "money": 50000,
+    "party": "Сыны фьордов",
+    "characteristics": [
+        "generosity",
+        "charisma",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 71,
+        "middle-aged": 55,
+        "elderly": 58,
+        "in_power": 49,
+        "poor": 61,
+        "rich": 56
+    },
+    "support": {
+        "media": 75,
+        "oligarchs": 58,
+        "military": 35,
+        "foreign": 16,
+        "religious": 43
+    },
+    "track": 0,
+    "mind": 114,
+    "old_age": 78,
+    "citizenship": [
+        "Нордянский Союз"
+    ],
+    "place_of_residence": [
+        "Фьордовая область, Северный Фьорд"
+    ],
+    "nationality": "алдоанец",
+    "location": "Фьордовая область, Северный Фьорд",
+    "political_hour": 50,
+    "reputation": 84,
+    "ambitions": 39,
+    "bio": "Родилась в 2008 году (родной город — Северный Фьорд).\nВыступала с речами против коррупции.\nЛидер партии «Сыны фьордов».",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

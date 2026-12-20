@@ -1,0 +1,80 @@
+{
+    "name": "Кызыл-Тау",
+    "mayor": "Ильдар Тохтамев Тимурович",
+    "population": 110,
+    "budget": 295000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 295,
+        "y": 255
+    },
+    "infrastructure": {},
+    "nations": {
+        "Таргуты": 0.9,
+        "Кармиры": 0.07,
+        "Алдоанцы": 0.01,
+        "Великоземцы": 0.01,
+        "Чернешцы": 0.01
+    },
+    "products": 22000,
+    "geography": {
+        "height": 1457,
+        "forests": 0.38,
+        "average_temperature": -6,
+        "purity": 0.85,
+        "resources": {
+            "coal": {
+                "explored": {
+                    "quantity": 2500,
+                    "quality": 0.73,
+                    "open-pit_extraction": 0.31
+                },
+                "unexplored": {
+                    "quantity": 10259,
+                    "quality": 0.73,
+                    "open-pit_extraction": 0.31
+                },
+                "extracted": {
+                    "quantity": 111,
+                    "quality": 0.73
+                }
+            },
+            "gems": {
+                "explored": {
+                    "quantity": 850,
+                    "quality": 0.8,
+                    "open-pit_extraction": 0.87
+                },
+                "unexplored": {
+                    "quantity": 2899,
+                    "quality": 0.8,
+                    "open-pit_extraction": 0.87
+                },
+                "extracted": {
+                    "quantity": 173,
+                    "quality": 0.8
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 21413
+                },
+                "extracted": {
+                    "quantity": 3824
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 530
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 2,
+        "freedom": -1
+    },
+    "autonomy": 25,
+    "": ""
+}

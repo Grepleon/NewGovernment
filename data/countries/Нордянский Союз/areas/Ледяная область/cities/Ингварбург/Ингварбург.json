@@ -1,0 +1,77 @@
+{
+    "name": "Ингварбург",
+    "mayor": "Фрида Гуннарсен Гуннаровна",
+    "population": 60,
+    "budget": 64000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 955,
+        "y": 175
+    },
+    "infrastructure": {},
+    "nations": {
+        "Нордяне": 0.96,
+        "Алдоанцы": 0.02,
+        "Берендеи": 0.01,
+        "Великоземцы": 0.01
+    },
+    "products": 12000,
+    "geography": {
+        "height": 110,
+        "forests": 0.4,
+        "average_temperature": -10,
+        "purity": 0.85,
+        "resources": {
+            "gold": {
+                "explored": {
+                    "quantity": 550,
+                    "quality": 0.64,
+                    "open-pit_extraction": 0.85
+                },
+                "unexplored": {
+                    "quantity": 1638,
+                    "quality": 0.64,
+                    "open-pit_extraction": 0.85
+                },
+                "extracted": {
+                    "quantity": 117,
+                    "quality": 0.64
+                }
+            },
+            "oil": {
+                "explored": {
+                    "quantity": 600,
+                    "quality": 0.84
+                },
+                "unexplored": {
+                    "quantity": 2013,
+                    "quality": 0.84
+                },
+                "extracted": {
+                    "quantity": 84,
+                    "quality": 0.84
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 22582
+                },
+                "extracted": {
+                    "quantity": 1953
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 480
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": -4,
+        "freedom": 6
+    },
+    "autonomy": 25,
+    "": ""
+}

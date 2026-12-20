@@ -1,0 +1,93 @@
+{
+    "name": "Булгарсай",
+    "mayor": "Алия Кипчакбаева Касымовна",
+    "population": 120,
+    "budget": 211000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 450,
+        "y": 295
+    },
+    "infrastructure": {},
+    "nations": {
+        "Таргуты": 0.74,
+        "Кармиры": 0.07,
+        "Алдоанцы": 0.15,
+        "Великоземцы": 0.04
+    },
+    "products": 60000,
+    "geography": {
+        "height": 162,
+        "forests": 0.26,
+        "average_temperature": 4,
+        "purity": 0.85,
+        "resources": {
+            "oil": {
+                "explored": {
+                    "quantity": 2400,
+                    "quality": 0.59
+                },
+                "unexplored": {
+                    "quantity": 10972,
+                    "quality": 0.59
+                },
+                "extracted": {
+                    "quantity": 536,
+                    "quality": 0.59
+                }
+            },
+            "iron": {
+                "explored": {
+                    "quantity": 1200,
+                    "quality": 0.75,
+                    "open-pit_extraction": 0.3
+                },
+                "unexplored": {
+                    "quantity": 4143,
+                    "quality": 0.75,
+                    "open-pit_extraction": 0.3
+                },
+                "extracted": {
+                    "quantity": 162,
+                    "quality": 0.75
+                }
+            },
+            "coal": {
+                "explored": {
+                    "quantity": 850,
+                    "quality": 0.93,
+                    "open-pit_extraction": 0.4
+                },
+                "unexplored": {
+                    "quantity": 2427,
+                    "quality": 0.93,
+                    "open-pit_extraction": 0.4
+                },
+                "extracted": {
+                    "quantity": 90,
+                    "quality": 0.93
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 14747
+                },
+                "extracted": {
+                    "quantity": 1176
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 1240
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 4,
+        "freedom": -1
+    },
+    "autonomy": 25,
+    "": ""
+}

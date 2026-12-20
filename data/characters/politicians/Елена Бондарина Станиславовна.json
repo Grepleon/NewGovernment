@@ -1,0 +1,64 @@
+{
+    "name": "Елена Бондарина Станиславовна",
+    "nickname": null,
+    "year": 37,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 6,
+        "freedom": -6
+    },
+    "money": 20000,
+    "party": "Диван эмира",
+    "characteristics": [
+        "good_health",
+        "paranoia",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 41,
+        "middle-aged": 41,
+        "elderly": 52,
+        "in_power": 48,
+        "poor": 36,
+        "rich": 63
+    },
+    "support": {
+        "media": 37,
+        "oligarchs": 70,
+        "military": 46,
+        "foreign": 6,
+        "religious": 49
+    },
+    "track": 0,
+    "mind": 114,
+    "old_age": 82,
+    "citizenship": [
+        "Мирзатский Эмират"
+    ],
+    "place_of_residence": [
+        "Песчаный вилайет, Руб-Эль-Хазар"
+    ],
+    "nationality": "великоземец",
+    "location": "Песчаный вилайет, Руб-Эль-Хазар",
+    "political_hour": 60,
+    "reputation": 76,
+    "ambitions": 58,
+    "bio": "Родилась в 2016 году (родной город — Руб-Эль-Хазар).\nВодила караваны.\nМэр с 2046 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Песчаный вилайет, Руб-Эль-Хазар": 1.23
+    }
+}

@@ -1,0 +1,64 @@
+{
+    "name": "Нерим Коралин Тавасович",
+    "nickname": null,
+    "year": 62,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -1,
+        "freedom": -4
+    },
+    "money": 33000,
+    "party": "Рифовая партия",
+    "characteristics": [
+        "lisp_speech",
+        "generosity",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 47,
+        "middle-aged": 42,
+        "elderly": 56,
+        "in_power": 53,
+        "poor": 55,
+        "rich": 53
+    },
+    "support": {
+        "media": 48,
+        "oligarchs": 19,
+        "military": 16,
+        "foreign": 8,
+        "religious": 17
+    },
+    "track": 0,
+    "mind": 105,
+    "old_age": 80,
+    "citizenship": [
+        "Фарийская Республика"
+    ],
+    "place_of_residence": [
+        "Западные острова, Лагуна"
+    ],
+    "nationality": "фариец",
+    "location": "Западные острова, Лагуна",
+    "political_hour": 70,
+    "reputation": 61,
+    "ambitions": 58,
+    "bio": "Родился в 1991 году (родной город — Лагуна).\nЗанимался ловлей жемчуга и торговлей.\nМэр с 2027 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Западные острова, Лагуна": 1.31
+    }
+}

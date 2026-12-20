@@ -1,0 +1,64 @@
+{
+    "name": "Фарид Рашидов Фаридович",
+    "nickname": null,
+    "year": 61,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 5,
+        "freedom": -7
+    },
+    "money": 49000,
+    "party": "Диван эмира",
+    "characteristics": [
+        "good_health",
+        "caution",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 33,
+        "middle-aged": 53,
+        "elderly": 58,
+        "in_power": 43,
+        "poor": 28,
+        "rich": 53
+    },
+    "support": {
+        "media": 64,
+        "oligarchs": 50,
+        "military": 45,
+        "foreign": 9,
+        "religious": 46
+    },
+    "track": 0,
+    "mind": 108,
+    "old_age": 82,
+    "citizenship": [
+        "Мирзатский Эмират"
+    ],
+    "place_of_residence": [
+        "Столичный вилайет, Касим-Шар"
+    ],
+    "nationality": "мирзат",
+    "location": "Столичный вилайет, Касим-Шар",
+    "political_hour": 120,
+    "reputation": 78,
+    "ambitions": 48,
+    "bio": "Родился в 1992 году (родной город — Касим-Шар).\nВодил караваны.\nМэр с 2030 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Столичный вилайет, Касим-Шар": 1.23
+    }
+}

@@ -1,0 +1,63 @@
+{
+    "name": "Алтын Акбаева Ильдаровна",
+    "nickname": null,
+    "year": 57,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": -5
+    },
+    "money": 51000,
+    "party": "Золотой курултай",
+    "characteristics": [
+        "poor_health",
+        "charisma",
+        "generosity",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 50,
+        "middle-aged": 68,
+        "elderly": 86,
+        "in_power": 55,
+        "poor": 47,
+        "rich": 60
+    },
+    "support": {
+        "media": 73,
+        "oligarchs": 65,
+        "military": 33,
+        "foreign": 24,
+        "religious": 25
+    },
+    "track": 0,
+    "mind": 109,
+    "old_age": 69,
+    "citizenship": [
+        "Таргутская Конфедерация"
+    ],
+    "place_of_residence": [
+        "Серебряная степь, Ак-Тарган"
+    ],
+    "nationality": "таргут",
+    "location": "Серебряная степь, Ак-Тарган",
+    "political_hour": 120,
+    "reputation": 74,
+    "ambitions": 54,
+    "bio": "Родилась в 1996 году (родной город — Ак-Тарган).\nОрганизовывала помощь семьям рабочих.\nМинистр социальной политики с 2033 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

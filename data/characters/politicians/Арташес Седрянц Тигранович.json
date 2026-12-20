@@ -1,0 +1,65 @@
+{
+    "name": "Арташес Седрянц Тигранович",
+    "nickname": null,
+    "year": 63,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": 3
+    },
+    "money": 75000,
+    "party": "Нагорный союз",
+    "characteristics": [
+        "erudition",
+        "vindictiveness",
+        "good_health",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 43,
+        "middle-aged": 57,
+        "elderly": 36,
+        "in_power": 45,
+        "poor": 48,
+        "rich": 50
+    },
+    "support": {
+        "media": 44,
+        "oligarchs": 54,
+        "military": 21,
+        "foreign": 26,
+        "religious": 29
+    },
+    "track": 5,
+    "mind": 109,
+    "old_age": 81,
+    "citizenship": [
+        "Кармирское Нагорье"
+    ],
+    "place_of_residence": [
+        "Верхнее нагорье, Эребан"
+    ],
+    "nationality": "кармир",
+    "location": "Верхнее нагорье, Эребан",
+    "political_hour": 160,
+    "reputation": 57,
+    "ambitions": 27,
+    "bio": "Родился в 1990 году (родной город — Эребан).\nВыдвинулся на выборах от местных жителей.\nГубернатор области с 2023 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Верхнее нагорье, Эребан": 1.2
+    }
+}

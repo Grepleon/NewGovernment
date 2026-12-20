@@ -1,0 +1,80 @@
+{
+    "name": "Ржавый Ключ",
+    "mayor": "Радомир Туманев Игоревич",
+    "population": 120,
+    "budget": 202000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 770,
+        "y": 265
+    },
+    "infrastructure": {},
+    "nations": {
+        "Вреконы": 0.66,
+        "Великоземцы": 0.1,
+        "Алдоанцы": 0.07,
+        "Берендеи": 0.15,
+        "Нордяне": 0.02
+    },
+    "products": 52000,
+    "geography": {
+        "height": 1391,
+        "forests": 0.29,
+        "average_temperature": -5,
+        "purity": 0.85,
+        "resources": {
+            "gems": {
+                "explored": {
+                    "quantity": 0,
+                    "quality": 0.56,
+                    "open-pit_extraction": 0.74
+                },
+                "unexplored": {
+                    "quantity": 700,
+                    "quality": 0.56,
+                    "open-pit_extraction": 0.74
+                },
+                "extracted": {
+                    "quantity": 0,
+                    "quality": 0.56
+                }
+            },
+            "gold": {
+                "explored": {
+                    "quantity": 2100,
+                    "quality": 0.71,
+                    "open-pit_extraction": 0.71
+                },
+                "unexplored": {
+                    "quantity": 7951,
+                    "quality": 0.71,
+                    "open-pit_extraction": 0.71
+                },
+                "extracted": {
+                    "quantity": 227,
+                    "quality": 0.71
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 19456
+                },
+                "extracted": {
+                    "quantity": 4043
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 420
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 3,
+        "freedom": -6
+    },
+    "autonomy": 25,
+    "": ""
+}

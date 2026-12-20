@@ -1,0 +1,64 @@
+{
+    "name": "Радомир Рябинов Назарович",
+    "nickname": null,
+    "year": 35,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": 1
+    },
+    "money": 35000,
+    "party": "Нагорный союз",
+    "characteristics": [
+        "stupid",
+        "generosity",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 57,
+        "middle-aged": 50,
+        "elderly": 44,
+        "in_power": 51,
+        "poor": 68,
+        "rich": 62
+    },
+    "support": {
+        "media": 47,
+        "oligarchs": 32,
+        "military": 9,
+        "foreign": 35,
+        "religious": 25
+    },
+    "track": 0,
+    "mind": 88,
+    "old_age": 80,
+    "citizenship": [
+        "Кармирское Нагорье"
+    ],
+    "place_of_residence": [
+        "Верхнее нагорье, Ахтамар"
+    ],
+    "nationality": "великоземец",
+    "location": "Верхнее нагорье, Ахтамар",
+    "political_hour": 50,
+    "reputation": 76,
+    "ambitions": 60,
+    "bio": "Родился в 2018 году (родной город — Ахтамар).\nРаботал на горных рудниках.\nМэр с 2050 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Верхнее нагорье, Ахтамар": 1.19
+    }
+}

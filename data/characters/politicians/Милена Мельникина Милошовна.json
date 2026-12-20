@@ -1,0 +1,65 @@
+{
+    "name": "Милена Мельникина Милошовна",
+    "nickname": null,
+    "year": 45,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -3,
+        "freedom": 0
+    },
+    "money": 32000,
+    "party": "Вече Алдара",
+    "characteristics": [
+        "clever",
+        "generosity",
+        "erudition",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 55,
+        "middle-aged": 64,
+        "elderly": 36,
+        "in_power": 43,
+        "poor": 72,
+        "rich": 47
+    },
+    "support": {
+        "media": 65,
+        "oligarchs": 11,
+        "military": 6,
+        "foreign": 29,
+        "religious": 6
+    },
+    "track": 0,
+    "mind": 118,
+    "old_age": 78,
+    "citizenship": [
+        "Алдарское Княжество"
+    ],
+    "place_of_residence": [
+        "Княжеская область, Алдар"
+    ],
+    "nationality": "алдоанец",
+    "location": "Княжеская область, Алдар",
+    "political_hour": 120,
+    "reputation": 66,
+    "ambitions": 64,
+    "bio": "Родилась в 2008 году (родной город — Алдар).\nБыла лесничим.\nМэр с 2050 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Княжеская область, Алдар": 1.28
+    }
+}

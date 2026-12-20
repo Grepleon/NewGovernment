@@ -1,0 +1,95 @@
+{
+    "name": "Раковинный",
+    "mayor": "Мелия Дельфинова Саваровна",
+    "population": 90,
+    "budget": 149000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 815,
+        "y": 600
+    },
+    "infrastructure": {},
+    "nations": {
+        "Фарийцы": 0.96,
+        "Приморцы": 0.02,
+        "Мирзаты": 0.01,
+        "Великоземцы": 0.01
+    },
+    "products": 24000,
+    "geography": {
+        "height": 119,
+        "forests": 0.54,
+        "average_temperature": 35,
+        "purity": 0.85,
+        "resources": {
+            "gold": {
+                "explored": {
+                    "quantity": 1000,
+                    "quality": 0.83,
+                    "open-pit_extraction": 0.75
+                },
+                "unexplored": {
+                    "quantity": 3797,
+                    "quality": 0.83,
+                    "open-pit_extraction": 0.75
+                },
+                "extracted": {
+                    "quantity": 192,
+                    "quality": 0.83
+                }
+            },
+            "non-ferrous_metals": {
+                "explored": {
+                    "quantity": 600,
+                    "quality": 0.55,
+                    "open-pit_extraction": 0.77
+                },
+                "unexplored": {
+                    "quantity": 2838,
+                    "quality": 0.55,
+                    "open-pit_extraction": 0.77
+                },
+                "extracted": {
+                    "quantity": 121,
+                    "quality": 0.55
+                }
+            },
+            "gems": {
+                "explored": {
+                    "quantity": 2250,
+                    "quality": 0.41,
+                    "open-pit_extraction": 0.82
+                },
+                "unexplored": {
+                    "quantity": 5766,
+                    "quality": 0.41,
+                    "open-pit_extraction": 0.82
+                },
+                "extracted": {
+                    "quantity": 438,
+                    "quality": 0.41
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 27690
+                },
+                "extracted": {
+                    "quantity": 1794
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 720
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 1,
+        "freedom": 10
+    },
+    "autonomy": 25,
+    "": ""
+}

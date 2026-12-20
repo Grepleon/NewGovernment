@@ -1,0 +1,62 @@
+{
+    "name": "Мариам Норайян Арамовна",
+    "nickname": null,
+    "year": 58,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 2,
+        "freedom": 1
+    },
+    "money": 57000,
+    "party": "Нагорный союз",
+    "characteristics": [
+        "lisp_speech",
+        "poor_health",
+        "vindictiveness"
+    ],
+    "popularity": {
+        "youth": 54,
+        "middle-aged": 41,
+        "elderly": 38,
+        "in_power": 63,
+        "poor": 33,
+        "rich": 53
+    },
+    "support": {
+        "media": 28,
+        "oligarchs": 59,
+        "military": 8,
+        "foreign": 20,
+        "religious": 12
+    },
+    "track": 0,
+    "mind": 101,
+    "old_age": 71,
+    "citizenship": [
+        "Кармирское Нагорье"
+    ],
+    "place_of_residence": [
+        "Верхнее нагорье, Эребан"
+    ],
+    "nationality": "кармир",
+    "location": "Верхнее нагорье, Эребан",
+    "political_hour": 160,
+    "reputation": 73,
+    "ambitions": 58,
+    "bio": "Родилась в 1995 году (родной город — Эребан).\nВозглавляла парламентскую фракцию.\nПремьер-министр с 2040 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

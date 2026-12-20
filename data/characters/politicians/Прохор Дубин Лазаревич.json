@@ -1,0 +1,64 @@
+{
+    "name": "Прохор Дубин Лазаревич",
+    "nickname": null,
+    "year": 53,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 5,
+        "freedom": -8
+    },
+    "money": 40000,
+    "party": null,
+    "characteristics": [
+        "stupid",
+        "clever",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 33,
+        "middle-aged": 70,
+        "elderly": 64,
+        "in_power": 58,
+        "poor": 36,
+        "rich": 73
+    },
+    "support": {
+        "media": 50,
+        "oligarchs": 51,
+        "military": 36,
+        "foreign": 7,
+        "religious": 49
+    },
+    "track": 0,
+    "mind": 108,
+    "old_age": 79,
+    "citizenship": [
+        "Берендейская Империя"
+    ],
+    "place_of_residence": [
+        "Бортевая область, Грибной Брод"
+    ],
+    "nationality": "берендей",
+    "location": "Бортевая область, Грибной Брод",
+    "political_hour": 50,
+    "reputation": 83,
+    "ambitions": 30,
+    "bio": "Родился в 2000 году (родной город — Грибной Брод).\nРаботал на речных перевозках.\nМэр с 2039 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Бортевая область, Грибной Брод": 1.28
+    }
+}

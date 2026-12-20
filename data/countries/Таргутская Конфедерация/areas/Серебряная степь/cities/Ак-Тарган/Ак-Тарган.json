@@ -1,0 +1,92 @@
+{
+    "name": "Ак-Тарган",
+    "mayor": "Алия Акова Арслановна",
+    "population": 520,
+    "budget": 1613000,
+    "is_capital": true,
+    "is_regional_capital": true,
+    "location": {
+        "x": 345,
+        "y": 300
+    },
+    "infrastructure": {},
+    "nations": {
+        "Таргуты": 0.9,
+        "Кармиры": 0.07,
+        "Алдоанцы": 0.01,
+        "Великоземцы": 0.01,
+        "Чернешцы": 0.01
+    },
+    "products": 352000,
+    "geography": {
+        "height": 100,
+        "forests": 0.01,
+        "average_temperature": 7,
+        "purity": 0.85,
+        "resources": {
+            "oil": {
+                "explored": {
+                    "quantity": 1750,
+                    "quality": 0.3
+                },
+                "unexplored": {
+                    "quantity": 9233,
+                    "quality": 0.3
+                },
+                "extracted": {
+                    "quantity": 126,
+                    "quality": 0.3
+                }
+            },
+            "natural_gas": {
+                "explored": {
+                    "quantity": 2400,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 6205,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 168,
+                    "quality": 1
+                }
+            },
+            "coal": {
+                "explored": {
+                    "quantity": 1950,
+                    "quality": 0.34,
+                    "open-pit_extraction": 0.69
+                },
+                "unexplored": {
+                    "quantity": 5731,
+                    "quality": 0.34,
+                    "open-pit_extraction": 0.69
+                },
+                "extracted": {
+                    "quantity": 167,
+                    "quality": 0.34
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 603
+                },
+                "extracted": {
+                    "quantity": 102
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 3080
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 1,
+        "freedom": -1
+    },
+    "autonomy": 25,
+    "": ""
+}

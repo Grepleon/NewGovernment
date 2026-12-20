@@ -1,0 +1,61 @@
+{
+    "name": "Радмила Орловева Артёмовна",
+    "nickname": null,
+    "year": 39,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -1,
+        "freedom": 6
+    },
+    "money": 71000,
+    "party": "Алдонская лига",
+    "characteristics": [
+        "good_health",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 61,
+        "middle-aged": 63,
+        "elderly": 29,
+        "in_power": 60,
+        "poor": 64,
+        "rich": 40
+    },
+    "support": {
+        "media": 65,
+        "oligarchs": 43,
+        "military": 0,
+        "foreign": 44,
+        "religious": 13
+    },
+    "track": 8,
+    "mind": 112,
+    "old_age": 81,
+    "citizenship": [
+        "Алдонская Республика"
+    ],
+    "place_of_residence": [
+        "Алдонская земля, Алдон"
+    ],
+    "nationality": "алдоанец",
+    "location": "Алдонская земля, Алдон",
+    "political_hour": 120,
+    "reputation": 64,
+    "ambitions": 56,
+    "bio": "Родилась в 2014 году (родной город — Алдон).\nРаботала врачом в сельской больнице.\nМинистр социальной политики с 2044 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

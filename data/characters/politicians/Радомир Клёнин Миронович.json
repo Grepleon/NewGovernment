@@ -1,0 +1,65 @@
+{
+    "name": "Радомир Клёнин Миронович",
+    "nickname": null,
+    "year": 47,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -5,
+        "freedom": -3
+    },
+    "money": 65000,
+    "party": "Союз трудящихся",
+    "characteristics": [
+        "clever",
+        "charisma",
+        "caution",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 70,
+        "middle-aged": 64,
+        "elderly": 82,
+        "in_power": 66,
+        "poor": 80,
+        "rich": 47
+    },
+    "support": {
+        "media": 69,
+        "oligarchs": 23,
+        "military": 15,
+        "foreign": 12,
+        "religious": 11
+    },
+    "track": 0,
+    "mind": 118,
+    "old_age": 79,
+    "citizenship": [
+        "Чернешская Федерация"
+    ],
+    "place_of_residence": [
+        "Южная область, Горькая Пристань"
+    ],
+    "nationality": "чернешец",
+    "location": "Южная область, Горькая Пристань",
+    "political_hour": 50,
+    "reputation": 88,
+    "ambitions": 22,
+    "bio": "Родился в 2006 году (родной город — Горькая Пристань).\nВыдвинулся на выборах от местных жителей.\nГубернатор области с 2039 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Южная область, Горькая Пристань": 1.1
+    }
+}

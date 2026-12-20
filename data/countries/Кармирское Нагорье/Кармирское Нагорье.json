@@ -1,0 +1,27 @@
+{
+  "name": "Кармирское Нагорье",
+  "name_capital": "Эребан",
+  "areas": [
+    "Верхнее нагорье",
+    "Нижнее нагорье"
+  ],
+  "officials": {
+    "ruler": "Ануш Арташян Арташесовна",
+    "ministry_of_finance": "Оганес Мкртянц Гагикович",
+    "ministry_of_internal_affairs": "Левон Мкртян Арташесович",
+    "ministry_of_foreign_affairs": "Мариам Грантянц Суреновна",
+    "ministry_of_defence": "Левон Суренянц Арташесович",
+    "ministry_of_social_policy": "Гагик Арамянц Грантович",
+    "ministry_of_justice": "Сатеник Гарянц Суреновна",
+    "prime_minister": "Мариам Норайян Арамовна",
+    "head_of_cb": "Наира Арамян Суреновна"
+  },
+  "budget": 199000000,
+  "costs": {},
+  "color": "#f0f0f0",
+  "falsifications": {
+    "ruler": 1.05,
+    "ruling_party": 1.02
+  },
+  "next_vote": "08:00 23.2.2056"
+}

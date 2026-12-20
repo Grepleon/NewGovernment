@@ -1,0 +1,64 @@
+{
+    "name": "Ануш Арташян Арташесовна",
+    "nickname": null,
+    "year": 51,
+    "position": "ruler",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -2,
+        "freedom": 2
+    },
+    "money": 415000,
+    "party": "Нагорный союз",
+    "characteristics": [
+        "erudition",
+        "lisp_speech",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 52,
+        "middle-aged": 42,
+        "elderly": 37,
+        "in_power": 60,
+        "poor": 62,
+        "rich": 46
+    },
+    "support": {
+        "media": 27,
+        "oligarchs": 53,
+        "military": 27,
+        "foreign": 26,
+        "religious": 10
+    },
+    "track": 6,
+    "mind": 128,
+    "old_age": 80,
+    "citizenship": [
+        "Кармирское Нагорье"
+    ],
+    "place_of_residence": [
+        "Верхнее нагорье, Эребан"
+    ],
+    "nationality": "кармир",
+    "location": "Верхнее нагорье, Эребан",
+    "political_hour": 70,
+    "reputation": 76,
+    "ambitions": 70,
+    "bio": "Родилась в 2002 году (родной город — Эребан).\nНачинала карьеру офицером, затем возглавила политическое движение.\nК власти пришла после горной войны за независимость.\nПрезидент с 2043 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Верхнее нагорье, Эребан": 1.07
+    }
+}

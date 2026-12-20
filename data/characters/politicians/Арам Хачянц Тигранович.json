@@ -1,0 +1,64 @@
+{
+    "name": "Арам Хачянц Тигранович",
+    "nickname": null,
+    "year": 38,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": 2
+    },
+    "money": 43000,
+    "party": null,
+    "characteristics": [
+        "lisp_speech",
+        "good_health",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 46,
+        "middle-aged": 41,
+        "elderly": 38,
+        "in_power": 51,
+        "poor": 54,
+        "rich": 56
+    },
+    "support": {
+        "media": 33,
+        "oligarchs": 44,
+        "military": 23,
+        "foreign": 30,
+        "religious": 27
+    },
+    "track": 2,
+    "mind": 108,
+    "old_age": 82,
+    "citizenship": [
+        "Кармирское Нагорье"
+    ],
+    "place_of_residence": [
+        "Нижнее нагорье, Тигранаван"
+    ],
+    "nationality": "кармир",
+    "location": "Нижнее нагорье, Тигранаван",
+    "political_hour": 50,
+    "reputation": 82,
+    "ambitions": 20,
+    "bio": "Родился в 2015 году (родной город — Тигранаван).\nРуководил фермерским хозяйством.\nМэр с 2046 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Нижнее нагорье, Тигранаван": 1.3
+    }
+}

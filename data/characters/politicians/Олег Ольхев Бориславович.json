@@ -1,0 +1,62 @@
+{
+    "name": "Олег Ольхев Бориславович",
+    "nickname": null,
+    "year": 46,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 5,
+        "freedom": -3
+    },
+    "money": 63000,
+    "party": "Княжья дружина",
+    "characteristics": [
+        "generosity",
+        "charisma",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 46,
+        "middle-aged": 67,
+        "elderly": 56,
+        "in_power": 72,
+        "poor": 58,
+        "rich": 75
+    },
+    "support": {
+        "media": 65,
+        "oligarchs": 70,
+        "military": 41,
+        "foreign": 19,
+        "religious": 31
+    },
+    "track": 0,
+    "mind": 118,
+    "old_age": 78,
+    "citizenship": [
+        "Алдарское Княжество"
+    ],
+    "place_of_residence": [
+        "Княжеская область, Алдар"
+    ],
+    "nationality": "алдоанец",
+    "location": "Княжеская область, Алдар",
+    "political_hour": 70,
+    "reputation": 57,
+    "ambitions": 16,
+    "bio": "Родился в 2007 году (родной город — Алдар).\nКомандовал внутренними войсками.\nМинистр внутренних дел с 2042 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

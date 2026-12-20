@@ -1,0 +1,91 @@
+{
+    "name": "Общинное",
+    "mayor": "Лубава Ельникина Игнатовна",
+    "population": 30,
+    "budget": 31000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 680,
+        "y": 168
+    },
+    "infrastructure": {},
+    "nations": {
+        "Алдоанцы": 0.97,
+        "Вреконы": 0.03
+    },
+    "products": 8000,
+    "geography": {
+        "height": 47,
+        "forests": 0.38,
+        "average_temperature": -11,
+        "purity": 0.85,
+        "resources": {
+            "coal": {
+                "explored": {
+                    "quantity": 2200,
+                    "quality": 0.66,
+                    "open-pit_extraction": 0.68
+                },
+                "unexplored": {
+                    "quantity": 3878,
+                    "quality": 0.66,
+                    "open-pit_extraction": 0.68
+                },
+                "extracted": {
+                    "quantity": 418,
+                    "quality": 0.66
+                }
+            },
+            "natural_gas": {
+                "explored": {
+                    "quantity": 300,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 1657,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 14,
+                    "quality": 1
+                }
+            },
+            "iron": {
+                "explored": {
+                    "quantity": 850,
+                    "quality": 0.82,
+                    "open-pit_extraction": 0.45
+                },
+                "unexplored": {
+                    "quantity": 3818,
+                    "quality": 0.82,
+                    "open-pit_extraction": 0.45
+                },
+                "extracted": {
+                    "quantity": 91,
+                    "quality": 0.82
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 26299
+                },
+                "extracted": {
+                    "quantity": 2236
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 150
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": -6,
+        "freedom": 2
+    },
+    "autonomy": 25,
+    "": ""
+}

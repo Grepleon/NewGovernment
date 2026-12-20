@@ -1,0 +1,64 @@
+{
+    "name": "Ладомира Мохева Захаровна",
+    "nickname": null,
+    "year": 63,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -5,
+        "freedom": 1
+    },
+    "money": 16000,
+    "party": null,
+    "characteristics": [
+        "caution",
+        "lisp_speech",
+        "charisma"
+    ],
+    "popularity": {
+        "youth": 56,
+        "middle-aged": 55,
+        "elderly": 60,
+        "in_power": 67,
+        "poor": 76,
+        "rich": 30
+    },
+    "support": {
+        "media": 44,
+        "oligarchs": 7,
+        "military": 6,
+        "foreign": 37,
+        "religious": 10
+    },
+    "track": 0,
+    "mind": 105,
+    "old_age": 81,
+    "citizenship": [
+        "Нордянский Союз"
+    ],
+    "place_of_residence": [
+        "Ледяная область, Эйнарсфьорд"
+    ],
+    "nationality": "берендей",
+    "location": "Ледяная область, Эйнарсфьорд",
+    "political_hour": 50,
+    "reputation": 77,
+    "ambitions": 50,
+    "bio": "Родилась в 1990 году (родной город — Эйнарсфьорд).\nХодила на промысел во льдах.\nМэр с 2049 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Ледяная область, Эйнарсфьорд": 1.21
+    }
+}

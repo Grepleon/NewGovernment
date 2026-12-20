@@ -1,0 +1,78 @@
+{
+    "name": "Смолянка",
+    "mayor": "Захар Ельникев Лазаревич",
+    "population": 120,
+    "budget": 157000,
+    "is_capital": false,
+    "is_regional_capital": true,
+    "location": {
+        "x": 795,
+        "y": 420
+    },
+    "infrastructure": {},
+    "nations": {
+        "Берендеи": 0.95,
+        "Великоземцы": 0.02,
+        "Приморцы": 0.03
+    },
+    "products": 51000,
+    "geography": {
+        "height": 145,
+        "forests": 0.74,
+        "average_temperature": 22,
+        "purity": 0.85,
+        "resources": {
+            "iron": {
+                "explored": {
+                    "quantity": 50,
+                    "quality": 0.43,
+                    "open-pit_extraction": 0.54
+                },
+                "unexplored": {
+                    "quantity": 758,
+                    "quality": 0.43,
+                    "open-pit_extraction": 0.54
+                },
+                "extracted": {
+                    "quantity": 6,
+                    "quality": 0.43
+                }
+            },
+            "coal": {
+                "explored": {
+                    "quantity": 1250,
+                    "quality": 0.65,
+                    "open-pit_extraction": 0.39
+                },
+                "unexplored": {
+                    "quantity": 6216,
+                    "quality": 0.65,
+                    "open-pit_extraction": 0.39
+                },
+                "extracted": {
+                    "quantity": 33,
+                    "quality": 0.65
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 50722
+                },
+                "extracted": {
+                    "quantity": 2993
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 830
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 5,
+        "freedom": -7
+    },
+    "autonomy": 25,
+    "": ""
+}

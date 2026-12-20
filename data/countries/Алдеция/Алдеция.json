@@ -1,0 +1,26 @@
+{
+  "name": "Алдеция",
+  "name_capital": "Алдеград",
+  "areas": [
+    "Герцогская область"
+  ],
+  "officials": {
+    "ruler": "Игнат Липин Миронович",
+    "ministry_of_finance": "Всеволод Вьюгов Игоревич",
+    "ministry_of_internal_affairs": "Любовь Ловчова Святогоровна",
+    "ministry_of_foreign_affairs": "Назар Пекаров Всеволодович",
+    "ministry_of_defence": "Олег Снегирин Тимофеевич",
+    "ministry_of_social_policy": "Роман Клёнов Миронович",
+    "ministry_of_justice": "Семён Дубровев Бориславович",
+    "prime_minister": "Берислав Соснов Кондратович",
+    "head_of_cb": "Богдан Хлебников Ярославович"
+  },
+  "budget": 31000000,
+  "costs": {},
+  "color": "#ffaa8c",
+  "falsifications": {
+    "ruler": 1.15,
+    "ruling_party": 1.1
+  },
+  "next_vote": "08:00 1.2.2056"
+}

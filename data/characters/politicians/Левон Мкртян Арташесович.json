@@ -1,0 +1,63 @@
+{
+    "name": "Левон Мкртян Арташесович",
+    "nickname": null,
+    "year": 48,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": 4
+    },
+    "money": 61000,
+    "party": "Нагорный союз",
+    "characteristics": [
+        "generosity",
+        "charisma",
+        "clever",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 59,
+        "middle-aged": 80,
+        "elderly": 67,
+        "in_power": 68,
+        "poor": 73,
+        "rich": 63
+    },
+    "support": {
+        "media": 38,
+        "oligarchs": 37,
+        "military": 23,
+        "foreign": 43,
+        "religious": 7
+    },
+    "track": 0,
+    "mind": 118,
+    "old_age": 82,
+    "citizenship": [
+        "Кармирское Нагорье"
+    ],
+    "place_of_residence": [
+        "Верхнее нагорье, Эребан"
+    ],
+    "nationality": "кармир",
+    "location": "Верхнее нагорье, Эребан",
+    "political_hour": 80,
+    "reputation": 63,
+    "ambitions": 43,
+    "bio": "Родился в 2005 году (родной город — Эребан).\nСлужил в полиции и дослужился до начальника управления.\nМинистр внутренних дел с 2042 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

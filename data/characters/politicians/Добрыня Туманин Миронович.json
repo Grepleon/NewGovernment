@@ -1,0 +1,62 @@
+{
+    "name": "Добрыня Туманин Миронович",
+    "nickname": null,
+    "year": 39,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -3,
+        "freedom": -5
+    },
+    "money": 63000,
+    "party": "Союз трудящихся",
+    "characteristics": [
+        "paranoia",
+        "clever",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 50,
+        "middle-aged": 49,
+        "elderly": 47,
+        "in_power": 59,
+        "poor": 61,
+        "rich": 44
+    },
+    "support": {
+        "media": 18,
+        "oligarchs": 44,
+        "military": 41,
+        "foreign": 10,
+        "religious": 12
+    },
+    "track": 0,
+    "mind": 116,
+    "old_age": 82,
+    "citizenship": [
+        "Чернешская Федерация"
+    ],
+    "place_of_residence": [
+        "Черноводная область, Черноводск"
+    ],
+    "nationality": "чернешец",
+    "location": "Черноводная область, Черноводск",
+    "political_hour": 60,
+    "reputation": 62,
+    "ambitions": 69,
+    "bio": "Родился в 2014 году (родной город — Черноводск).\nБыл следователем по особо важным делам.\nМинистр внутренних дел с 2046 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

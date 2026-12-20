@@ -1,0 +1,65 @@
+{
+    "name": "Прохор Пекарин Глебович",
+    "nickname": null,
+    "year": 66,
+    "position": "ruler",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": 2
+    },
+    "money": 229000,
+    "party": "Алдонская лига",
+    "characteristics": [
+        "lisp_speech",
+        "good_health",
+        "paranoia",
+        "vindictiveness"
+    ],
+    "popularity": {
+        "youth": 41,
+        "middle-aged": 58,
+        "elderly": 58,
+        "in_power": 62,
+        "poor": 56,
+        "rich": 44
+    },
+    "support": {
+        "media": 40,
+        "oligarchs": 40,
+        "military": 40,
+        "foreign": 20,
+        "religious": 25
+    },
+    "track": 0,
+    "mind": 106,
+    "old_age": 83,
+    "citizenship": [
+        "Алдонская Республика"
+    ],
+    "place_of_residence": [
+        "Алдонская земля, Алдон"
+    ],
+    "nationality": "алдоанец",
+    "location": "Алдонская земля, Алдон",
+    "political_hour": 120,
+    "reputation": 75,
+    "ambitions": 66,
+    "bio": "Родился в 1987 году (родной город — Алдон).\nНачинал карьеру офицером, затем возглавил политическое движение.\nК власти пришёл в смутные годы после войны 2034 года.\nПрезидент с 2035 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Алдонская земля, Алдон": 1.05
+    }
+}

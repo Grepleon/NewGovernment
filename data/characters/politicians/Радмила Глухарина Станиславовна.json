@@ -1,0 +1,65 @@
+{
+    "name": "Радмила Глухарина Станиславовна",
+    "nickname": null,
+    "year": 36,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 2,
+        "freedom": -5
+    },
+    "money": 39000,
+    "party": null,
+    "characteristics": [
+        "erudition",
+        "caution",
+        "generosity",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 31,
+        "middle-aged": 45,
+        "elderly": 62,
+        "in_power": 54,
+        "poor": 46,
+        "rich": 52
+    },
+    "support": {
+        "media": 31,
+        "oligarchs": 46,
+        "military": 22,
+        "foreign": 20,
+        "religious": 39
+    },
+    "track": 0,
+    "mind": 116,
+    "old_age": 78,
+    "citizenship": [
+        "Берендейская Империя"
+    ],
+    "place_of_residence": [
+        "Ключевая область, Ключевск"
+    ],
+    "nationality": "чернешец",
+    "location": "Ключевая область, Ключевск",
+    "political_hour": 60,
+    "reputation": 78,
+    "ambitions": 35,
+    "bio": "Родилась в 2017 году (родной город — Ключевск).\nРаботала на речных перевозках.\nМэр с 2047 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Ключевая область, Ключевск": 1.14
+    }
+}

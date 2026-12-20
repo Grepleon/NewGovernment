@@ -1,0 +1,64 @@
+{
+    "name": "Роман Лебединов Глебович",
+    "nickname": null,
+    "year": 47,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -3,
+        "freedom": 7
+    },
+    "money": 36000,
+    "party": "Вольный круг",
+    "characteristics": [
+        "poor_health",
+        "erudition",
+        "charisma"
+    ],
+    "popularity": {
+        "youth": 79,
+        "middle-aged": 59,
+        "elderly": 36,
+        "in_power": 54,
+        "poor": 64,
+        "rich": 54
+    },
+    "support": {
+        "media": 57,
+        "oligarchs": 33,
+        "military": 0,
+        "foreign": 48,
+        "religious": 4
+    },
+    "track": 4,
+    "mind": 109,
+    "old_age": 73,
+    "citizenship": [
+        "Алдорская Вольница"
+    ],
+    "place_of_residence": [
+        "Вольная область, Вольный"
+    ],
+    "nationality": "алдоанец",
+    "location": "Вольная область, Вольный",
+    "political_hour": 120,
+    "reputation": 68,
+    "ambitions": 29,
+    "bio": "Родился в 2006 году (родной город — Вольный).\nБыл капитаном рыболовного судна.\nМэр с 2039 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Вольная область, Вольный": 1.18
+    }
+}

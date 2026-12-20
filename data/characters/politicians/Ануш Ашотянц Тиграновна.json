@@ -1,0 +1,63 @@
+{
+    "name": "Ануш Ашотянц Тиграновна",
+    "nickname": null,
+    "year": 67,
+    "position": "head_cb",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 2,
+        "freedom": 1
+    },
+    "money": 93000,
+    "party": null,
+    "characteristics": [
+        "caution",
+        "erudition",
+        "poor_health",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 61,
+        "middle-aged": 56,
+        "elderly": 60,
+        "in_power": 59,
+        "poor": 42,
+        "rich": 63
+    },
+    "support": {
+        "media": 54,
+        "oligarchs": 72,
+        "military": 18,
+        "foreign": 22,
+        "religious": 20
+    },
+    "track": 1,
+    "mind": 120,
+    "old_age": 70,
+    "citizenship": [
+        "Таргутская Конфедерация"
+    ],
+    "place_of_residence": [
+        "Серебряная степь, Ак-Тарган"
+    ],
+    "nationality": "кармир",
+    "location": "Серебряная степь, Ак-Тарган",
+    "political_hour": 160,
+    "reputation": 78,
+    "ambitions": 30,
+    "bio": "Родилась в 1986 году (родной город — Ак-Тарган).\nБыла профессором экономики.\nГлава Центробанка с 2049 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

@@ -1,0 +1,65 @@
+{
+    "name": "Бьорн Ларссен Торвальдович",
+    "nickname": null,
+    "year": 67,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -2,
+        "freedom": 5
+    },
+    "money": 66000,
+    "party": "Ледяной тинг",
+    "characteristics": [
+        "caution",
+        "generosity",
+        "vindictiveness",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 66,
+        "middle-aged": 67,
+        "elderly": 51,
+        "in_power": 60,
+        "poor": 67,
+        "rich": 39
+    },
+    "support": {
+        "media": 34,
+        "oligarchs": 23,
+        "military": 10,
+        "foreign": 45,
+        "religious": 23
+    },
+    "track": 0,
+    "mind": 108,
+    "old_age": 77,
+    "citizenship": [
+        "Нордянский Союз"
+    ],
+    "place_of_residence": [
+        "Ледяная область, Хальварг"
+    ],
+    "nationality": "нордянин",
+    "location": "Ледяная область, Хальварг",
+    "political_hour": 120,
+    "reputation": 61,
+    "ambitions": 56,
+    "bio": "Родился в 1986 году (родной город — Хальварг).\nСлужил в областной администрации.\nГубернатор области с 2035 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Ледяная область, Хальварг": 1.07
+    }
+}

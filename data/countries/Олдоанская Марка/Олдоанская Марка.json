@@ -1,0 +1,26 @@
+{
+  "name": "Олдоанская Марка",
+  "name_capital": "Олдоанск",
+  "areas": [
+    "Пограничная область"
+  ],
+  "officials": {
+    "ruler": "Милена Охотникина Романовна",
+    "ministry_of_finance": "Семён Ветров Мстиславович",
+    "ministry_of_internal_affairs": "Любомир Соколин Радомирович",
+    "ministry_of_foreign_affairs": "Семён Рыбакин Романович",
+    "ministry_of_defence": "Милена Ястребина Ратиборовна",
+    "ministry_of_social_policy": "Платон Воронин Игоревич",
+    "ministry_of_justice": "Богдан Бортников Станиславович",
+    "prime_minister": "Святогор Холодев Романович",
+    "head_of_cb": "Радмила Снегирева Станиславовна"
+  },
+  "budget": 23000000,
+  "costs": {},
+  "color": "#ffdc8c",
+  "falsifications": {
+    "ruler": 1.1,
+    "ruling_party": 1.05
+  },
+  "next_vote": "08:00 11.10.2056"
+}

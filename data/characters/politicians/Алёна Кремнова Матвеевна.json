@@ -1,0 +1,63 @@
+{
+    "name": "Алёна Кремнова Матвеевна",
+    "nickname": null,
+    "year": 39,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 8,
+        "freedom": -8
+    },
+    "money": 61000,
+    "party": "Царская воля",
+    "characteristics": [
+        "poor_health",
+        "erudition",
+        "paranoia",
+        "vindictiveness"
+    ],
+    "popularity": {
+        "youth": 41,
+        "middle-aged": 57,
+        "elderly": 75,
+        "in_power": 53,
+        "poor": 29,
+        "rich": 80
+    },
+    "support": {
+        "media": 25,
+        "oligarchs": 86,
+        "military": 54,
+        "foreign": 19,
+        "religious": 45
+    },
+    "track": 0,
+    "mind": 111,
+    "old_age": 71,
+    "citizenship": [
+        "Алдунское Царство"
+    ],
+    "place_of_residence": [
+        "Царская область, Алдун"
+    ],
+    "nationality": "алдоанец",
+    "location": "Царская область, Алдун",
+    "political_hour": 60,
+    "reputation": 74,
+    "ambitions": 66,
+    "bio": "Родилась в 2014 году (родной город — Алдун).\nЗанималась торговыми компаниями и перешла на государственную службу.\nМинистр финансов с 2046 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

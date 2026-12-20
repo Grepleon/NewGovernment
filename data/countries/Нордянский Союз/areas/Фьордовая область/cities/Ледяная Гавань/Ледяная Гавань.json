@@ -1,0 +1,107 @@
+{
+    "name": "Ледяная Гавань",
+    "mayor": "Эльса Гуннарсон Харальдовна",
+    "population": 80,
+    "budget": 158000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 880,
+        "y": 160
+    },
+    "infrastructure": {},
+    "nations": {
+        "Нордяне": 0.86,
+        "Алдоанцы": 0.12,
+        "Берендеи": 0.01,
+        "Великоземцы": 0.01
+    },
+    "products": 19000,
+    "geography": {
+        "height": 187,
+        "forests": 0.48,
+        "average_temperature": -12,
+        "purity": 0.85,
+        "resources": {
+            "gems": {
+                "explored": {
+                    "quantity": 2400,
+                    "quality": 0.92,
+                    "open-pit_extraction": 0.85
+                },
+                "unexplored": {
+                    "quantity": 5388,
+                    "quality": 0.92,
+                    "open-pit_extraction": 0.85
+                },
+                "extracted": {
+                    "quantity": 204,
+                    "quality": 0.92
+                }
+            },
+            "gold": {
+                "explored": {
+                    "quantity": 2000,
+                    "quality": 0.64,
+                    "open-pit_extraction": 0.98
+                },
+                "unexplored": {
+                    "quantity": 4737,
+                    "quality": 0.64,
+                    "open-pit_extraction": 0.98
+                },
+                "extracted": {
+                    "quantity": 75,
+                    "quality": 0.64
+                }
+            },
+            "oil": {
+                "explored": {
+                    "quantity": 450,
+                    "quality": 0.73
+                },
+                "unexplored": {
+                    "quantity": 2740,
+                    "quality": 0.73
+                },
+                "extracted": {
+                    "quantity": 13,
+                    "quality": 0.73
+                }
+            },
+            "natural_gas": {
+                "explored": {
+                    "quantity": 1950,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 3490,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 410,
+                    "quality": 1
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 19214
+                },
+                "extracted": {
+                    "quantity": 2266
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 680
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": -2,
+        "freedom": 5
+    },
+    "autonomy": 25,
+    "": ""
+}

@@ -1,0 +1,64 @@
+{
+    "name": "Рустам Алтынев Тимурович",
+    "nickname": null,
+    "year": 62,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": -1
+    },
+    "money": 47000,
+    "party": "Золотой курултай",
+    "characteristics": [
+        "lisp_speech",
+        "generosity",
+        "charisma"
+    ],
+    "popularity": {
+        "youth": 49,
+        "middle-aged": 57,
+        "elderly": 71,
+        "in_power": 51,
+        "poor": 56,
+        "rich": 68
+    },
+    "support": {
+        "media": 55,
+        "oligarchs": 42,
+        "military": 16,
+        "foreign": 15,
+        "religious": 34
+    },
+    "track": 0,
+    "mind": 104,
+    "old_age": 79,
+    "citizenship": [
+        "Таргутская Конфедерация"
+    ],
+    "place_of_residence": [
+        "Южные кочевья, Тулпар"
+    ],
+    "nationality": "таргут",
+    "location": "Южные кочевья, Тулпар",
+    "political_hour": 160,
+    "reputation": 80,
+    "ambitions": 27,
+    "bio": "Родился в 1991 году (родной город — Тулпар).\nПас скот и возглавил общину.\nМэр с 2035 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Южные кочевья, Тулпар": 1.32
+    }
+}

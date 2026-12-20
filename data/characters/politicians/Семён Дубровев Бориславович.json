@@ -1,0 +1,63 @@
+{
+    "name": "Семён Дубровев Бориславович",
+    "nickname": null,
+    "year": 51,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": -2
+    },
+    "money": 56000,
+    "party": null,
+    "characteristics": [
+        "charisma",
+        "lisp_speech",
+        "clever",
+        "vindictiveness"
+    ],
+    "popularity": {
+        "youth": 65,
+        "middle-aged": 55,
+        "elderly": 63,
+        "in_power": 66,
+        "poor": 43,
+        "rich": 54
+    },
+    "support": {
+        "media": 79,
+        "oligarchs": 58,
+        "military": 13,
+        "foreign": 17,
+        "religious": 18
+    },
+    "track": 0,
+    "mind": 114,
+    "old_age": 81,
+    "citizenship": [
+        "Алдеция"
+    ],
+    "place_of_residence": [
+        "Герцогская область, Алдеград"
+    ],
+    "nationality": "алдоанец",
+    "location": "Герцогская область, Алдеград",
+    "political_hour": 120,
+    "reputation": 64,
+    "ambitions": 37,
+    "bio": "Родился в 2002 году (родной город — Алдеград).\nСлужил судьёй.\nМинистр юстиции с 2045 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

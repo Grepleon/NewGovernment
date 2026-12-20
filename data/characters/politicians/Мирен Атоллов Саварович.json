@@ -1,0 +1,62 @@
+{
+    "name": "Мирен Атоллов Саварович",
+    "nickname": null,
+    "year": 45,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": 10
+    },
+    "money": 47000,
+    "party": "Прибрежная коалиция",
+    "characteristics": [
+        "vindictiveness",
+        "generosity",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 78,
+        "middle-aged": 51,
+        "elderly": 33,
+        "in_power": 47,
+        "poor": 52,
+        "rich": 56
+    },
+    "support": {
+        "media": 44,
+        "oligarchs": 44,
+        "military": 0,
+        "foreign": 58,
+        "religious": 16
+    },
+    "track": 0,
+    "mind": 117,
+    "old_age": 80,
+    "citizenship": [
+        "Фарийская Республика"
+    ],
+    "place_of_residence": [
+        "Западные острова, Порт-Фар"
+    ],
+    "nationality": "фариец",
+    "location": "Западные острова, Порт-Фар",
+    "political_hour": 120,
+    "reputation": 75,
+    "ambitions": 17,
+    "bio": "Родился в 2008 году (родной город — Порт-Фар).\nПреподавал историю и занялся дипломатией.\nМинистр иностранных дел с 2041 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

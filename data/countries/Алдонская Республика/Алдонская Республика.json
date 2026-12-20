@@ -1,0 +1,26 @@
+{
+  "name": "Алдонская Республика",
+  "name_capital": "Алдон",
+  "areas": [
+    "Алдонская земля"
+  ],
+  "officials": {
+    "ruler": "Прохор Пекарин Глебович",
+    "ministry_of_finance": "Милош Мельников Фёдорович",
+    "ministry_of_internal_affairs": "Богдан Хлебникев Миронович",
+    "ministry_of_foreign_affairs": "Ярослав Плотникин Матвеевич",
+    "ministry_of_defence": "Захар Вьюгев Добрыняович",
+    "ministry_of_social_policy": "Радмила Орловева Артёмовна",
+    "ministry_of_justice": "Мирон Охотникев Добрыняович",
+    "prime_minister": "Шушан Гагикян Суреновна",
+    "head_of_cb": "Владимир Ольхин Радомирович"
+  },
+  "budget": 41000000,
+  "costs": {},
+  "color": "#b4ff78",
+  "falsifications": {
+    "ruler": 1.05,
+    "ruling_party": 1.03
+  },
+  "next_vote": "09:00 28.11.2057"
+}

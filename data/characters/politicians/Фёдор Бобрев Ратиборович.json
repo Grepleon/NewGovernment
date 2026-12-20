@@ -1,0 +1,62 @@
+{
+    "name": "Фёдор Бобрев Ратиборович",
+    "nickname": null,
+    "year": 38,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 5,
+        "freedom": -8
+    },
+    "money": 77000,
+    "party": "Ханская орда",
+    "characteristics": [
+        "caution",
+        "charisma",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 42,
+        "middle-aged": 56,
+        "elderly": 69,
+        "in_power": 57,
+        "poor": 46,
+        "rich": 71
+    },
+    "support": {
+        "media": 77,
+        "oligarchs": 60,
+        "military": 32,
+        "foreign": 16,
+        "religious": 28
+    },
+    "track": 0,
+    "mind": 104,
+    "old_age": 78,
+    "citizenship": [
+        "Алдавское Ханство"
+    ],
+    "place_of_residence": [
+        "Ханская область, Алдавск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Ханская область, Алдавск",
+    "political_hour": 50,
+    "reputation": 86,
+    "ambitions": 52,
+    "bio": "Родился в 2015 году (родной город — Алдавск).\nПреподавал историю и занялся дипломатией.\nМинистр иностранных дел с 2048 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

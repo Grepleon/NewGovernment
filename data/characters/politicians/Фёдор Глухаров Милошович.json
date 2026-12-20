@@ -1,0 +1,63 @@
+{
+    "name": "Фёдор Глухаров Милошович",
+    "nickname": null,
+    "year": 41,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -8,
+        "freedom": -4
+    },
+    "money": 82000,
+    "party": null,
+    "characteristics": [
+        "vindictiveness",
+        "good_health",
+        "paranoia",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 56,
+        "middle-aged": 47,
+        "elderly": 70,
+        "in_power": 53,
+        "poor": 74,
+        "rich": 32
+    },
+    "support": {
+        "media": 38,
+        "oligarchs": 4,
+        "military": 11,
+        "foreign": 6,
+        "religious": 19
+    },
+    "track": 0,
+    "mind": 104,
+    "old_age": 81,
+    "citizenship": [
+        "Чернешская Федерация"
+    ],
+    "place_of_residence": [
+        "Черноводная область, Черноводск"
+    ],
+    "nationality": "чернешец",
+    "location": "Черноводная область, Черноводск",
+    "political_hour": 80,
+    "reputation": 62,
+    "ambitions": 51,
+    "bio": "Родился в 2012 году (родной город — Черноводск).\nРаботал в банке и руководил казначейством.\nМинистр финансов с 2042 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

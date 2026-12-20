@@ -1,0 +1,110 @@
+{
+    "name": "Ахтамар",
+    "mayor": "Радомир Рябинов Назарович",
+    "population": 90,
+    "budget": 125000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 440,
+        "y": 200
+    },
+    "infrastructure": {},
+    "nations": {
+        "Кармиры": 0.76,
+        "Таргуты": 0.06,
+        "Алдоанцы": 0.18
+    },
+    "products": 38000,
+    "geography": {
+        "height": 705,
+        "forests": 0.4,
+        "average_temperature": -10,
+        "purity": 0.85,
+        "resources": {
+            "gold": {
+                "explored": {
+                    "quantity": 1250,
+                    "quality": 0.41,
+                    "open-pit_extraction": 0.77
+                },
+                "unexplored": {
+                    "quantity": 3537,
+                    "quality": 0.41,
+                    "open-pit_extraction": 0.77
+                },
+                "extracted": {
+                    "quantity": 129,
+                    "quality": 0.41
+                }
+            },
+            "rare_earths": {
+                "explored": {
+                    "quantity": 450,
+                    "quality": 0.89,
+                    "open-pit_extraction": 0.97
+                },
+                "unexplored": {
+                    "quantity": 1335,
+                    "quality": 0.89,
+                    "open-pit_extraction": 0.97
+                },
+                "extracted": {
+                    "quantity": 59,
+                    "quality": 0.89
+                }
+            },
+            "gems": {
+                "explored": {
+                    "quantity": 900,
+                    "quality": 0.39,
+                    "open-pit_extraction": 0.74
+                },
+                "unexplored": {
+                    "quantity": 2478,
+                    "quality": 0.39,
+                    "open-pit_extraction": 0.74
+                },
+                "extracted": {
+                    "quantity": 184,
+                    "quality": 0.39
+                }
+            },
+            "non-ferrous_metals": {
+                "explored": {
+                    "quantity": 1200,
+                    "quality": 0.95,
+                    "open-pit_extraction": 0.95
+                },
+                "unexplored": {
+                    "quantity": 5628,
+                    "quality": 0.95,
+                    "open-pit_extraction": 0.95
+                },
+                "extracted": {
+                    "quantity": 180,
+                    "quality": 0.95
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 21541
+                },
+                "extracted": {
+                    "quantity": 4377
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 510
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": -1,
+        "freedom": 2
+    },
+    "autonomy": 25,
+    "": ""
+}

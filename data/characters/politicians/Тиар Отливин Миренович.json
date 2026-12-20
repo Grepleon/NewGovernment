@@ -1,0 +1,65 @@
+{
+    "name": "Тиар Отливин Миренович",
+    "nickname": null,
+    "year": 47,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -1,
+        "freedom": 8
+    },
+    "money": 64000,
+    "party": "Прибрежная коалиция",
+    "characteristics": [
+        "lisp_speech",
+        "clever",
+        "paranoia",
+        "poor_health"
+    ],
+    "popularity": {
+        "youth": 76,
+        "middle-aged": 48,
+        "elderly": 24,
+        "in_power": 43,
+        "poor": 54,
+        "rich": 58
+    },
+    "support": {
+        "media": 38,
+        "oligarchs": 19,
+        "military": 0,
+        "foreign": 37,
+        "religious": 1
+    },
+    "track": 0,
+    "mind": 114,
+    "old_age": 71,
+    "citizenship": [
+        "Фарийская Республика"
+    ],
+    "place_of_residence": [
+        "Западные острова, Порт-Фар"
+    ],
+    "nationality": "фариец",
+    "location": "Западные острова, Порт-Фар",
+    "political_hour": 50,
+    "reputation": 71,
+    "ambitions": 62,
+    "bio": "Родился в 2006 году (родной город — Порт-Фар).\nУправлял областным хозяйством.\nГубернатор области с 2040 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Западные острова, Порт-Фар": 1.07
+    }
+}

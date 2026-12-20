@@ -1,0 +1,62 @@
+{
+    "name": "Милош Соколов Артёмович",
+    "nickname": null,
+    "year": 41,
+    "position": "deputy",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": -3
+    },
+    "money": 34000,
+    "party": "Алдецианские демократы",
+    "characteristics": [
+        "good_health",
+        "caution",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 35,
+        "middle-aged": 62,
+        "elderly": 48,
+        "in_power": 39,
+        "poor": 65,
+        "rich": 51
+    },
+    "support": {
+        "media": 33,
+        "oligarchs": 37,
+        "military": 19,
+        "foreign": 18,
+        "religious": 17
+    },
+    "track": 0,
+    "mind": 105,
+    "old_age": 81,
+    "citizenship": [
+        "Алдеция"
+    ],
+    "place_of_residence": [
+        "Герцогская область, Алдеград"
+    ],
+    "nationality": "алдоанец",
+    "location": "Герцогская область, Алдеград",
+    "political_hour": 120,
+    "reputation": 71,
+    "ambitions": 48,
+    "bio": "Родился в 2012 году (родной город — Алдеград).\nВёл независимую газету.\nЛидер партии «Алдецианские демократы».",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

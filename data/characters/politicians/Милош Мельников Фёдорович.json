@@ -1,0 +1,62 @@
+{
+    "name": "Милош Мельников Фёдорович",
+    "nickname": null,
+    "year": 68,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": 2
+    },
+    "money": 56000,
+    "party": "Алдонская лига",
+    "characteristics": [
+        "paranoia",
+        "lisp_speech",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 57,
+        "middle-aged": 47,
+        "elderly": 49,
+        "in_power": 64,
+        "poor": 52,
+        "rich": 56
+    },
+    "support": {
+        "media": 54,
+        "oligarchs": 61,
+        "military": 2,
+        "foreign": 28,
+        "religious": 17
+    },
+    "track": 8,
+    "mind": 108,
+    "old_age": 82,
+    "citizenship": [
+        "Алдонская Республика"
+    ],
+    "place_of_residence": [
+        "Алдонская земля, Алдон"
+    ],
+    "nationality": "алдоанец",
+    "location": "Алдонская земля, Алдон",
+    "political_hour": 80,
+    "reputation": 60,
+    "ambitions": 54,
+    "bio": "Родился в 1985 году (родной город — Алдон).\nОкончил экономический факультет и много лет вёл бюджет.\nМинистр финансов с 2038 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

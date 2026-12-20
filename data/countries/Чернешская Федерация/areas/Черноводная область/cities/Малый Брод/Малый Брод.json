@@ -1,0 +1,76 @@
+{
+    "name": "Малый Брод",
+    "mayor": "Мирон Тихонов Романович",
+    "population": 110,
+    "budget": 325000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 390,
+        "y": 425
+    },
+    "infrastructure": {},
+    "nations": {
+        "Чернешцы": 0.8,
+        "Великоземцы": 0.02,
+        "Таргуты": 0.18
+    },
+    "products": 40000,
+    "geography": {
+        "height": 50,
+        "forests": 0.32,
+        "average_temperature": 23,
+        "purity": 0.85,
+        "resources": {
+            "natural_gas": {
+                "explored": {
+                    "quantity": 350,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 1204,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 80,
+                    "quality": 1
+                }
+            },
+            "iron": {
+                "explored": {
+                    "quantity": 2950,
+                    "quality": 0.77,
+                    "open-pit_extraction": 0.28
+                },
+                "unexplored": {
+                    "quantity": 7174,
+                    "quality": 0.77,
+                    "open-pit_extraction": 0.28
+                },
+                "extracted": {
+                    "quantity": 391,
+                    "quality": 0.77
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 20838
+                },
+                "extracted": {
+                    "quantity": 2403
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 440
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": -7,
+        "freedom": -2
+    },
+    "autonomy": 25,
+    "": ""
+}

@@ -1,0 +1,63 @@
+{
+    "name": "Рустам Джигитев Муратович",
+    "nickname": null,
+    "year": 42,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": -1
+    },
+    "money": 92000,
+    "party": "Золотой курултай",
+    "characteristics": [
+        "good_health",
+        "vindictiveness",
+        "caution",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 58,
+        "middle-aged": 66,
+        "elderly": 55,
+        "in_power": 56,
+        "poor": 42,
+        "rich": 71
+    },
+    "support": {
+        "media": 45,
+        "oligarchs": 60,
+        "military": 33,
+        "foreign": 16,
+        "religious": 23
+    },
+    "track": 6,
+    "mind": 104,
+    "old_age": 79,
+    "citizenship": [
+        "Таргутская Конфедерация"
+    ],
+    "place_of_residence": [
+        "Серебряная степь, Ак-Тарган"
+    ],
+    "nationality": "таргут",
+    "location": "Серебряная степь, Ак-Тарган",
+    "political_hour": 120,
+    "reputation": 72,
+    "ambitions": 23,
+    "bio": "Родился в 2011 году (родной город — Ак-Тарган).\nСлужил судьёй.\nМинистр юстиции с 2048 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

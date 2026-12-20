@@ -1,0 +1,62 @@
+{
+    "name": "Ярослав Плотникин Матвеевич",
+    "nickname": null,
+    "year": 54,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": 4
+    },
+    "money": 76000,
+    "party": "Алдонская лига",
+    "characteristics": [
+        "generosity",
+        "charisma",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 56,
+        "middle-aged": 76,
+        "elderly": 42,
+        "in_power": 62,
+        "poor": 62,
+        "rich": 68
+    },
+    "support": {
+        "media": 60,
+        "oligarchs": 53,
+        "military": 9,
+        "foreign": 45,
+        "religious": 15
+    },
+    "track": 2,
+    "mind": 107,
+    "old_age": 82,
+    "citizenship": [
+        "Алдонская Республика"
+    ],
+    "place_of_residence": [
+        "Алдонская земля, Алдон"
+    ],
+    "nationality": "алдоанец",
+    "location": "Алдонская земля, Алдон",
+    "political_hour": 70,
+    "reputation": 65,
+    "ambitions": 43,
+    "bio": "Родился в 1999 году (родной город — Алдон).\nВёл торговые переговоры с соседями.\nМинистр иностранных дел с 2044 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

@@ -1,0 +1,62 @@
+{
+    "name": "Назар Рыбакев Владимирович",
+    "nickname": null,
+    "year": 41,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": -2
+    },
+    "money": 64000,
+    "party": "Княжья дружина",
+    "characteristics": [
+        "paranoia",
+        "good_health",
+        "lawyer"
+    ],
+    "popularity": {
+        "youth": 56,
+        "middle-aged": 55,
+        "elderly": 42,
+        "in_power": 65,
+        "poor": 43,
+        "rich": 58
+    },
+    "support": {
+        "media": 19,
+        "oligarchs": 63,
+        "military": 21,
+        "foreign": 17,
+        "religious": 38
+    },
+    "track": 0,
+    "mind": 100,
+    "old_age": 84,
+    "citizenship": [
+        "Алдарское Княжество"
+    ],
+    "place_of_residence": [
+        "Княжеская область, Алдар"
+    ],
+    "nationality": "великоземец",
+    "location": "Княжеская область, Алдар",
+    "political_hour": 120,
+    "reputation": 63,
+    "ambitions": 33,
+    "bio": "Родился в 2012 году (родной город — Алдар).\nРаботал адвокатом.\nМинистр юстиции с 2044 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

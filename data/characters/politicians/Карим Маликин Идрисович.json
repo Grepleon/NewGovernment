@@ -1,0 +1,63 @@
+{
+    "name": "Карим Маликин Идрисович",
+    "nickname": null,
+    "year": 53,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 9,
+        "freedom": -8
+    },
+    "money": 103000,
+    "party": "Диван эмира",
+    "characteristics": [
+        "clever",
+        "paranoia",
+        "lisp_speech",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 45,
+        "middle-aged": 53,
+        "elderly": 58,
+        "in_power": 61,
+        "poor": 14,
+        "rich": 75
+    },
+    "support": {
+        "media": 48,
+        "oligarchs": 80,
+        "military": 54,
+        "foreign": 27,
+        "religious": 45
+    },
+    "track": 0,
+    "mind": 120,
+    "old_age": 79,
+    "citizenship": [
+        "Мирзатский Эмират"
+    ],
+    "place_of_residence": [
+        "Столичный вилайет, Аль-Мирзат"
+    ],
+    "nationality": "мирзат",
+    "location": "Столичный вилайет, Аль-Мирзат",
+    "political_hour": 80,
+    "reputation": 71,
+    "ambitions": 37,
+    "bio": "Родился в 2000 году (родной город — Аль-Мирзат).\nМного лет служил послом в соседних странах.\nМинистр иностранных дел с 2048 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

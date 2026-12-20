@@ -1,0 +1,64 @@
+{
+    "name": "Захар Пчелев Прохорович",
+    "nickname": null,
+    "year": 46,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 5,
+        "freedom": -8
+    },
+    "money": 45000,
+    "party": null,
+    "characteristics": [
+        "stupid",
+        "vindictiveness",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 13,
+        "middle-aged": 51,
+        "elderly": 79,
+        "in_power": 46,
+        "poor": 38,
+        "rich": 63
+    },
+    "support": {
+        "media": 59,
+        "oligarchs": 59,
+        "military": 32,
+        "foreign": 9,
+        "religious": 31
+    },
+    "track": 0,
+    "mind": 96,
+    "old_age": 80,
+    "citizenship": [
+        "Берендейская Империя"
+    ],
+    "place_of_residence": [
+        "Дубравная область, Дубравск"
+    ],
+    "nationality": "берендей",
+    "location": "Дубравная область, Дубравск",
+    "political_hour": 80,
+    "reputation": 64,
+    "ambitions": 20,
+    "bio": "Родился в 2007 году (родной город — Дубравск).\nБыл лесничим.\nМэр с 2043 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Дубравная область, Дубравск": 1.12
+    }
+}

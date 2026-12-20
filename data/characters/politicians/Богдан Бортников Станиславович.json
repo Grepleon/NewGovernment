@@ -1,0 +1,62 @@
+{
+    "name": "Богдан Бортников Станиславович",
+    "nickname": null,
+    "year": 51,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 7,
+        "freedom": -2
+    },
+    "money": 76000,
+    "party": "Пограничная стража",
+    "characteristics": [
+        "vindictiveness",
+        "good_health",
+        "lawyer"
+    ],
+    "popularity": {
+        "youth": 40,
+        "middle-aged": 49,
+        "elderly": 60,
+        "in_power": 53,
+        "poor": 27,
+        "rich": 79
+    },
+    "support": {
+        "media": 27,
+        "oligarchs": 80,
+        "military": 27,
+        "foreign": 24,
+        "religious": 33
+    },
+    "track": 4,
+    "mind": 103,
+    "old_age": 84,
+    "citizenship": [
+        "Олдоанская Марка"
+    ],
+    "place_of_residence": [
+        "Пограничная область, Олдоанск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Пограничная область, Олдоанск",
+    "political_hour": 120,
+    "reputation": 76,
+    "ambitions": 30,
+    "bio": "Родился в 2002 году (родной город — Олдоанск).\nСлужил судьёй.\nМинистр юстиции с 2049 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

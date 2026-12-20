@@ -1,0 +1,64 @@
+{
+    "name": "Радомир Хлебникин Ярославович",
+    "nickname": null,
+    "year": 66,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": 0
+    },
+    "money": 19000,
+    "party": null,
+    "characteristics": [
+        "vindictiveness",
+        "paranoia",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 36,
+        "middle-aged": 42,
+        "elderly": 57,
+        "in_power": 46,
+        "poor": 37,
+        "rich": 47
+    },
+    "support": {
+        "media": 36,
+        "oligarchs": 30,
+        "military": 27,
+        "foreign": 31,
+        "religious": 13
+    },
+    "track": 8,
+    "mind": 117,
+    "old_age": 82,
+    "citizenship": [
+        "Алдеция"
+    ],
+    "place_of_residence": [
+        "Герцогская область, Алдеград"
+    ],
+    "nationality": "алдоанец",
+    "location": "Герцогская область, Алдеград",
+    "political_hour": 160,
+    "reputation": 72,
+    "ambitions": 61,
+    "bio": "Родился в 1987 году (родной город — Алдеград).\nБыл капитаном рыболовного судна.\nМэр с 2031 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Герцогская область, Алдеград": 1.31
+    }
+}

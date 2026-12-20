@@ -1,0 +1,63 @@
+{
+    "name": "Кондрат Ельников Лазаревич",
+    "nickname": null,
+    "year": 51,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 7,
+        "freedom": -5
+    },
+    "money": 50000,
+    "party": "Дубовый престол",
+    "characteristics": [
+        "poor_health",
+        "generosity",
+        "erudition",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 48,
+        "middle-aged": 67,
+        "elderly": 58,
+        "in_power": 44,
+        "poor": 42,
+        "rich": 75
+    },
+    "support": {
+        "media": 39,
+        "oligarchs": 87,
+        "military": 41,
+        "foreign": 6,
+        "religious": 45
+    },
+    "track": 8,
+    "mind": 120,
+    "old_age": 74,
+    "citizenship": [
+        "Берендейская Империя"
+    ],
+    "place_of_residence": [
+        "Дубравная область, Берендеево"
+    ],
+    "nationality": "берендей",
+    "location": "Дубравная область, Берендеево",
+    "political_hour": 60,
+    "reputation": 79,
+    "ambitions": 36,
+    "bio": "Родился в 2002 году (родной город — Берендеево).\nБыл главой администрации правителя.\nПремьер-министр с 2032 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

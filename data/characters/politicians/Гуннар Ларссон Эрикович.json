@@ -1,0 +1,62 @@
+{
+    "name": "Гуннар Ларссон Эрикович",
+    "nickname": null,
+    "year": 68,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -5,
+        "freedom": 6
+    },
+    "money": 98000,
+    "party": "Ледяной тинг",
+    "characteristics": [
+        "vindictiveness",
+        "charisma",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 72,
+        "middle-aged": 52,
+        "elderly": 57,
+        "in_power": 60,
+        "poor": 77,
+        "rich": 30
+    },
+    "support": {
+        "media": 73,
+        "oligarchs": 17,
+        "military": 0,
+        "foreign": 57,
+        "religious": 10
+    },
+    "track": 10,
+    "mind": 104,
+    "old_age": 78,
+    "citizenship": [
+        "Нордянский Союз"
+    ],
+    "place_of_residence": [
+        "Фьордовая область, Северный Фьорд"
+    ],
+    "nationality": "нордянин",
+    "location": "Фьордовая область, Северный Фьорд",
+    "political_hour": 160,
+    "reputation": 60,
+    "ambitions": 61,
+    "bio": "Родился в 1985 году (родной город — Северный Фьорд).\nРаботал переводчиком и стал дипломатом.\nМинистр иностранных дел с 2032 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

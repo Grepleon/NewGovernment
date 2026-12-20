@@ -1,0 +1,79 @@
+{
+    "name": "Ельники",
+    "mayor": "Велимир Корчов Захарович",
+    "population": 70,
+    "budget": 190000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 865,
+        "y": 430
+    },
+    "infrastructure": {},
+    "nations": {
+        "Берендеи": 0.96,
+        "Великоземцы": 0.02,
+        "Нордяне": 0.01,
+        "Чернешцы": 0.01
+    },
+    "products": 29000,
+    "geography": {
+        "height": 65,
+        "forests": 0.66,
+        "average_temperature": 24,
+        "purity": 0.85,
+        "resources": {
+            "iron": {
+                "explored": {
+                    "quantity": 750,
+                    "quality": 0.47,
+                    "open-pit_extraction": 0.75
+                },
+                "unexplored": {
+                    "quantity": 2885,
+                    "quality": 0.47,
+                    "open-pit_extraction": 0.75
+                },
+                "extracted": {
+                    "quantity": 148,
+                    "quality": 0.47
+                }
+            },
+            "coal": {
+                "explored": {
+                    "quantity": 1400,
+                    "quality": 0.58,
+                    "open-pit_extraction": 0.48
+                },
+                "unexplored": {
+                    "quantity": 7323,
+                    "quality": 0.58,
+                    "open-pit_extraction": 0.48
+                },
+                "extracted": {
+                    "quantity": 304,
+                    "quality": 0.58
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 46124
+                },
+                "extracted": {
+                    "quantity": 10911
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 620
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 7,
+        "freedom": -4
+    },
+    "autonomy": 25,
+    "": ""
+}

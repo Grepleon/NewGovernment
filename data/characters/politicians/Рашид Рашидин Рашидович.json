@@ -1,0 +1,62 @@
+{
+    "name": "Рашид Рашидин Рашидович",
+    "nickname": null,
+    "year": 46,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 10,
+        "freedom": -6
+    },
+    "money": 84000,
+    "party": null,
+    "characteristics": [
+        "stupid",
+        "erudition",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 35,
+        "middle-aged": 50,
+        "elderly": 75,
+        "in_power": 66,
+        "poor": 26,
+        "rich": 87
+    },
+    "support": {
+        "media": 38,
+        "oligarchs": 82,
+        "military": 95,
+        "foreign": 24,
+        "religious": 36
+    },
+    "track": 16,
+    "mind": 95,
+    "old_age": 81,
+    "citizenship": [
+        "Мирзатский Эмират"
+    ],
+    "place_of_residence": [
+        "Столичный вилайет, Аль-Мирзат"
+    ],
+    "nationality": "мирзат",
+    "location": "Столичный вилайет, Аль-Мирзат",
+    "political_hour": 50,
+    "reputation": 68,
+    "ambitions": 59,
+    "bio": "Родился в 2007 году (родной город — Аль-Мирзат).\nКомандовал пограничной стражей.\nМинистр обороны с 2048 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

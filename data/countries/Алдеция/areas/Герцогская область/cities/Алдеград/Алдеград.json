@@ -1,0 +1,73 @@
+{
+    "name": "Алдеград",
+    "mayor": "Радомир Хлебникин Ярославович",
+    "population": 85,
+    "budget": 746000,
+    "is_capital": true,
+    "is_regional_capital": true,
+    "location": {
+        "x": 820,
+        "y": 150
+    },
+    "infrastructure": {},
+    "nations": {
+        "Алдоанцы": 0.8,
+        "Нордяне": 0.2
+    },
+    "products": 43000,
+    "geography": {
+        "height": 27,
+        "forests": 0.11,
+        "average_temperature": -13,
+        "purity": 0.85,
+        "resources": {
+            "natural_gas": {
+                "explored": {
+                    "quantity": 700,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 4072,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 118,
+                    "quality": 1
+                }
+            },
+            "oil": {
+                "explored": {
+                    "quantity": 1650,
+                    "quality": 0.85
+                },
+                "unexplored": {
+                    "quantity": 5841,
+                    "quality": 0.85
+                },
+                "extracted": {
+                    "quantity": 294,
+                    "quality": 0.85
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 4410
+                },
+                "extracted": {
+                    "quantity": 326
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 270
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 1,
+        "freedom": 4
+    },
+    "autonomy": 25,
+    "": ""
+}

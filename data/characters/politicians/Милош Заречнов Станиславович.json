@@ -1,0 +1,62 @@
+{
+    "name": "Милош Заречнов Станиславович",
+    "nickname": null,
+    "year": 67,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 6,
+        "freedom": -7
+    },
+    "money": 96000,
+    "party": "Царская воля",
+    "characteristics": [
+        "lisp_speech",
+        "erudition",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 22,
+        "middle-aged": 43,
+        "elderly": 67,
+        "in_power": 66,
+        "poor": 21,
+        "rich": 63
+    },
+    "support": {
+        "media": 57,
+        "oligarchs": 83,
+        "military": 90,
+        "foreign": 6,
+        "religious": 37
+    },
+    "track": 10,
+    "mind": 124,
+    "old_age": 78,
+    "citizenship": [
+        "Алдунское Царство"
+    ],
+    "place_of_residence": [
+        "Царская область, Алдун"
+    ],
+    "nationality": "алдоанец",
+    "location": "Царская область, Алдун",
+    "political_hour": 120,
+    "reputation": 77,
+    "ambitions": 55,
+    "bio": "Родился в 1986 году (родной город — Алдун).\nСоздавал армию страны с нуля.\nМинистр обороны с 2033 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

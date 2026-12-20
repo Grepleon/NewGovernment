@@ -1,0 +1,63 @@
+{
+    "name": "Любовь Ловчова Святогоровна",
+    "nickname": null,
+    "year": 63,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": 0
+    },
+    "money": 92000,
+    "party": "Герцогский совет",
+    "characteristics": [
+        "erudition",
+        "poor_health",
+        "charisma",
+        "lisp_speech"
+    ],
+    "popularity": {
+        "youth": 67,
+        "middle-aged": 74,
+        "elderly": 69,
+        "in_power": 66,
+        "poor": 51,
+        "rich": 62
+    },
+    "support": {
+        "media": 68,
+        "oligarchs": 52,
+        "military": 23,
+        "foreign": 26,
+        "religious": 25
+    },
+    "track": 2,
+    "mind": 112,
+    "old_age": 70,
+    "citizenship": [
+        "Алдеция"
+    ],
+    "place_of_residence": [
+        "Герцогская область, Алдеград"
+    ],
+    "nationality": "алдоанец",
+    "location": "Герцогская область, Алдеград",
+    "political_hour": 50,
+    "reputation": 84,
+    "ambitions": 19,
+    "bio": "Родилась в 1990 году (родной город — Алдеград).\nБыла следователем по особо важным делам.\nМинистр внутренних дел с 2028 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

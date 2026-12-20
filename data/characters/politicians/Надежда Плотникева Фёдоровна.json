@@ -1,0 +1,63 @@
+{
+    "name": "Надежда Плотникева Фёдоровна",
+    "nickname": null,
+    "year": 66,
+    "position": "head_cb",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -5,
+        "freedom": 2
+    },
+    "money": 95000,
+    "party": "Общинный круг",
+    "characteristics": [
+        "good_health",
+        "caution",
+        "lisp_speech",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 61,
+        "middle-aged": 59,
+        "elderly": 53,
+        "in_power": 67,
+        "poor": 73,
+        "rich": 42
+    },
+    "support": {
+        "media": 47,
+        "oligarchs": 34,
+        "military": 4,
+        "foreign": 41,
+        "religious": 9
+    },
+    "track": 0,
+    "mind": 113,
+    "old_age": 81,
+    "citizenship": [
+        "Алдинский Союз Общин"
+    ],
+    "place_of_residence": [
+        "Общинная область, Алдинск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Общинная область, Алдинск",
+    "political_hour": 50,
+    "reputation": 87,
+    "ambitions": 27,
+    "bio": "Родилась в 1987 году (родной город — Алдинск).\nРуководила государственным казначейством.\nГлава Центробанка с 2038 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

@@ -1,0 +1,64 @@
+{
+    "name": "Ильдар Тохтамев Тимурович",
+    "nickname": null,
+    "year": 43,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -2,
+        "freedom": -4
+    },
+    "money": 38000,
+    "party": null,
+    "characteristics": [
+        "clever",
+        "good_health",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 28,
+        "middle-aged": 57,
+        "elderly": 64,
+        "in_power": 47,
+        "poor": 76,
+        "rich": 48
+    },
+    "support": {
+        "media": 43,
+        "oligarchs": 17,
+        "military": 22,
+        "foreign": 28,
+        "religious": 31
+    },
+    "track": 0,
+    "mind": 117,
+    "old_age": 79,
+    "citizenship": [
+        "Таргутская Конфедерация"
+    ],
+    "place_of_residence": [
+        "Серебряная степь, Кызыл-Тау"
+    ],
+    "nationality": "таргут",
+    "location": "Серебряная степь, Кызыл-Тау",
+    "political_hour": 80,
+    "reputation": 70,
+    "ambitions": 60,
+    "bio": "Родился в 2010 году (родной город — Кызыл-Тау).\nРаботал на горных рудниках.\nМэр с 2049 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Серебряная степь, Кызыл-Тау": 1.21
+    }
+}

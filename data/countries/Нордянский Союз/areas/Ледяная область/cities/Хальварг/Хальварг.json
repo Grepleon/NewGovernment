@@ -1,0 +1,107 @@
+{
+    "name": "Хальварг",
+    "mayor": "Торвальд Эриксон Олафович",
+    "population": 70,
+    "budget": 269000,
+    "is_capital": false,
+    "is_regional_capital": true,
+    "location": {
+        "x": 905,
+        "y": 215
+    },
+    "infrastructure": {},
+    "nations": {
+        "Нордяне": 0.85,
+        "Алдоанцы": 0.02,
+        "Берендеи": 0.12,
+        "Великоземцы": 0.01
+    },
+    "products": 29000,
+    "geography": {
+        "height": 48,
+        "forests": 0.47,
+        "average_temperature": -5,
+        "purity": 0.85,
+        "resources": {
+            "oil": {
+                "explored": {
+                    "quantity": 1800,
+                    "quality": 0.68
+                },
+                "unexplored": {
+                    "quantity": 5859,
+                    "quality": 0.68
+                },
+                "extracted": {
+                    "quantity": 189,
+                    "quality": 0.68
+                }
+            },
+            "gems": {
+                "explored": {
+                    "quantity": 250,
+                    "quality": 0.93,
+                    "open-pit_extraction": 0.8
+                },
+                "unexplored": {
+                    "quantity": 766,
+                    "quality": 0.93,
+                    "open-pit_extraction": 0.8
+                },
+                "extracted": {
+                    "quantity": 53,
+                    "quality": 0.93
+                }
+            },
+            "gold": {
+                "explored": {
+                    "quantity": 1700,
+                    "quality": 0.63,
+                    "open-pit_extraction": 0.91
+                },
+                "unexplored": {
+                    "quantity": 8182,
+                    "quality": 0.63,
+                    "open-pit_extraction": 0.91
+                },
+                "extracted": {
+                    "quantity": 414,
+                    "quality": 0.63
+                }
+            },
+            "natural_gas": {
+                "explored": {
+                    "quantity": 2000,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 6691,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 283,
+                    "quality": 1
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 19308
+                },
+                "extracted": {
+                    "quantity": 1526
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 650
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": -4,
+        "freedom": 7
+    },
+    "autonomy": 25,
+    "": ""
+}

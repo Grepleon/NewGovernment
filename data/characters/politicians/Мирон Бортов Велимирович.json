@@ -1,0 +1,63 @@
+{
+    "name": "Мирон Бортов Велимирович",
+    "nickname": null,
+    "year": 47,
+    "position": "head_cb",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": -2
+    },
+    "money": 100000,
+    "party": null,
+    "characteristics": [
+        "caution",
+        "lisp_speech",
+        "poor_health",
+        "vindictiveness"
+    ],
+    "popularity": {
+        "youth": 48,
+        "middle-aged": 57,
+        "elderly": 55,
+        "in_power": 60,
+        "poor": 28,
+        "rich": 67
+    },
+    "support": {
+        "media": 61,
+        "oligarchs": 58,
+        "military": 26,
+        "foreign": 18,
+        "religious": 39
+    },
+    "track": 0,
+    "mind": 107,
+    "old_age": 72,
+    "citizenship": [
+        "Берендейская Империя"
+    ],
+    "place_of_residence": [
+        "Дубравная область, Берендеево"
+    ],
+    "nationality": "берендей",
+    "location": "Дубравная область, Берендеево",
+    "political_hour": 120,
+    "reputation": 66,
+    "ambitions": 30,
+    "bio": "Родился в 2006 году (родной город — Берендеево).\nБыл профессором экономики.\nГлава Центробанка с 2040 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

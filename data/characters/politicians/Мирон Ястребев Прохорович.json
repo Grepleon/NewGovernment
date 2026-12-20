@@ -1,0 +1,63 @@
+{
+    "name": "Мирон Ястребев Прохорович",
+    "nickname": null,
+    "year": 45,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -4,
+        "freedom": 0
+    },
+    "money": 97000,
+    "party": "Общинный круг",
+    "characteristics": [
+        "stupid",
+        "caution",
+        "lisp_speech",
+        "lawyer"
+    ],
+    "popularity": {
+        "youth": 31,
+        "middle-aged": 50,
+        "elderly": 53,
+        "in_power": 54,
+        "poor": 64,
+        "rich": 31
+    },
+    "support": {
+        "media": 33,
+        "oligarchs": 41,
+        "military": 9,
+        "foreign": 17,
+        "religious": 19
+    },
+    "track": 0,
+    "mind": 90,
+    "old_age": 79,
+    "citizenship": [
+        "Алдинский Союз Общин"
+    ],
+    "place_of_residence": [
+        "Общинная область, Алдинск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Общинная область, Алдинск",
+    "political_hour": 50,
+    "reputation": 65,
+    "ambitions": 22,
+    "bio": "Родился в 2008 году (родной город — Алдинск).\nБыл прокурором.\nМинистр юстиции с 2039 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

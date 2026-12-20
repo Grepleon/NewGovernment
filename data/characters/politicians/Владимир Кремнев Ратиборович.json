@@ -1,0 +1,65 @@
+{
+    "name": "Владимир Кремнев Ратиборович",
+    "nickname": null,
+    "year": 54,
+    "position": "ruler",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 2,
+        "freedom": -2
+    },
+    "money": 326000,
+    "party": "Княжья дружина",
+    "characteristics": [
+        "charisma",
+        "erudition",
+        "clever",
+        "poor_health"
+    ],
+    "popularity": {
+        "youth": 60,
+        "middle-aged": 61,
+        "elderly": 53,
+        "in_power": 64,
+        "poor": 61,
+        "rich": 67
+    },
+    "support": {
+        "media": 53,
+        "oligarchs": 65,
+        "military": 42,
+        "foreign": 24,
+        "religious": 32
+    },
+    "track": 0,
+    "mind": 127,
+    "old_age": 72,
+    "citizenship": [
+        "Алдарское Княжество"
+    ],
+    "place_of_residence": [
+        "Княжеская область, Алдар"
+    ],
+    "nationality": "алдоанец",
+    "location": "Княжеская область, Алдар",
+    "political_hour": 120,
+    "reputation": 73,
+    "ambitions": 69,
+    "bio": "Родился в 1999 году (родной город — Алдар).\nБыл купцом и общественным деятелем, стал лицом нации.\nК власти пришёл как потомок свергнутой алдоанцкой династии.\nКнязь с 2045 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Княжеская область, Алдар": 1.14
+    }
+}

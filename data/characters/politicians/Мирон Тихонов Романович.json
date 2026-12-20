@@ -1,0 +1,64 @@
+{
+    "name": "Мирон Тихонов Романович",
+    "nickname": null,
+    "year": 64,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -1,
+        "freedom": -2
+    },
+    "money": 19000,
+    "party": null,
+    "characteristics": [
+        "caution",
+        "clever",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 49,
+        "middle-aged": 63,
+        "elderly": 46,
+        "in_power": 40,
+        "poor": 43,
+        "rich": 37
+    },
+    "support": {
+        "media": 29,
+        "oligarchs": 35,
+        "military": 26,
+        "foreign": 12,
+        "religious": 28
+    },
+    "track": 5,
+    "mind": 111,
+    "old_age": 82,
+    "citizenship": [
+        "Чернешская Федерация"
+    ],
+    "place_of_residence": [
+        "Черноводная область, Малый Брод"
+    ],
+    "nationality": "чернешец",
+    "location": "Черноводная область, Малый Брод",
+    "political_hour": 160,
+    "reputation": 74,
+    "ambitions": 39,
+    "bio": "Родился в 1989 году (родной город — Малый Брод).\nРаботал на речных перевозках.\nМэр с 2023 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Черноводная область, Малый Брод": 1.3
+    }
+}

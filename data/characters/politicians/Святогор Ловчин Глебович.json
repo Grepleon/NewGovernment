@@ -1,0 +1,62 @@
+{
+    "name": "Святогор Ловчин Глебович",
+    "nickname": null,
+    "year": 50,
+    "position": "deputy",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": -3
+    },
+    "money": 58000,
+    "party": "Союз порядка",
+    "characteristics": [
+        "poor_health",
+        "lisp_speech",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 47,
+        "middle-aged": 42,
+        "elderly": 45,
+        "in_power": 33,
+        "poor": 43,
+        "rich": 52
+    },
+    "support": {
+        "media": 60,
+        "oligarchs": 47,
+        "military": 20,
+        "foreign": 25,
+        "religious": 27
+    },
+    "track": 0,
+    "mind": 113,
+    "old_age": 71,
+    "citizenship": [
+        "Алдорская Вольница"
+    ],
+    "place_of_residence": [
+        "Вольная область, Алдор"
+    ],
+    "nationality": "алдоанец",
+    "location": "Вольная область, Алдор",
+    "political_hour": 120,
+    "reputation": 84,
+    "ambitions": 58,
+    "bio": "Родился в 2003 году (родной город — Алдор).\nВёл независимую газету.\nЛидер партии «Союз порядка».",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

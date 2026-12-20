@@ -1,0 +1,63 @@
+{
+    "name": "Мунира Тулпарева Касымовна",
+    "nickname": null,
+    "year": 49,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 3,
+        "freedom": -3
+    },
+    "money": 80000,
+    "party": "Золотой курултай",
+    "characteristics": [
+        "erudition",
+        "clever",
+        "caution",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 46,
+        "middle-aged": 57,
+        "elderly": 47,
+        "in_power": 62,
+        "poor": 47,
+        "rich": 70
+    },
+    "support": {
+        "media": 47,
+        "oligarchs": 69,
+        "military": 33,
+        "foreign": 25,
+        "religious": 41
+    },
+    "track": 1,
+    "mind": 120,
+    "old_age": 84,
+    "citizenship": [
+        "Таргутская Конфедерация"
+    ],
+    "place_of_residence": [
+        "Серебряная степь, Ак-Тарган"
+    ],
+    "nationality": "таргут",
+    "location": "Серебряная степь, Ак-Тарган",
+    "political_hour": 160,
+    "reputation": 68,
+    "ambitions": 16,
+    "bio": "Родилась в 2004 году (родной город — Ак-Тарган).\nОкончила экономический факультет и много лет вела бюджет.\nМинистр финансов с 2050 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

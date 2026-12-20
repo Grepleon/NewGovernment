@@ -1,0 +1,64 @@
+{
+    "name": "Ермолай Осинов Лазаревич",
+    "nickname": null,
+    "year": 45,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 7,
+        "freedom": -4
+    },
+    "money": 82000,
+    "party": "Дубовый престол",
+    "characteristics": [
+        "paranoia",
+        "clever",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 52,
+        "middle-aged": 46,
+        "elderly": 47,
+        "in_power": 47,
+        "poor": 38,
+        "rich": 74
+    },
+    "support": {
+        "media": 57,
+        "oligarchs": 65,
+        "military": 30,
+        "foreign": 6,
+        "religious": 39
+    },
+    "track": 4,
+    "mind": 110,
+    "old_age": 82,
+    "citizenship": [
+        "Берендейская Империя"
+    ],
+    "place_of_residence": [
+        "Смоляная область, Смолянка"
+    ],
+    "nationality": "берендей",
+    "location": "Смоляная область, Смолянка",
+    "political_hour": 70,
+    "reputation": 91,
+    "ambitions": 40,
+    "bio": "Родился в 2008 году (родной город — Смолянка).\nСлужил в областной администрации.\nГубернатор области с 2040 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Смоляная область, Смолянка": 1.13
+    }
+}

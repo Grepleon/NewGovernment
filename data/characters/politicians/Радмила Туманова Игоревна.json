@@ -1,0 +1,63 @@
+{
+    "name": "Радмила Туманова Игоревна",
+    "nickname": null,
+    "year": 60,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 2,
+        "freedom": -6
+    },
+    "money": 74000,
+    "party": "Ханская орда",
+    "characteristics": [
+        "paranoia",
+        "poor_health",
+        "caution",
+        "vindictiveness"
+    ],
+    "popularity": {
+        "youth": 41,
+        "middle-aged": 61,
+        "elderly": 67,
+        "in_power": 63,
+        "poor": 48,
+        "rich": 68
+    },
+    "support": {
+        "media": 41,
+        "oligarchs": 55,
+        "military": 23,
+        "foreign": 19,
+        "religious": 35
+    },
+    "track": 1,
+    "mind": 105,
+    "old_age": 74,
+    "citizenship": [
+        "Алдавское Ханство"
+    ],
+    "place_of_residence": [
+        "Ханская область, Алдавск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Ханская область, Алдавск",
+    "political_hour": 60,
+    "reputation": 74,
+    "ambitions": 64,
+    "bio": "Родилась в 1993 году (родной город — Алдавск).\nРуководила школой.\nМинистр социальной политики с 2037 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

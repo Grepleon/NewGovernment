@@ -1,0 +1,65 @@
+{
+    "name": "Мирон Орловин Матвеевич",
+    "nickname": null,
+    "year": 59,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -4,
+        "freedom": 7
+    },
+    "money": 95000,
+    "party": "Вольный круг",
+    "characteristics": [
+        "charisma",
+        "erudition",
+        "generosity",
+        "vindictiveness"
+    ],
+    "popularity": {
+        "youth": 74,
+        "middle-aged": 54,
+        "elderly": 34,
+        "in_power": 49,
+        "poor": 83,
+        "rich": 43
+    },
+    "support": {
+        "media": 61,
+        "oligarchs": 33,
+        "military": 0,
+        "foreign": 31,
+        "religious": 0
+    },
+    "track": 2,
+    "mind": 108,
+    "old_age": 82,
+    "citizenship": [
+        "Алдорская Вольница"
+    ],
+    "place_of_residence": [
+        "Вольная область, Алдор"
+    ],
+    "nationality": "алдоанец",
+    "location": "Вольная область, Алдор",
+    "political_hour": 50,
+    "reputation": 59,
+    "ambitions": 38,
+    "bio": "Родился в 1994 году (родной город — Алдор).\nВыдвинулся на выборах от местных жителей.\nГубернатор области с 2028 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Вольная область, Алдор": 1.19
+    }
+}

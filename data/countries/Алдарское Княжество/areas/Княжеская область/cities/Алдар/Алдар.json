@@ -1,0 +1,76 @@
+{
+    "name": "Алдар",
+    "mayor": "Милена Мельникина Милошовна",
+    "population": 90,
+    "budget": 622000,
+    "is_capital": true,
+    "is_regional_capital": true,
+    "location": {
+        "x": 535,
+        "y": 130
+    },
+    "infrastructure": {},
+    "nations": {
+        "Алдоанцы": 1.0
+    },
+    "products": 77000,
+    "geography": {
+        "height": 213,
+        "forests": 0.87,
+        "average_temperature": -17,
+        "purity": 0.85,
+        "resources": {
+            "iron": {
+                "explored": {
+                    "quantity": 2050,
+                    "quality": 0.87,
+                    "open-pit_extraction": 0.61
+                },
+                "unexplored": {
+                    "quantity": 5960,
+                    "quality": 0.87,
+                    "open-pit_extraction": 0.61
+                },
+                "extracted": {
+                    "quantity": 193,
+                    "quality": 0.87
+                }
+            },
+            "coal": {
+                "explored": {
+                    "quantity": 1800,
+                    "quality": 0.36,
+                    "open-pit_extraction": 0.44
+                },
+                "unexplored": {
+                    "quantity": 5936,
+                    "quality": 0.36,
+                    "open-pit_extraction": 0.44
+                },
+                "extracted": {
+                    "quantity": 400,
+                    "quality": 0.36
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 52940
+                },
+                "extracted": {
+                    "quantity": 8041
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 540
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 3,
+        "freedom": -6
+    },
+    "autonomy": 25,
+    "": ""
+}

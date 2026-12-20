@@ -1,0 +1,63 @@
+{
+    "name": "Олаф Нильссон Эрикович",
+    "nickname": null,
+    "year": 66,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -3,
+        "freedom": 6
+    },
+    "money": 100000,
+    "party": "Ледяной тинг",
+    "characteristics": [
+        "stupid",
+        "clever",
+        "charisma",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 63,
+        "middle-aged": 76,
+        "elderly": 58,
+        "in_power": 72,
+        "poor": 70,
+        "rich": 50
+    },
+    "support": {
+        "media": 63,
+        "oligarchs": 24,
+        "military": 0,
+        "foreign": 30,
+        "religious": 5
+    },
+    "track": 13,
+    "mind": 102,
+    "old_age": 77,
+    "citizenship": [
+        "Нордянский Союз"
+    ],
+    "place_of_residence": [
+        "Фьордовая область, Северный Фьорд"
+    ],
+    "nationality": "нордянин",
+    "location": "Фьордовая область, Северный Фьорд",
+    "political_hour": 120,
+    "reputation": 63,
+    "ambitions": 71,
+    "bio": "Родился в 1987 году (родной город — Северный Фьорд).\nБыл главой администрации правителя.\nПремьер-министр с 2045 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

@@ -1,0 +1,63 @@
+{
+    "name": "Орен Якоров Миренович",
+    "nickname": null,
+    "year": 63,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -3,
+        "freedom": 10
+    },
+    "money": 50000,
+    "party": null,
+    "characteristics": [
+        "stupid",
+        "good_health",
+        "vindictiveness",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 72,
+        "middle-aged": 51,
+        "elderly": 36,
+        "in_power": 48,
+        "poor": 75,
+        "rich": 46
+    },
+    "support": {
+        "media": 48,
+        "oligarchs": 45,
+        "military": 0,
+        "foreign": 41,
+        "religious": 0
+    },
+    "track": 0,
+    "mind": 96,
+    "old_age": 80,
+    "citizenship": [
+        "Фарийская Республика"
+    ],
+    "place_of_residence": [
+        "Западные острова, Порт-Фар"
+    ],
+    "nationality": "фариец",
+    "location": "Западные острова, Порт-Фар",
+    "political_hour": 160,
+    "reputation": 74,
+    "ambitions": 33,
+    "bio": "Родился в 1990 году (родной город — Порт-Фар).\nРуководил крупной компанией.\nПремьер-министр с 2042 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

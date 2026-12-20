@@ -1,0 +1,64 @@
+{
+    "name": "Радомир Туманев Игоревич",
+    "nickname": null,
+    "year": 46,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 3,
+        "freedom": -2
+    },
+    "money": 39000,
+    "party": "Вреконское единство",
+    "characteristics": [
+        "charisma",
+        "generosity",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 45,
+        "middle-aged": 74,
+        "elderly": 67,
+        "in_power": 62,
+        "poor": 65,
+        "rich": 56
+    },
+    "support": {
+        "media": 58,
+        "oligarchs": 60,
+        "military": 27,
+        "foreign": 15,
+        "religious": 24
+    },
+    "track": 0,
+    "mind": 101,
+    "old_age": 81,
+    "citizenship": [
+        "Вреконская Республика"
+    ],
+    "place_of_residence": [
+        "Вреконская область, Ржавый Ключ"
+    ],
+    "nationality": "врекон",
+    "location": "Вреконская область, Ржавый Ключ",
+    "political_hour": 120,
+    "reputation": 84,
+    "ambitions": 64,
+    "bio": "Родился в 2007 году (родной город — Ржавый Ключ).\nРаботал на горных рудниках.\nМэр с 2049 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Вреконская область, Ржавый Ключ": 1.3
+    }
+}

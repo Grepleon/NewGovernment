@@ -1,0 +1,62 @@
+{
+    "name": "Всеволод Бортникин Радомирович",
+    "nickname": null,
+    "year": 44,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 5,
+        "freedom": -8
+    },
+    "money": 51000,
+    "party": "Дубовый престол",
+    "characteristics": [
+        "paranoia",
+        "generosity",
+        "lawyer"
+    ],
+    "popularity": {
+        "youth": 23,
+        "middle-aged": 55,
+        "elderly": 70,
+        "in_power": 58,
+        "poor": 52,
+        "rich": 66
+    },
+    "support": {
+        "media": 57,
+        "oligarchs": 84,
+        "military": 49,
+        "foreign": 14,
+        "religious": 43
+    },
+    "track": 0,
+    "mind": 101,
+    "old_age": 78,
+    "citizenship": [
+        "Берендейская Империя"
+    ],
+    "place_of_residence": [
+        "Дубравная область, Берендеево"
+    ],
+    "nationality": "чернешец",
+    "location": "Дубравная область, Берендеево",
+    "political_hour": 120,
+    "reputation": 83,
+    "ambitions": 49,
+    "bio": "Родился в 2009 году (родной город — Берендеево).\nСлужил судьёй.\nМинистр юстиции с 2040 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

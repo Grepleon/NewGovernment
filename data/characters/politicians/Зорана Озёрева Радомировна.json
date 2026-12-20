@@ -1,0 +1,63 @@
+{
+    "name": "Зорана Озёрева Радомировна",
+    "nickname": null,
+    "year": 38,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -6,
+        "freedom": -5
+    },
+    "money": 96000,
+    "party": "Союз трудящихся",
+    "characteristics": [
+        "clever",
+        "caution",
+        "erudition",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 43,
+        "middle-aged": 70,
+        "elderly": 54,
+        "in_power": 43,
+        "poor": 66,
+        "rich": 37
+    },
+    "support": {
+        "media": 41,
+        "oligarchs": 15,
+        "military": 19,
+        "foreign": 40,
+        "religious": 11
+    },
+    "track": 0,
+    "mind": 116,
+    "old_age": 80,
+    "citizenship": [
+        "Чернешская Федерация"
+    ],
+    "place_of_residence": [
+        "Черноводная область, Черноводск"
+    ],
+    "nationality": "чернешец",
+    "location": "Черноводная область, Черноводск",
+    "political_hour": 160,
+    "reputation": 91,
+    "ambitions": 43,
+    "bio": "Родилась в 2015 году (родной город — Черноводск).\nРаботала переводчиком и стала дипломатом.\nМинистр иностранных дел с 2048 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

@@ -1,0 +1,64 @@
+{
+    "name": "Борислав Пекарев Ратиборович",
+    "nickname": null,
+    "year": 59,
+    "position": "ruler",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 2,
+        "freedom": -4
+    },
+    "money": 295000,
+    "party": "Ханская орда",
+    "characteristics": [
+        "stupid",
+        "generosity",
+        "charisma"
+    ],
+    "popularity": {
+        "youth": 59,
+        "middle-aged": 58,
+        "elderly": 67,
+        "in_power": 65,
+        "poor": 54,
+        "rich": 72
+    },
+    "support": {
+        "media": 64,
+        "oligarchs": 49,
+        "military": 57,
+        "foreign": 20,
+        "religious": 31
+    },
+    "track": 9,
+    "mind": 99,
+    "old_age": 81,
+    "citizenship": [
+        "Алдавское Ханство"
+    ],
+    "place_of_residence": [
+        "Ханская область, Алдавск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Ханская область, Алдавск",
+    "political_hour": 50,
+    "reputation": 62,
+    "ambitions": 55,
+    "bio": "Родился в 1994 году (родной город — Алдавск).\nПроисходил из старого знатного рода и сделал ставку на традиции.\nК власти пришёл собрав под своей рукой степные роды севера.\nХан с 2048 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Ханская область, Алдавск": 1.06
+    }
+}

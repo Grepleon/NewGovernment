@@ -1,0 +1,62 @@
+{
+    "name": "Радмила Снегирева Станиславовна",
+    "nickname": null,
+    "year": 63,
+    "position": "head_cb",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": 1
+    },
+    "money": 105000,
+    "party": null,
+    "characteristics": [
+        "paranoia",
+        "lisp_speech",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 64,
+        "middle-aged": 67,
+        "elderly": 45,
+        "in_power": 55,
+        "poor": 56,
+        "rich": 72
+    },
+    "support": {
+        "media": 47,
+        "oligarchs": 51,
+        "military": 25,
+        "foreign": 21,
+        "religious": 29
+    },
+    "track": 0,
+    "mind": 107,
+    "old_age": 79,
+    "citizenship": [
+        "Олдоанская Марка"
+    ],
+    "place_of_residence": [
+        "Пограничная область, Олдоанск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Пограничная область, Олдоанск",
+    "political_hour": 80,
+    "reputation": 71,
+    "ambitions": 64,
+    "bio": "Родилась в 1990 году (родной город — Олдоанск).\nРуководила государственным казначейством.\nГлава Центробанка с 2026 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

@@ -1,0 +1,63 @@
+{
+    "name": "Алёна Глухарева Ратиборовна",
+    "nickname": null,
+    "year": 65,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": -4
+    },
+    "money": 75000,
+    "party": "Княжья дружина",
+    "characteristics": [
+        "erudition",
+        "clever",
+        "poor_health",
+        "vindictiveness"
+    ],
+    "popularity": {
+        "youth": 42,
+        "middle-aged": 59,
+        "elderly": 67,
+        "in_power": 65,
+        "poor": 37,
+        "rich": 61
+    },
+    "support": {
+        "media": 40,
+        "oligarchs": 59,
+        "military": 26,
+        "foreign": 35,
+        "religious": 36
+    },
+    "track": 0,
+    "mind": 124,
+    "old_age": 70,
+    "citizenship": [
+        "Алдарское Княжество"
+    ],
+    "place_of_residence": [
+        "Княжеская область, Алдар"
+    ],
+    "nationality": "алдоанец",
+    "location": "Княжеская область, Алдар",
+    "political_hour": 50,
+    "reputation": 60,
+    "ambitions": 56,
+    "bio": "Родилась в 1988 году (родной город — Алдар).\nВела торговые переговоры с соседями.\nМинистр иностранных дел с 2023 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

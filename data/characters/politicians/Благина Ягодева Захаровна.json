@@ -1,0 +1,62 @@
+{
+    "name": "Благина Ягодева Захаровна",
+    "nickname": null,
+    "year": 52,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 7,
+        "freedom": -6
+    },
+    "money": 57000,
+    "party": "Дубовый престол",
+    "characteristics": [
+        "erudition",
+        "charisma",
+        "vindictiveness"
+    ],
+    "popularity": {
+        "youth": 56,
+        "middle-aged": 79,
+        "elderly": 69,
+        "in_power": 69,
+        "poor": 23,
+        "rich": 76
+    },
+    "support": {
+        "media": 50,
+        "oligarchs": 84,
+        "military": 83,
+        "foreign": 3,
+        "religious": 39
+    },
+    "track": 5,
+    "mind": 112,
+    "old_age": 77,
+    "citizenship": [
+        "Берендейская Империя"
+    ],
+    "place_of_residence": [
+        "Дубравная область, Берендеево"
+    ],
+    "nationality": "берендей",
+    "location": "Дубравная область, Берендеево",
+    "political_hour": 50,
+    "reputation": 77,
+    "ambitions": 21,
+    "bio": "Родилась в 2001 году (родной город — Берендеево).\nКомандовала пограничной стражей.\nМинистр обороны с 2049 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

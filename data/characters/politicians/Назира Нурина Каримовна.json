@@ -1,0 +1,64 @@
+{
+    "name": "Назира Нурина Каримовна",
+    "nickname": null,
+    "year": 51,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 7,
+        "freedom": -8
+    },
+    "money": 68000,
+    "party": "Диван эмира",
+    "characteristics": [
+        "good_health",
+        "lisp_speech",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 41,
+        "middle-aged": 43,
+        "elderly": 56,
+        "in_power": 55,
+        "poor": 29,
+        "rich": 74
+    },
+    "support": {
+        "media": 37,
+        "oligarchs": 69,
+        "military": 44,
+        "foreign": 1,
+        "religious": 34
+    },
+    "track": 0,
+    "mind": 104,
+    "old_age": 79,
+    "citizenship": [
+        "Мирзатский Эмират"
+    ],
+    "place_of_residence": [
+        "Песчаный вилайет, Руб-Эль-Хазар"
+    ],
+    "nationality": "мирзат",
+    "location": "Песчаный вилайет, Руб-Эль-Хазар",
+    "political_hour": 120,
+    "reputation": 81,
+    "ambitions": 30,
+    "bio": "Родилась в 2002 году (родной город — Руб-Эль-Хазар).\nУправляла областным хозяйством.\nГубернатор области с 2033 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Песчаный вилайет, Руб-Эль-Хазар": 1.17
+    }
+}

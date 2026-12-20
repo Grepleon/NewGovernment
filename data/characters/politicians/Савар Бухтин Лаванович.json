@@ -1,0 +1,63 @@
+{
+    "name": "Савар Бухтин Лаванович",
+    "nickname": null,
+    "year": 49,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 2,
+        "freedom": 7
+    },
+    "money": 47000,
+    "party": "Прибрежная коалиция",
+    "characteristics": [
+        "erudition",
+        "paranoia",
+        "clever",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 69,
+        "middle-aged": 67,
+        "elderly": 44,
+        "in_power": 55,
+        "poor": 35,
+        "rich": 55
+    },
+    "support": {
+        "media": 23,
+        "oligarchs": 52,
+        "military": 8,
+        "foreign": 37,
+        "religious": 22
+    },
+    "track": 9,
+    "mind": 123,
+    "old_age": 81,
+    "citizenship": [
+        "Фарийская Республика"
+    ],
+    "place_of_residence": [
+        "Западные острова, Порт-Фар"
+    ],
+    "nationality": "фариец",
+    "location": "Западные острова, Порт-Фар",
+    "political_hour": 120,
+    "reputation": 81,
+    "ambitions": 37,
+    "bio": "Родился в 2004 году (родной город — Порт-Фар).\nРаботал в банке и руководил казначейством.\nМинистр финансов с 2040 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

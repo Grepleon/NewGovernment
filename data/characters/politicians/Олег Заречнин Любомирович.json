@@ -1,0 +1,62 @@
+{
+    "name": "Олег Заречнин Любомирович",
+    "nickname": null,
+    "year": 44,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 2,
+        "freedom": 10
+    },
+    "money": 60000,
+    "party": null,
+    "characteristics": [
+        "stupid",
+        "good_health",
+        "vindictiveness"
+    ],
+    "popularity": {
+        "youth": 74,
+        "middle-aged": 44,
+        "elderly": 29,
+        "in_power": 59,
+        "poor": 37,
+        "rich": 51
+    },
+    "support": {
+        "media": 44,
+        "oligarchs": 70,
+        "military": 7,
+        "foreign": 55,
+        "religious": 13
+    },
+    "track": 0,
+    "mind": 89,
+    "old_age": 83,
+    "citizenship": [
+        "Алдорская Вольница"
+    ],
+    "place_of_residence": [
+        "Вольная область, Алдор"
+    ],
+    "nationality": "алдоанец",
+    "location": "Вольная область, Алдор",
+    "political_hour": 80,
+    "reputation": 56,
+    "ambitions": 17,
+    "bio": "Родился в 2009 году (родной город — Алдор).\nВозглавлял парламентскую фракцию.\nПремьер-министр с 2044 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

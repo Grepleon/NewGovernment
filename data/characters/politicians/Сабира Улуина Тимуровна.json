@@ -1,0 +1,62 @@
+{
+    "name": "Сабира Улуина Тимуровна",
+    "nickname": null,
+    "year": 60,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 2,
+        "freedom": -1
+    },
+    "money": 48000,
+    "party": "Золотой курултай",
+    "characteristics": [
+        "good_health",
+        "clever",
+        "lisp_speech"
+    ],
+    "popularity": {
+        "youth": 42,
+        "middle-aged": 55,
+        "elderly": 55,
+        "in_power": 55,
+        "poor": 45,
+        "rich": 45
+    },
+    "support": {
+        "media": 52,
+        "oligarchs": 59,
+        "military": 21,
+        "foreign": 35,
+        "religious": 37
+    },
+    "track": 9,
+    "mind": 118,
+    "old_age": 82,
+    "citizenship": [
+        "Таргутская Конфедерация"
+    ],
+    "place_of_residence": [
+        "Серебряная степь, Ак-Тарган"
+    ],
+    "nationality": "таргут",
+    "location": "Серебряная степь, Ак-Тарган",
+    "political_hour": 120,
+    "reputation": 67,
+    "ambitions": 21,
+    "bio": "Родилась в 1993 году (родной город — Ак-Тарган).\nРаботала переводчиком и стала дипломатом.\nМинистр иностранных дел с 2028 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

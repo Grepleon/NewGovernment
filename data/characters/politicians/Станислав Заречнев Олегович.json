@@ -1,0 +1,62 @@
+{
+    "name": "Станислав Заречнев Олегович",
+    "nickname": null,
+    "year": 59,
+    "position": "deputy",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -4,
+        "freedom": 2
+    },
+    "money": 26000,
+    "party": "Боярская дума",
+    "characteristics": [
+        "erudition",
+        "clever",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 54,
+        "middle-aged": 53,
+        "elderly": 46,
+        "in_power": 25,
+        "poor": 54,
+        "rich": 28
+    },
+    "support": {
+        "media": 47,
+        "oligarchs": 21,
+        "military": 3,
+        "foreign": 23,
+        "religious": 18
+    },
+    "track": 0,
+    "mind": 121,
+    "old_age": 82,
+    "citizenship": [
+        "Алдунское Царство"
+    ],
+    "place_of_residence": [
+        "Царская область, Алдун"
+    ],
+    "nationality": "алдоанец",
+    "location": "Царская область, Алдун",
+    "political_hour": 120,
+    "reputation": 70,
+    "ambitions": 86,
+    "bio": "Родился в 1994 году (родной город — Алдун).\nБыл депутатом и критиком правительства.\nЛидер партии «Боярская дума».",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

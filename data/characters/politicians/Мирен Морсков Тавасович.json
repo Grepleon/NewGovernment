@@ -1,0 +1,63 @@
+{
+    "name": "Мирен Морсков Тавасович",
+    "nickname": null,
+    "year": 41,
+    "position": "deputy",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -1,
+        "freedom": -5
+    },
+    "money": 26000,
+    "party": "Рифовая партия",
+    "characteristics": [
+        "clever",
+        "caution",
+        "lisp_speech",
+        "vindictiveness"
+    ],
+    "popularity": {
+        "youth": 39,
+        "middle-aged": 66,
+        "elderly": 69,
+        "in_power": 41,
+        "poor": 46,
+        "rich": 49
+    },
+    "support": {
+        "media": 42,
+        "oligarchs": 39,
+        "military": 19,
+        "foreign": 14,
+        "religious": 18
+    },
+    "track": 0,
+    "mind": 118,
+    "old_age": 80,
+    "citizenship": [
+        "Фарийская Республика"
+    ],
+    "place_of_residence": [
+        "Западные острова, Порт-Фар"
+    ],
+    "nationality": "фариец",
+    "location": "Западные острова, Порт-Фар",
+    "political_hour": 120,
+    "reputation": 70,
+    "ambitions": 49,
+    "bio": "Родился в 2012 году (родной город — Порт-Фар).\nВыступал с речами против коррупции.\nЛидер партии «Рифовая партия».",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

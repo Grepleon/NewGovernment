@@ -1,0 +1,62 @@
+{
+    "name": "Наталья Метелева Игоревна",
+    "nickname": null,
+    "year": 52,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 6,
+        "freedom": -4
+    },
+    "money": 59000,
+    "party": "Ханская орда",
+    "characteristics": [
+        "charisma",
+        "lisp_speech",
+        "lawyer"
+    ],
+    "popularity": {
+        "youth": 56,
+        "middle-aged": 70,
+        "elderly": 83,
+        "in_power": 60,
+        "poor": 29,
+        "rich": 78
+    },
+    "support": {
+        "media": 47,
+        "oligarchs": 92,
+        "military": 40,
+        "foreign": 29,
+        "religious": 25
+    },
+    "track": 2,
+    "mind": 104,
+    "old_age": 77,
+    "citizenship": [
+        "Алдавское Ханство"
+    ],
+    "place_of_residence": [
+        "Ханская область, Алдавск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Ханская область, Алдавск",
+    "political_hour": 50,
+    "reputation": 67,
+    "ambitions": 37,
+    "bio": "Родилась в 2001 году (родной город — Алдавск).\nСлужила судьёй.\nМинистр юстиции с 2032 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

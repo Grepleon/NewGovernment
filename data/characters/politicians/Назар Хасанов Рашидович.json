@@ -1,0 +1,62 @@
+{
+    "name": "Назар Хасанов Рашидович",
+    "nickname": null,
+    "year": 49,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 5,
+        "freedom": -5
+    },
+    "money": 86000,
+    "party": "Диван эмира",
+    "characteristics": [
+        "clever",
+        "charisma",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 41,
+        "middle-aged": 55,
+        "elderly": 79,
+        "in_power": 51,
+        "poor": 45,
+        "rich": 66
+    },
+    "support": {
+        "media": 62,
+        "oligarchs": 59,
+        "military": 35,
+        "foreign": 4,
+        "religious": 26
+    },
+    "track": 0,
+    "mind": 112,
+    "old_age": 80,
+    "citizenship": [
+        "Мирзатский Эмират"
+    ],
+    "place_of_residence": [
+        "Столичный вилайет, Аль-Мирзат"
+    ],
+    "nationality": "мирзат",
+    "location": "Столичный вилайет, Аль-Мирзат",
+    "political_hour": 60,
+    "reputation": 79,
+    "ambitions": 20,
+    "bio": "Родился в 2004 году (родной город — Аль-Мирзат).\nОрганизовывал помощь семьям рабочих.\nМинистр социальной политики с 2039 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

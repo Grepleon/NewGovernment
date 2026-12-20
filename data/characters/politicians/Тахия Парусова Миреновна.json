@@ -1,0 +1,64 @@
+{
+    "name": "Тахия Парусова Миреновна",
+    "nickname": null,
+    "year": 52,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -1,
+        "freedom": -4
+    },
+    "money": 39000,
+    "party": "Рифовая партия",
+    "characteristics": [
+        "caution",
+        "generosity",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 48,
+        "middle-aged": 65,
+        "elderly": 64,
+        "in_power": 55,
+        "poor": 70,
+        "rich": 50
+    },
+    "support": {
+        "media": 40,
+        "oligarchs": 38,
+        "military": 12,
+        "foreign": 27,
+        "religious": 22
+    },
+    "track": 0,
+    "mind": 117,
+    "old_age": 81,
+    "citizenship": [
+        "Фарийская Республика"
+    ],
+    "place_of_residence": [
+        "Восточные острова, Кораллис"
+    ],
+    "nationality": "фариец",
+    "location": "Восточные острова, Кораллис",
+    "political_hour": 120,
+    "reputation": 63,
+    "ambitions": 46,
+    "bio": "Родилась в 2001 году (родной город — Кораллис).\nЗанималась ловлей жемчуга и торговлей.\nМэр с 2034 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Восточные острова, Кораллис": 1.24
+    }
+}

@@ -1,0 +1,65 @@
+{
+    "name": "Велена Дубровина Милошовна",
+    "nickname": null,
+    "year": 54,
+    "position": "ruler",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": -9
+    },
+    "money": 430000,
+    "party": "Царская воля",
+    "characteristics": [
+        "erudition",
+        "lisp_speech",
+        "charisma",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 58,
+        "middle-aged": 58,
+        "elderly": 72,
+        "in_power": 61,
+        "poor": 38,
+        "rich": 71
+    },
+    "support": {
+        "media": 61,
+        "oligarchs": 76,
+        "military": 66,
+        "foreign": 17,
+        "religious": 29
+    },
+    "track": 0,
+    "mind": 128,
+    "old_age": 82,
+    "citizenship": [
+        "Алдунское Царство"
+    ],
+    "place_of_residence": [
+        "Царская область, Алдун"
+    ],
+    "nationality": "алдоанец",
+    "location": "Царская область, Алдун",
+    "political_hour": 160,
+    "reputation": 58,
+    "ambitions": 81,
+    "bio": "Родилась в 1999 году (родной город — Алдун).\nВыдвинулась на волне народных волнений.\nК власти пришла возродив власть старых царей.\nЦарь с 2043 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Царская область, Алдун": 1.08
+    }
+}

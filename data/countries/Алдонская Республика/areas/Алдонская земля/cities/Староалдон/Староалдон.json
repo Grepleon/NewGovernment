@@ -1,0 +1,78 @@
+{
+    "name": "Староалдон",
+    "mayor": "Любава Стужина Станиславовна",
+    "population": 35,
+    "budget": 84000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 465,
+        "y": 125
+    },
+    "infrastructure": {},
+    "nations": {
+        "Алдоанцы": 0.86,
+        "Великоземцы": 0.01,
+        "Кармиры": 0.13
+    },
+    "products": 9000,
+    "geography": {
+        "height": 101,
+        "forests": 0.87,
+        "average_temperature": -16,
+        "purity": 0.85,
+        "resources": {
+            "coal": {
+                "explored": {
+                    "quantity": 700,
+                    "quality": 0.6,
+                    "open-pit_extraction": 0.37
+                },
+                "unexplored": {
+                    "quantity": 2394,
+                    "quality": 0.6,
+                    "open-pit_extraction": 0.37
+                },
+                "extracted": {
+                    "quantity": 110,
+                    "quality": 0.6
+                }
+            },
+            "iron": {
+                "explored": {
+                    "quantity": 1850,
+                    "quality": 0.79,
+                    "open-pit_extraction": 0.4
+                },
+                "unexplored": {
+                    "quantity": 6832,
+                    "quality": 0.79,
+                    "open-pit_extraction": 0.4
+                },
+                "extracted": {
+                    "quantity": 81,
+                    "quality": 0.79
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 60660
+                },
+                "extracted": {
+                    "quantity": 13767
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 410
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 0,
+        "freedom": 6
+    },
+    "autonomy": 25,
+    "": ""
+}

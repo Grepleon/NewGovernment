@@ -1,0 +1,64 @@
+{
+    "name": "Милена Охотникина Романовна",
+    "nickname": null,
+    "year": 50,
+    "position": "ruler",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 5,
+        "freedom": -3
+    },
+    "money": 406000,
+    "party": "Пограничная стража",
+    "characteristics": [
+        "caution",
+        "clever",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 39,
+        "middle-aged": 51,
+        "elderly": 45,
+        "in_power": 64,
+        "poor": 45,
+        "rich": 59
+    },
+    "support": {
+        "media": 38,
+        "oligarchs": 72,
+        "military": 60,
+        "foreign": 12,
+        "religious": 25
+    },
+    "track": 0,
+    "mind": 122,
+    "old_age": 82,
+    "citizenship": [
+        "Олдоанская Марка"
+    ],
+    "place_of_residence": [
+        "Пограничная область, Олдоанск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Пограничная область, Олдоанск",
+    "political_hour": 120,
+    "reputation": 74,
+    "ambitions": 77,
+    "bio": "Родилась в 2003 году (родной город — Олдоанск).\nБыла купцом и общественным деятелем, стала лицом нации.\nК власти пришла защищая границу от соседей.\nМаркграф с 2040 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Пограничная область, Олдоанск": 1.2
+    }
+}

@@ -1,0 +1,63 @@
+{
+    "name": "Зорана Ветрина Олеговна",
+    "nickname": null,
+    "year": 47,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -4,
+        "freedom": 3
+    },
+    "money": 105000,
+    "party": "Общинный круг",
+    "characteristics": [
+        "good_health",
+        "charisma",
+        "clever",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 71,
+        "middle-aged": 78,
+        "elderly": 66,
+        "in_power": 65,
+        "poor": 76,
+        "rich": 33
+    },
+    "support": {
+        "media": 64,
+        "oligarchs": 48,
+        "military": 14,
+        "foreign": 21,
+        "religious": 18
+    },
+    "track": 0,
+    "mind": 112,
+    "old_age": 81,
+    "citizenship": [
+        "Алдинский Союз Общин"
+    ],
+    "place_of_residence": [
+        "Общинная область, Алдинск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Общинная область, Алдинск",
+    "political_hour": 160,
+    "reputation": 59,
+    "ambitions": 68,
+    "bio": "Родилась в 2006 году (родной город — Алдинск).\nКомандовала внутренними войсками.\nМинистр внутренних дел с 2040 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

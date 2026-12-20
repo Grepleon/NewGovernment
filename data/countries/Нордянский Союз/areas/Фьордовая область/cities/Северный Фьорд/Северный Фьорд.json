@@ -1,0 +1,76 @@
+{
+    "name": "Северный Фьорд",
+    "mayor": "Олаф Свенсон Свенович",
+    "population": 240,
+    "budget": 2630000,
+    "is_capital": true,
+    "is_regional_capital": true,
+    "location": {
+        "x": 825,
+        "y": 192
+    },
+    "infrastructure": {},
+    "nations": {
+        "Нордяне": 0.67,
+        "Алдоанцы": 0.26,
+        "Берендеи": 0.02,
+        "Великоземцы": 0.01,
+        "Вреконы": 0.04
+    },
+    "products": 80000,
+    "geography": {
+        "height": 8,
+        "forests": 0.22,
+        "average_temperature": -7,
+        "purity": 0.85,
+        "resources": {
+            "natural_gas": {
+                "explored": {
+                    "quantity": 800,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 2314,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 48,
+                    "quality": 1
+                }
+            },
+            "oil": {
+                "explored": {
+                    "quantity": 2100,
+                    "quality": 0.9
+                },
+                "unexplored": {
+                    "quantity": 9823,
+                    "quality": 0.9
+                },
+                "extracted": {
+                    "quantity": 321,
+                    "quality": 0.9
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 9367
+                },
+                "extracted": {
+                    "quantity": 640
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 1590
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": -2,
+        "freedom": 3
+    },
+    "autonomy": 25,
+    "": ""
+}

@@ -1,0 +1,78 @@
+{
+    "name": "Тихая Сень",
+    "mayor": "Захар Кузнецов Матвеевич",
+    "population": 90,
+    "budget": 127000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 775,
+        "y": 310
+    },
+    "infrastructure": {},
+    "nations": {
+        "Берендеи": 0.81,
+        "Великоземцы": 0.12,
+        "Вреконы": 0.07
+    },
+    "products": 34000,
+    "geography": {
+        "height": 171,
+        "forests": 0.7,
+        "average_temperature": 6,
+        "purity": 0.85,
+        "resources": {
+            "coal": {
+                "explored": {
+                    "quantity": 2500,
+                    "quality": 0.59,
+                    "open-pit_extraction": 0.33
+                },
+                "unexplored": {
+                    "quantity": 11541,
+                    "quality": 0.59,
+                    "open-pit_extraction": 0.33
+                },
+                "extracted": {
+                    "quantity": 313,
+                    "quality": 0.59
+                }
+            },
+            "iron": {
+                "explored": {
+                    "quantity": 1850,
+                    "quality": 0.6,
+                    "open-pit_extraction": 0.76
+                },
+                "unexplored": {
+                    "quantity": 8274,
+                    "quality": 0.6,
+                    "open-pit_extraction": 0.76
+                },
+                "extracted": {
+                    "quantity": 264,
+                    "quality": 0.6
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 40792
+                },
+                "extracted": {
+                    "quantity": 8974
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 820
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 6,
+        "freedom": -6
+    },
+    "autonomy": 25,
+    "": ""
+}

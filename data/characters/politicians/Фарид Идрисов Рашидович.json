@@ -1,0 +1,63 @@
+{
+    "name": "Фарид Идрисов Рашидович",
+    "nickname": null,
+    "year": 50,
+    "position": "head_cb",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 9,
+        "freedom": -5
+    },
+    "money": 71000,
+    "party": "Диван эмира",
+    "characteristics": [
+        "clever",
+        "paranoia",
+        "erudition",
+        "vindictiveness"
+    ],
+    "popularity": {
+        "youth": 26,
+        "middle-aged": 69,
+        "elderly": 74,
+        "in_power": 72,
+        "poor": 25,
+        "rich": 74
+    },
+    "support": {
+        "media": 20,
+        "oligarchs": 95,
+        "military": 40,
+        "foreign": 17,
+        "religious": 46
+    },
+    "track": 4,
+    "mind": 124,
+    "old_age": 77,
+    "citizenship": [
+        "Мирзатский Эмират"
+    ],
+    "place_of_residence": [
+        "Столичный вилайет, Аль-Мирзат"
+    ],
+    "nationality": "мирзат",
+    "location": "Столичный вилайет, Аль-Мирзат",
+    "political_hour": 70,
+    "reputation": 55,
+    "ambitions": 52,
+    "bio": "Родился в 2003 году (родной город — Аль-Мирзат).\nРуководил государственным казначейством.\nГлава Центробанка с 2034 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

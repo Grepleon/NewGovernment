@@ -1,0 +1,65 @@
+{
+    "name": "Добрыня Щукин Игоревич",
+    "nickname": null,
+    "year": 49,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -4,
+        "freedom": 3
+    },
+    "money": 40000,
+    "party": "Совет мурз",
+    "characteristics": [
+        "erudition",
+        "poor_health",
+        "clever",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 69,
+        "middle-aged": 67,
+        "elderly": 47,
+        "in_power": 40,
+        "poor": 63,
+        "rich": 29
+    },
+    "support": {
+        "media": 53,
+        "oligarchs": 19,
+        "military": 4,
+        "foreign": 31,
+        "religious": 0
+    },
+    "track": 0,
+    "mind": 124,
+    "old_age": 73,
+    "citizenship": [
+        "Алдавское Ханство"
+    ],
+    "place_of_residence": [
+        "Ханская область, Алдавск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Ханская область, Алдавск",
+    "political_hour": 160,
+    "reputation": 64,
+    "ambitions": 67,
+    "bio": "Родился в 2004 году (родной город — Алдавск).\nХодил на промысел во льдах.\nМэр с 2038 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Ханская область, Алдавск": 1.32
+    }
+}

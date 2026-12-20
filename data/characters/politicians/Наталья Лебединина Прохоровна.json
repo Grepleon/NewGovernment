@@ -1,0 +1,64 @@
+{
+    "name": "Наталья Лебединина Прохоровна",
+    "nickname": null,
+    "year": 43,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": 4
+    },
+    "money": 92000,
+    "party": "Герцогский совет",
+    "characteristics": [
+        "poor_health",
+        "clever",
+        "charisma"
+    ],
+    "popularity": {
+        "youth": 59,
+        "middle-aged": 56,
+        "elderly": 43,
+        "in_power": 54,
+        "poor": 60,
+        "rich": 70
+    },
+    "support": {
+        "media": 50,
+        "oligarchs": 52,
+        "military": 15,
+        "foreign": 25,
+        "religious": 14
+    },
+    "track": 4,
+    "mind": 118,
+    "old_age": 74,
+    "citizenship": [
+        "Алдеция"
+    ],
+    "place_of_residence": [
+        "Герцогская область, Алдеград"
+    ],
+    "nationality": "алдоанец",
+    "location": "Герцогская область, Алдеград",
+    "political_hour": 70,
+    "reputation": 69,
+    "ambitions": 49,
+    "bio": "Родилась в 2010 году (родной город — Алдеград).\nСлужила в областной администрации.\nГубернатор области с 2043 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Герцогская область, Алдеград": 1.06
+    }
+}

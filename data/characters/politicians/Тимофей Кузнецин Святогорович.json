@@ -1,0 +1,63 @@
+{
+    "name": "Тимофей Кузнецин Святогорович",
+    "nickname": null,
+    "year": 63,
+    "position": "head_cb",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 6,
+        "freedom": -4
+    },
+    "money": 100000,
+    "party": "Ханская орда",
+    "characteristics": [
+        "caution",
+        "paranoia",
+        "vindictiveness",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 34,
+        "middle-aged": 44,
+        "elderly": 71,
+        "in_power": 51,
+        "poor": 35,
+        "rich": 66
+    },
+    "support": {
+        "media": 25,
+        "oligarchs": 86,
+        "military": 28,
+        "foreign": 11,
+        "religious": 33
+    },
+    "track": 0,
+    "mind": 116,
+    "old_age": 77,
+    "citizenship": [
+        "Алдавское Ханство"
+    ],
+    "place_of_residence": [
+        "Ханская область, Алдавск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Ханская область, Алдавск",
+    "political_hour": 60,
+    "reputation": 72,
+    "ambitions": 29,
+    "bio": "Родился в 1990 году (родной город — Алдавск).\nРаботал аналитиком в банке.\nГлава Центробанка с 2039 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

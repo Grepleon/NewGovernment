@@ -1,0 +1,65 @@
+{
+    "name": "Добрыня Стрельцин Захарович",
+    "nickname": null,
+    "year": 58,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -3,
+        "freedom": -1
+    },
+    "money": 53000,
+    "party": "Союз трудящихся",
+    "characteristics": [
+        "paranoia",
+        "caution",
+        "lisp_speech",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 37,
+        "middle-aged": 55,
+        "elderly": 46,
+        "in_power": 48,
+        "poor": 57,
+        "rich": 34
+    },
+    "support": {
+        "media": 53,
+        "oligarchs": 19,
+        "military": 20,
+        "foreign": 17,
+        "religious": 11
+    },
+    "track": 6,
+    "mind": 111,
+    "old_age": 80,
+    "citizenship": [
+        "Чернешская Федерация"
+    ],
+    "place_of_residence": [
+        "Черноводная область, Черноводск"
+    ],
+    "nationality": "чернешец",
+    "location": "Черноводная область, Черноводск",
+    "political_hour": 120,
+    "reputation": 81,
+    "ambitions": 29,
+    "bio": "Родился в 1995 году (родной город — Черноводск).\nВыдвинулся на выборах от местных жителей.\nГубернатор области с 2033 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Черноводная область, Черноводск": 1.1
+    }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Алдарское Княжество",
+  "name_capital": "Алдар",
+  "areas": [
+    "Княжеская область"
+  ],
+  "officials": {
+    "ruler": "Владимир Кремнев Ратиборович",
+    "ministry_of_finance": "Ольга Холодова Ратиборовна",
+    "ministry_of_internal_affairs": "Олег Ольхев Бориславович",
+    "ministry_of_foreign_affairs": "Алёна Глухарева Ратиборовна",
+    "ministry_of_defence": "Прохор Холодин Родионович",
+    "ministry_of_social_policy": "Семён Лебединев Добрыняович",
+    "ministry_of_justice": "Назар Рыбакев Владимирович",
+    "prime_minister": "Фёдор Звонаров Олегович",
+    "head_of_cb": "Лада Гончарева Владимировна"
+  },
+  "budget": 34000000,
+  "costs": {},
+  "color": "#ff82c8",
+  "falsifications": {
+    "ruler": 1.3,
+    "ruling_party": 1.2
+  },
+  "next_vote": "09:00 12.5.2057"
+}

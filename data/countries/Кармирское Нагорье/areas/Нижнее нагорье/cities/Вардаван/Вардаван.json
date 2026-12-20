@@ -1,0 +1,93 @@
+{
+    "name": "Вардаван",
+    "mayor": "Арташес Гагикянц Оганесович",
+    "population": 140,
+    "budget": 498000,
+    "is_capital": false,
+    "is_regional_capital": true,
+    "location": {
+        "x": 345,
+        "y": 195
+    },
+    "infrastructure": {},
+    "nations": {
+        "Кармиры": 0.9,
+        "Таргуты": 0.08,
+        "Алдоанцы": 0.01,
+        "Великоземцы": 0.01
+    },
+    "products": 49000,
+    "geography": {
+        "height": 118,
+        "forests": 0.35,
+        "average_temperature": -7,
+        "purity": 0.85,
+        "resources": {
+            "iron": {
+                "explored": {
+                    "quantity": 1150,
+                    "quality": 0.73,
+                    "open-pit_extraction": 0.89
+                },
+                "unexplored": {
+                    "quantity": 2438,
+                    "quality": 0.73,
+                    "open-pit_extraction": 0.89
+                },
+                "extracted": {
+                    "quantity": 171,
+                    "quality": 0.73
+                }
+            },
+            "natural_gas": {
+                "explored": {
+                    "quantity": 600,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 2153,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 20,
+                    "quality": 1
+                }
+            },
+            "coal": {
+                "explored": {
+                    "quantity": 350,
+                    "quality": 0.64,
+                    "open-pit_extraction": 0.2
+                },
+                "unexplored": {
+                    "quantity": 1682,
+                    "quality": 0.64,
+                    "open-pit_extraction": 0.2
+                },
+                "extracted": {
+                    "quantity": 35,
+                    "quality": 0.64
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 17934
+                },
+                "extracted": {
+                    "quantity": 3577
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 880
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": -2,
+        "freedom": 4
+    },
+    "autonomy": 25,
+    "": ""
+}

@@ -1,0 +1,62 @@
+{
+    "name": "Всеволод Вьюгов Игоревич",
+    "nickname": null,
+    "year": 63,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 3,
+        "freedom": 0
+    },
+    "money": 86000,
+    "party": null,
+    "characteristics": [
+        "charisma",
+        "lisp_speech",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 48,
+        "middle-aged": 69,
+        "elderly": 63,
+        "in_power": 72,
+        "poor": 41,
+        "rich": 53
+    },
+    "support": {
+        "media": 48,
+        "oligarchs": 53,
+        "military": 25,
+        "foreign": 17,
+        "religious": 34
+    },
+    "track": 10,
+    "mind": 114,
+    "old_age": 78,
+    "citizenship": [
+        "Алдеция"
+    ],
+    "place_of_residence": [
+        "Герцогская область, Алдеград"
+    ],
+    "nationality": "алдоанец",
+    "location": "Герцогская область, Алдеград",
+    "political_hour": 120,
+    "reputation": 56,
+    "ambitions": 26,
+    "bio": "Родился в 1990 году (родной город — Алдеград).\nОкончил экономический факультет и много лет вёл бюджет.\nМинистр финансов с 2047 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

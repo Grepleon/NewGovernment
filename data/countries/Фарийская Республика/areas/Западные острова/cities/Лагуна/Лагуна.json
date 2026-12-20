@@ -1,0 +1,95 @@
+{
+    "name": "Лагуна",
+    "mayor": "Нерим Коралин Тавасович",
+    "population": 150,
+    "budget": 448000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 772,
+        "y": 575
+    },
+    "infrastructure": {},
+    "nations": {
+        "Фарийцы": 0.96,
+        "Приморцы": 0.02,
+        "Мирзаты": 0.01,
+        "Великоземцы": 0.01
+    },
+    "products": 35000,
+    "geography": {
+        "height": 75,
+        "forests": 0.51,
+        "average_temperature": 33,
+        "purity": 0.85,
+        "resources": {
+            "gold": {
+                "explored": {
+                    "quantity": 350,
+                    "quality": 0.52,
+                    "open-pit_extraction": 0.96
+                },
+                "unexplored": {
+                    "quantity": 1776,
+                    "quality": 0.52,
+                    "open-pit_extraction": 0.96
+                },
+                "extracted": {
+                    "quantity": 14,
+                    "quality": 0.52
+                }
+            },
+            "gems": {
+                "explored": {
+                    "quantity": 1650,
+                    "quality": 0.63,
+                    "open-pit_extraction": 0.94
+                },
+                "unexplored": {
+                    "quantity": 7221,
+                    "quality": 0.63,
+                    "open-pit_extraction": 0.94
+                },
+                "extracted": {
+                    "quantity": 409,
+                    "quality": 0.63
+                }
+            },
+            "non-ferrous_metals": {
+                "explored": {
+                    "quantity": 850,
+                    "quality": 0.54,
+                    "open-pit_extraction": 0.99
+                },
+                "unexplored": {
+                    "quantity": 3679,
+                    "quality": 0.54,
+                    "open-pit_extraction": 0.99
+                },
+                "extracted": {
+                    "quantity": 98,
+                    "quality": 0.54
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 23172
+                },
+                "extracted": {
+                    "quantity": 2440
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 1410
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 0,
+        "freedom": 6
+    },
+    "autonomy": 25,
+    "": ""
+}

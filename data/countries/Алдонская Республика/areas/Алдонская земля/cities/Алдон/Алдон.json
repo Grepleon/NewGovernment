@@ -1,0 +1,73 @@
+{
+    "name": "Алдон",
+    "mayor": "Ольга Полевина Милошовна",
+    "population": 120,
+    "budget": 1165000,
+    "is_capital": true,
+    "is_regional_capital": true,
+    "location": {
+        "x": 490,
+        "y": 160
+    },
+    "infrastructure": {},
+    "nations": {
+        "Алдоанцы": 0.89,
+        "Кармиры": 0.11
+    },
+    "products": 97000,
+    "geography": {
+        "height": 4,
+        "forests": 0.36,
+        "average_temperature": -12,
+        "purity": 0.85,
+        "resources": {
+            "natural_gas": {
+                "explored": {
+                    "quantity": 1350,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 3920,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 197,
+                    "quality": 1
+                }
+            },
+            "oil": {
+                "explored": {
+                    "quantity": 600,
+                    "quality": 0.5
+                },
+                "unexplored": {
+                    "quantity": 3159,
+                    "quality": 0.5
+                },
+                "extracted": {
+                    "quantity": 63,
+                    "quality": 0.5
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 21545
+                },
+                "extracted": {
+                    "quantity": 4329
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 450
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": -3,
+        "freedom": 6
+    },
+    "autonomy": 25,
+    "": ""
+}

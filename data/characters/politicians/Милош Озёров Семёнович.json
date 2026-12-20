@@ -1,0 +1,62 @@
+{
+    "name": "Милош Озёров Семёнович",
+    "nickname": null,
+    "year": 51,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -6,
+        "freedom": -3
+    },
+    "money": 54000,
+    "party": "Союз трудящихся",
+    "characteristics": [
+        "stupid",
+        "vindictiveness",
+        "lisp_speech"
+    ],
+    "popularity": {
+        "youth": 47,
+        "middle-aged": 59,
+        "elderly": 43,
+        "in_power": 61,
+        "poor": 78,
+        "rich": 41
+    },
+    "support": {
+        "media": 34,
+        "oligarchs": 33,
+        "military": 3,
+        "foreign": 20,
+        "religious": 21
+    },
+    "track": 10,
+    "mind": 96,
+    "old_age": 80,
+    "citizenship": [
+        "Чернешская Федерация"
+    ],
+    "place_of_residence": [
+        "Черноводная область, Черноводск"
+    ],
+    "nationality": "чернешец",
+    "location": "Черноводная область, Черноводск",
+    "political_hour": 50,
+    "reputation": 60,
+    "ambitions": 24,
+    "bio": "Родился в 2002 году (родной город — Черноводск).\nРаботал врачом в сельской больнице.\nМинистр социальной политики с 2035 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

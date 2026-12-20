@@ -1,0 +1,64 @@
+{
+    "name": "Ярина Рябинева Родионовна",
+    "nickname": null,
+    "year": 63,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 9,
+        "freedom": -10
+    },
+    "money": 36000,
+    "party": null,
+    "characteristics": [
+        "caution",
+        "clever",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 44,
+        "middle-aged": 68,
+        "elderly": 78,
+        "in_power": 58,
+        "poor": 28,
+        "rich": 69
+    },
+    "support": {
+        "media": 26,
+        "oligarchs": 59,
+        "military": 58,
+        "foreign": 13,
+        "religious": 46
+    },
+    "track": 6,
+    "mind": 110,
+    "old_age": 81,
+    "citizenship": [
+        "Алдунское Царство"
+    ],
+    "place_of_residence": [
+        "Царская область, Алдун"
+    ],
+    "nationality": "алдоанец",
+    "location": "Царская область, Алдун",
+    "political_hour": 120,
+    "reputation": 88,
+    "ambitions": 20,
+    "bio": "Родилась в 1990 году (родной город — Алдун).\nРуководила фермерским хозяйством.\nМэр с 2042 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Царская область, Алдун": 1.17
+    }
+}

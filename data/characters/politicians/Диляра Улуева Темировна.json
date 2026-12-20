@@ -1,0 +1,64 @@
+{
+    "name": "Диляра Улуева Темировна",
+    "nickname": null,
+    "year": 46,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": -2
+    },
+    "money": 57000,
+    "party": "Золотой курултай",
+    "characteristics": [
+        "erudition",
+        "poor_health",
+        "charisma"
+    ],
+    "popularity": {
+        "youth": 55,
+        "middle-aged": 82,
+        "elderly": 78,
+        "in_power": 57,
+        "poor": 54,
+        "rich": 52
+    },
+    "support": {
+        "media": 43,
+        "oligarchs": 40,
+        "military": 16,
+        "foreign": 14,
+        "religious": 15
+    },
+    "track": 0,
+    "mind": 114,
+    "old_age": 69,
+    "citizenship": [
+        "Таргутская Конфедерация"
+    ],
+    "place_of_residence": [
+        "Серебряная степь, Ак-Тарган"
+    ],
+    "nationality": "таргут",
+    "location": "Серебряная степь, Ак-Тарган",
+    "political_hour": 70,
+    "reputation": 70,
+    "ambitions": 34,
+    "bio": "Родилась в 2007 году (родной город — Ак-Тарган).\nВыдвинулась на выборах от местных жителей.\nГубернатор области с 2044 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Серебряная степь, Ак-Тарган": 1.09
+    }
+}

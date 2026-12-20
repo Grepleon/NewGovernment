@@ -1,0 +1,78 @@
+{
+    "name": "Сарыкуль",
+    "mayor": "Зарина Бекева Арслановна",
+    "population": 160,
+    "budget": 395000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 400,
+        "y": 275
+    },
+    "infrastructure": {},
+    "nations": {
+        "Таргуты": 0.76,
+        "Кармиры": 0.21,
+        "Алдоанцы": 0.01,
+        "Великоземцы": 0.01,
+        "Чернешцы": 0.01
+    },
+    "products": 35000,
+    "geography": {
+        "height": 66,
+        "forests": 0.4,
+        "average_temperature": 2,
+        "purity": 0.85,
+        "resources": {
+            "iron": {
+                "explored": {
+                    "quantity": 1300,
+                    "quality": 0.39,
+                    "open-pit_extraction": 0.41
+                },
+                "unexplored": {
+                    "quantity": 5918,
+                    "quality": 0.39,
+                    "open-pit_extraction": 0.41
+                },
+                "extracted": {
+                    "quantity": 105,
+                    "quality": 0.39
+                }
+            },
+            "natural_gas": {
+                "explored": {
+                    "quantity": 2600,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 12615,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 297,
+                    "quality": 1
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 17682
+                },
+                "extracted": {
+                    "quantity": 3772
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 820
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 1,
+        "freedom": -5
+    },
+    "autonomy": 25,
+    "": ""
+}

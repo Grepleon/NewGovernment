@@ -1,0 +1,62 @@
+{
+    "name": "Оганес Мкртянц Гагикович",
+    "nickname": null,
+    "year": 63,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": 1
+    },
+    "money": 56000,
+    "party": null,
+    "characteristics": [
+        "caution",
+        "charisma",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 59,
+        "middle-aged": 66,
+        "elderly": 64,
+        "in_power": 66,
+        "poor": 63,
+        "rich": 60
+    },
+    "support": {
+        "media": 66,
+        "oligarchs": 76,
+        "military": 30,
+        "foreign": 31,
+        "religious": 27
+    },
+    "track": 0,
+    "mind": 104,
+    "old_age": 77,
+    "citizenship": [
+        "Кармирское Нагорье"
+    ],
+    "place_of_residence": [
+        "Верхнее нагорье, Эребан"
+    ],
+    "nationality": "кармир",
+    "location": "Верхнее нагорье, Эребан",
+    "political_hour": 60,
+    "reputation": 73,
+    "ambitions": 37,
+    "bio": "Родился в 1990 году (родной город — Эребан).\nРаботал в банке и руководил казначейством.\nМинистр финансов с 2042 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

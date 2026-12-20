@@ -1,0 +1,93 @@
+{
+    "name": "Эйнарсфьорд",
+    "mayor": "Ладомира Мохева Захаровна",
+    "population": 55,
+    "budget": 202000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 960,
+        "y": 230
+    },
+    "infrastructure": {},
+    "nations": {
+        "Нордяне": 0.87,
+        "Алдоанцы": 0.02,
+        "Берендеи": 0.1,
+        "Великоземцы": 0.01
+    },
+    "products": 18000,
+    "geography": {
+        "height": 8,
+        "forests": 0.26,
+        "average_temperature": -2,
+        "purity": 0.85,
+        "resources": {
+            "natural_gas": {
+                "explored": {
+                    "quantity": 150,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 870,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 27,
+                    "quality": 1
+                }
+            },
+            "gold": {
+                "explored": {
+                    "quantity": 650,
+                    "quality": 0.43,
+                    "open-pit_extraction": 0.96
+                },
+                "unexplored": {
+                    "quantity": 3362,
+                    "quality": 0.43,
+                    "open-pit_extraction": 0.96
+                },
+                "extracted": {
+                    "quantity": 154,
+                    "quality": 0.43
+                }
+            },
+            "gems": {
+                "explored": {
+                    "quantity": 2950,
+                    "quality": 0.91,
+                    "open-pit_extraction": 0.76
+                },
+                "unexplored": {
+                    "quantity": 13345,
+                    "quality": 0.91,
+                    "open-pit_extraction": 0.76
+                },
+                "extracted": {
+                    "quantity": 221,
+                    "quality": 0.91
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 15836
+                },
+                "extracted": {
+                    "quantity": 1683
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 250
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": -5,
+        "freedom": 6
+    },
+    "autonomy": 25,
+    "": ""
+}

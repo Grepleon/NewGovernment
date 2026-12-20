@@ -1,0 +1,26 @@
+{
+  "name": "Алдорская Вольница",
+  "name_capital": "Алдор",
+  "areas": [
+    "Вольная область"
+  ],
+  "officials": {
+    "ruler": "Владимир Пастухин Радомирович",
+    "ministry_of_finance": "Лада Гончарова Олеговна",
+    "ministry_of_internal_affairs": "Радомир Морозев Вадимович",
+    "ministry_of_foreign_affairs": "Захар Луговин Всеволодович",
+    "ministry_of_defence": "Ирина Пахомева Бориславовна",
+    "ministry_of_social_policy": "Дарина Бондарева Тимофеевна",
+    "ministry_of_justice": "Добрыня Полевов Милошович",
+    "prime_minister": "Олег Заречнин Любомирович",
+    "head_of_cb": "Семён Северев Вадимович"
+  },
+  "budget": 13000000,
+  "costs": {},
+  "color": "#8c96ff",
+  "falsifications": {
+    "ruler": 1.0,
+    "ruling_party": 1.0
+  },
+  "next_vote": "08:00 18.8.2057"
+}

@@ -1,0 +1,64 @@
+{
+    "name": "Захар Кузнецов Матвеевич",
+    "nickname": null,
+    "year": 41,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 7,
+        "freedom": -7
+    },
+    "money": 15000,
+    "party": "Дубовый престол",
+    "characteristics": [
+        "lisp_speech",
+        "clever",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 39,
+        "middle-aged": 41,
+        "elderly": 69,
+        "in_power": 52,
+        "poor": 39,
+        "rich": 62
+    },
+    "support": {
+        "media": 35,
+        "oligarchs": 55,
+        "military": 40,
+        "foreign": 12,
+        "religious": 31
+    },
+    "track": 0,
+    "mind": 114,
+    "old_age": 82,
+    "citizenship": [
+        "Берендейская Империя"
+    ],
+    "place_of_residence": [
+        "Дубравная область, Тихая Сень"
+    ],
+    "nationality": "великоземец",
+    "location": "Дубравная область, Тихая Сень",
+    "political_hour": 160,
+    "reputation": 72,
+    "ambitions": 45,
+    "bio": "Родился в 2012 году (родной город — Тихая Сень).\nБыл лесничим.\nМэр с 2046 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Дубравная область, Тихая Сень": 1.17
+    }
+}

@@ -1,0 +1,62 @@
+{
+    "name": "Мариам Грантянц Суреновна",
+    "nickname": null,
+    "year": 55,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": 2
+    },
+    "money": 74000,
+    "party": "Нагорный союз",
+    "characteristics": [
+        "generosity",
+        "paranoia",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 59,
+        "middle-aged": 65,
+        "elderly": 58,
+        "in_power": 61,
+        "poor": 47,
+        "rich": 57
+    },
+    "support": {
+        "media": 23,
+        "oligarchs": 46,
+        "military": 20,
+        "foreign": 33,
+        "religious": 8
+    },
+    "track": 2,
+    "mind": 108,
+    "old_age": 79,
+    "citizenship": [
+        "Кармирское Нагорье"
+    ],
+    "place_of_residence": [
+        "Верхнее нагорье, Эребан"
+    ],
+    "nationality": "кармир",
+    "location": "Верхнее нагорье, Эребан",
+    "political_hour": 80,
+    "reputation": 62,
+    "ambitions": 60,
+    "bio": "Родилась в 1998 году (родной город — Эребан).\nРаботала переводчиком и стала дипломатом.\nМинистр иностранных дел с 2040 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

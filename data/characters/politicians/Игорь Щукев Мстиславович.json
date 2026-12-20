@@ -1,0 +1,65 @@
+{
+    "name": "Игорь Щукев Мстиславович",
+    "nickname": null,
+    "year": 36,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 7,
+        "freedom": -7
+    },
+    "money": 46000,
+    "party": null,
+    "characteristics": [
+        "poor_health",
+        "lisp_speech",
+        "charisma",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 42,
+        "middle-aged": 62,
+        "elderly": 82,
+        "in_power": 68,
+        "poor": 29,
+        "rich": 72
+    },
+    "support": {
+        "media": 72,
+        "oligarchs": 51,
+        "military": 36,
+        "foreign": 12,
+        "religious": 51
+    },
+    "track": 10,
+    "mind": 108,
+    "old_age": 71,
+    "citizenship": [
+        "Олдоанская Марка"
+    ],
+    "place_of_residence": [
+        "Пограничная область, Олдоанск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Пограничная область, Олдоанск",
+    "political_hour": 80,
+    "reputation": 83,
+    "ambitions": 57,
+    "bio": "Родился в 2017 году (родной город — Олдоанск).\nРаботал на горных рудниках.\nМэр с 2049 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Пограничная область, Олдоанск": 1.17
+    }
+}

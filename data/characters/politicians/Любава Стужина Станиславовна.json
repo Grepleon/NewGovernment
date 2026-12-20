@@ -1,0 +1,65 @@
+{
+    "name": "Любава Стужина Станиславовна",
+    "nickname": null,
+    "year": 40,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -4,
+        "freedom": 4
+    },
+    "money": 36000,
+    "party": "Алдонская лига",
+    "characteristics": [
+        "lisp_speech",
+        "charisma",
+        "generosity",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 74,
+        "middle-aged": 79,
+        "elderly": 67,
+        "in_power": 58,
+        "poor": 71,
+        "rich": 33
+    },
+    "support": {
+        "media": 47,
+        "oligarchs": 12,
+        "military": 0,
+        "foreign": 30,
+        "religious": 12
+    },
+    "track": 0,
+    "mind": 103,
+    "old_age": 79,
+    "citizenship": [
+        "Алдонская Республика"
+    ],
+    "place_of_residence": [
+        "Алдонская земля, Староалдон"
+    ],
+    "nationality": "алдоанец",
+    "location": "Алдонская земля, Староалдон",
+    "political_hour": 80,
+    "reputation": 80,
+    "ambitions": 65,
+    "bio": "Родилась в 2013 году (родной город — Староалдон).\nБыла лесничим.\nМэр с 2047 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Алдонская земля, Староалдон": 1.27
+    }
+}

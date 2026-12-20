@@ -1,0 +1,79 @@
+{
+    "name": "Атолловое",
+    "mayor": "Мелия Раковинова Кеоловна",
+    "population": 70,
+    "budget": 133000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 865,
+        "y": 595
+    },
+    "infrastructure": {},
+    "nations": {
+        "Фарийцы": 0.96,
+        "Приморцы": 0.02,
+        "Мирзаты": 0.01,
+        "Великоземцы": 0.01
+    },
+    "products": 23000,
+    "geography": {
+        "height": 110,
+        "forests": 0.47,
+        "average_temperature": 35,
+        "purity": 0.85,
+        "resources": {
+            "gold": {
+                "explored": {
+                    "quantity": 1950,
+                    "quality": 0.59,
+                    "open-pit_extraction": 0.9
+                },
+                "unexplored": {
+                    "quantity": 4831,
+                    "quality": 0.59,
+                    "open-pit_extraction": 0.9
+                },
+                "extracted": {
+                    "quantity": 91,
+                    "quality": 0.59
+                }
+            },
+            "gems": {
+                "explored": {
+                    "quantity": 250,
+                    "quality": 0.5,
+                    "open-pit_extraction": 0.81
+                },
+                "unexplored": {
+                    "quantity": 784,
+                    "quality": 0.5,
+                    "open-pit_extraction": 0.81
+                },
+                "extracted": {
+                    "quantity": 7,
+                    "quality": 0.5
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 18985
+                },
+                "extracted": {
+                    "quantity": 2593
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 420
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 0,
+        "freedom": 6
+    },
+    "autonomy": 25,
+    "": ""
+}

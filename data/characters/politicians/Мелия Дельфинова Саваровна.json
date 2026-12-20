@@ -1,0 +1,64 @@
+{
+    "name": "Мелия Дельфинова Саваровна",
+    "nickname": null,
+    "year": 49,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -2,
+        "freedom": -6
+    },
+    "money": 21000,
+    "party": "Рифовая партия",
+    "characteristics": [
+        "vindictiveness",
+        "poor_health",
+        "lisp_speech"
+    ],
+    "popularity": {
+        "youth": 41,
+        "middle-aged": 53,
+        "elderly": 61,
+        "in_power": 59,
+        "poor": 54,
+        "rich": 43
+    },
+    "support": {
+        "media": 47,
+        "oligarchs": 30,
+        "military": 21,
+        "foreign": 8,
+        "religious": 21
+    },
+    "track": 4,
+    "mind": 105,
+    "old_age": 71,
+    "citizenship": [
+        "Фарийская Республика"
+    ],
+    "place_of_residence": [
+        "Восточные острова, Раковинный"
+    ],
+    "nationality": "фариец",
+    "location": "Восточные острова, Раковинный",
+    "political_hour": 120,
+    "reputation": 66,
+    "ambitions": 36,
+    "bio": "Родилась в 2004 году (родной город — Раковинный).\nЗанималась ловлей жемчуга и торговлей.\nМэр с 2045 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Восточные острова, Раковинный": 1.17
+    }
+}

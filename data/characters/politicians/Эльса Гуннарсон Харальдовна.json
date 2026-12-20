@@ -1,0 +1,64 @@
+{
+    "name": "Эльса Гуннарсон Харальдовна",
+    "nickname": null,
+    "year": 64,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -1,
+        "freedom": 4
+    },
+    "money": 36000,
+    "party": null,
+    "characteristics": [
+        "caution",
+        "poor_health",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 57,
+        "middle-aged": 47,
+        "elderly": 41,
+        "in_power": 49,
+        "poor": 64,
+        "rich": 48
+    },
+    "support": {
+        "media": 37,
+        "oligarchs": 30,
+        "military": 8,
+        "foreign": 31,
+        "religious": 3
+    },
+    "track": 7,
+    "mind": 110,
+    "old_age": 74,
+    "citizenship": [
+        "Нордянский Союз"
+    ],
+    "place_of_residence": [
+        "Фьордовая область, Ледяная Гавань"
+    ],
+    "nationality": "нордянин",
+    "location": "Фьордовая область, Ледяная Гавань",
+    "political_hour": 60,
+    "reputation": 81,
+    "ambitions": 26,
+    "bio": "Родилась в 1989 году (родной город — Ледяная Гавань).\nХодила на промысел во льдах.\nМэр с 2037 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Фьордовая область, Ледяная Гавань": 1.2
+    }
+}

@@ -1,0 +1,63 @@
+{
+    "name": "Ольга Полевина Милошовна",
+    "nickname": null,
+    "year": 45,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": 5
+    },
+    "money": 32000,
+    "party": "Алдонская лига",
+    "characteristics": [
+        "good_health",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 47,
+        "middle-aged": 59,
+        "elderly": 30,
+        "in_power": 59,
+        "poor": 41,
+        "rich": 48
+    },
+    "support": {
+        "media": 18,
+        "oligarchs": 34,
+        "military": 0,
+        "foreign": 44,
+        "religious": 23
+    },
+    "track": 0,
+    "mind": 107,
+    "old_age": 79,
+    "citizenship": [
+        "Алдонская Республика"
+    ],
+    "place_of_residence": [
+        "Алдонская земля, Алдон"
+    ],
+    "nationality": "алдоанец",
+    "location": "Алдонская земля, Алдон",
+    "political_hour": 120,
+    "reputation": 70,
+    "ambitions": 67,
+    "bio": "Родилась в 2008 году (родной город — Алдон).\nБыла капитаном рыболовного судна.\nМэр с 2046 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Алдонская земля, Алдон": 1.29
+    }
+}

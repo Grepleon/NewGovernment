@@ -1,0 +1,64 @@
+{
+    "name": "Ильдар Булгарев Темирович",
+    "nickname": null,
+    "year": 53,
+    "position": "ruler",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -7,
+        "freedom": -3
+    },
+    "money": 276000,
+    "party": "Союз трудящихся",
+    "characteristics": [
+        "stupid",
+        "charisma",
+        "lisp_speech"
+    ],
+    "popularity": {
+        "youth": 41,
+        "middle-aged": 76,
+        "elderly": 80,
+        "in_power": 80,
+        "poor": 75,
+        "rich": 43
+    },
+    "support": {
+        "media": 54,
+        "oligarchs": 16,
+        "military": 23,
+        "foreign": 12,
+        "religious": 14
+    },
+    "track": 12,
+    "mind": 93,
+    "old_age": 79,
+    "citizenship": [
+        "Чернешская Федерация"
+    ],
+    "place_of_residence": [
+        "Черноводная область, Черноводск"
+    ],
+    "nationality": "таргут",
+    "location": "Черноводная область, Черноводск",
+    "political_hour": 50,
+    "reputation": 74,
+    "ambitions": 51,
+    "bio": "Родился в 2000 году (родной город — Черноводск).\nВыдвинулся на волне народных волнений.\nК власти пришёл после революции чернешцев.\nПредседатель с 2044 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Черноводная область, Черноводск": 1.13
+    }
+}

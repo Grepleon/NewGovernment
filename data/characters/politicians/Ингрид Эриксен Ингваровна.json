@@ -1,0 +1,62 @@
+{
+    "name": "Ингрид Эриксен Ингваровна",
+    "nickname": null,
+    "year": 65,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": -10
+    },
+    "money": 84000,
+    "party": "Царская воля",
+    "characteristics": [
+        "vindictiveness",
+        "erudition",
+        "lawyer"
+    ],
+    "popularity": {
+        "youth": 33,
+        "middle-aged": 54,
+        "elderly": 67,
+        "in_power": 51,
+        "poor": 48,
+        "rich": 51
+    },
+    "support": {
+        "media": 30,
+        "oligarchs": 74,
+        "military": 48,
+        "foreign": 7,
+        "religious": 43
+    },
+    "track": 2,
+    "mind": 107,
+    "old_age": 78,
+    "citizenship": [
+        "Алдунское Царство"
+    ],
+    "place_of_residence": [
+        "Царская область, Алдун"
+    ],
+    "nationality": "нордянин",
+    "location": "Царская область, Алдун",
+    "political_hour": 160,
+    "reputation": 51,
+    "ambitions": 40,
+    "bio": "Родилась в 1988 году (родной город — Алдун).\nПреподавала право.\nМинистр юстиции с 2048 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

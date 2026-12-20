@@ -1,0 +1,62 @@
+{
+    "name": "Лада Стужева Матвеевна",
+    "nickname": null,
+    "year": 50,
+    "position": "head_cb",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -7,
+        "freedom": -1
+    },
+    "money": 84000,
+    "party": "Союз трудящихся",
+    "characteristics": [
+        "clever",
+        "charisma",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 71,
+        "middle-aged": 59,
+        "elderly": 66,
+        "in_power": 76,
+        "poor": 80,
+        "rich": 34
+    },
+    "support": {
+        "media": 48,
+        "oligarchs": 18,
+        "military": 11,
+        "foreign": 17,
+        "religious": 9
+    },
+    "track": 0,
+    "mind": 115,
+    "old_age": 80,
+    "citizenship": [
+        "Чернешская Федерация"
+    ],
+    "place_of_residence": [
+        "Черноводная область, Черноводск"
+    ],
+    "nationality": "чернешец",
+    "location": "Черноводная область, Черноводск",
+    "political_hour": 120,
+    "reputation": 66,
+    "ambitions": 46,
+    "bio": "Родилась в 2003 году (родной город — Черноводск).\nРаботала аналитиком в банке.\nГлава Центробанка с 2041 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

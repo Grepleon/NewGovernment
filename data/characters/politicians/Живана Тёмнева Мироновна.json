@@ -1,0 +1,64 @@
+{
+    "name": "Живана Тёмнева Мироновна",
+    "nickname": null,
+    "year": 58,
+    "position": "ruler",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 7,
+        "freedom": -8
+    },
+    "money": 296000,
+    "party": "Дубовый престол",
+    "characteristics": [
+        "good_health",
+        "vindictiveness",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 40,
+        "middle-aged": 54,
+        "elderly": 80,
+        "in_power": 63,
+        "poor": 34,
+        "rich": 74
+    },
+    "support": {
+        "media": 26,
+        "oligarchs": 81,
+        "military": 74,
+        "foreign": 4,
+        "religious": 38
+    },
+    "track": 9,
+    "mind": 110,
+    "old_age": 80,
+    "citizenship": [
+        "Берендейская Империя"
+    ],
+    "place_of_residence": [
+        "Дубравная область, Берендеево"
+    ],
+    "nationality": "берендей",
+    "location": "Дубравная область, Берендеево",
+    "political_hour": 160,
+    "reputation": 71,
+    "ambitions": 78,
+    "bio": "Родилась в 1995 году (родной город — Берендеево).\nБыла купцом и общественным деятелем, стала лицом нации.\nК власти пришла сплотив лесные княжества под одной короной.\nИмператор с 2043 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Дубравная область, Берендеево": 1.19
+    }
+}

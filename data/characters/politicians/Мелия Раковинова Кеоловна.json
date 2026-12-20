@@ -1,0 +1,64 @@
+{
+    "name": "Мелия Раковинова Кеоловна",
+    "nickname": null,
+    "year": 43,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": 10
+    },
+    "money": 20000,
+    "party": "Прибрежная коалиция",
+    "characteristics": [
+        "poor_health",
+        "lisp_speech",
+        "vindictiveness"
+    ],
+    "popularity": {
+        "youth": 62,
+        "middle-aged": 40,
+        "elderly": 40,
+        "in_power": 38,
+        "poor": 56,
+        "rich": 45
+    },
+    "support": {
+        "media": 49,
+        "oligarchs": 35,
+        "military": 2,
+        "foreign": 52,
+        "religious": 22
+    },
+    "track": 0,
+    "mind": 103,
+    "old_age": 73,
+    "citizenship": [
+        "Фарийская Республика"
+    ],
+    "place_of_residence": [
+        "Восточные острова, Атолловое"
+    ],
+    "nationality": "фариец",
+    "location": "Восточные острова, Атолловое",
+    "political_hour": 120,
+    "reputation": 63,
+    "ambitions": 28,
+    "bio": "Родилась в 2010 году (родной город — Атолловое).\nЗанималась ловлей жемчуга и торговлей.\nМэр с 2045 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Восточные острова, Атолловое": 1.28
+    }
+}

@@ -1,0 +1,63 @@
+{
+    "name": "Диляра Сайгакбаева Арслановна",
+    "nickname": null,
+    "year": 66,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 6,
+        "freedom": -5
+    },
+    "money": 90000,
+    "party": null,
+    "characteristics": [
+        "good_health",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 45,
+        "middle-aged": 63,
+        "elderly": 60,
+        "in_power": 42,
+        "poor": 43,
+        "rich": 59
+    },
+    "support": {
+        "media": 18,
+        "oligarchs": 71,
+        "military": 36,
+        "foreign": 15,
+        "religious": 34
+    },
+    "track": 0,
+    "mind": 108,
+    "old_age": 84,
+    "citizenship": [
+        "Таргутская Конфедерация"
+    ],
+    "place_of_residence": [
+        "Восточные пастбища, Улу-Сарт"
+    ],
+    "nationality": "таргут",
+    "location": "Восточные пастбища, Улу-Сарт",
+    "political_hour": 80,
+    "reputation": 82,
+    "ambitions": 44,
+    "bio": "Родилась в 1987 году (родной город — Улу-Сарт).\nУправляла областным хозяйством.\nГубернатор области с 2040 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Восточные пастбища, Улу-Сарт": 1.17
+    }
+}

@@ -1,0 +1,62 @@
+{
+    "name": "Радомир Метелин Захарович",
+    "nickname": null,
+    "year": 49,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 8,
+        "freedom": -8
+    },
+    "money": 109000,
+    "party": null,
+    "characteristics": [
+        "good_health",
+        "caution",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 28,
+        "middle-aged": 53,
+        "elderly": 66,
+        "in_power": 61,
+        "poor": 28,
+        "rich": 72
+    },
+    "support": {
+        "media": 36,
+        "oligarchs": 82,
+        "military": 45,
+        "foreign": 15,
+        "religious": 54
+    },
+    "track": 0,
+    "mind": 101,
+    "old_age": 80,
+    "citizenship": [
+        "Алдунское Царство"
+    ],
+    "place_of_residence": [
+        "Царская область, Алдун"
+    ],
+    "nationality": "великоземец",
+    "location": "Царская область, Алдун",
+    "political_hour": 80,
+    "reputation": 64,
+    "ambitions": 56,
+    "bio": "Родился в 2004 году (родной город — Алдун).\nМного лет служил послом в соседних странах.\nМинистр иностранных дел с 2041 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

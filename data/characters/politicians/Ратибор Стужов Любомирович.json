@@ -1,0 +1,64 @@
+{
+    "name": "Ратибор Стужов Любомирович",
+    "nickname": null,
+    "year": 47,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": 0
+    },
+    "money": 70000,
+    "party": null,
+    "characteristics": [
+        "caution",
+        "paranoia",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 48,
+        "middle-aged": 42,
+        "elderly": 42,
+        "in_power": 39,
+        "poor": 52,
+        "rich": 51
+    },
+    "support": {
+        "media": 25,
+        "oligarchs": 28,
+        "military": 19,
+        "foreign": 21,
+        "religious": 12
+    },
+    "track": 0,
+    "mind": 102,
+    "old_age": 79,
+    "citizenship": [
+        "Кармирское Нагорье"
+    ],
+    "place_of_residence": [
+        "Нижнее нагорье, Вардаван"
+    ],
+    "nationality": "алдоанец",
+    "location": "Нижнее нагорье, Вардаван",
+    "political_hour": 160,
+    "reputation": 80,
+    "ambitions": 44,
+    "bio": "Родился в 2006 году (родной город — Вардаван).\nСлужил в областной администрации.\nГубернатор области с 2036 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Нижнее нагорье, Вардаван": 1.17
+    }
+}

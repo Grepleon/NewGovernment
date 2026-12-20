@@ -1,0 +1,65 @@
+{
+    "name": "Прохор Медведев Тихонович",
+    "nickname": null,
+    "year": 59,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -5,
+        "freedom": 1
+    },
+    "money": 69000,
+    "party": "Лесное вече",
+    "characteristics": [
+        "lisp_speech",
+        "good_health",
+        "caution",
+        "paranoia"
+    ],
+    "popularity": {
+        "youth": 65,
+        "middle-aged": 57,
+        "elderly": 36,
+        "in_power": 58,
+        "poor": 75,
+        "rich": 35
+    },
+    "support": {
+        "media": 19,
+        "oligarchs": 5,
+        "military": 4,
+        "foreign": 23,
+        "religious": 7
+    },
+    "track": 0,
+    "mind": 105,
+    "old_age": 84,
+    "citizenship": [
+        "Берендейская Империя"
+    ],
+    "place_of_residence": [
+        "Ключевая область, Ключевск"
+    ],
+    "nationality": "берендей",
+    "location": "Ключевая область, Ключевск",
+    "political_hour": 160,
+    "reputation": 62,
+    "ambitions": 35,
+    "bio": "Родился в 1994 году (родной город — Ключевск).\nУправлял областным хозяйством.\nГубернатор области с 2046 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Ключевая область, Ключевск": 1.13
+    }
+}

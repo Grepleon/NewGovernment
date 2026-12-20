@@ -1,0 +1,64 @@
+{
+    "name": "Велимир Корчов Захарович",
+    "nickname": null,
+    "year": 50,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 3,
+        "freedom": -9
+    },
+    "money": 20000,
+    "party": null,
+    "characteristics": [
+        "charisma",
+        "paranoia",
+        "poor_health"
+    ],
+    "popularity": {
+        "youth": 41,
+        "middle-aged": 82,
+        "elderly": 73,
+        "in_power": 51,
+        "poor": 58,
+        "rich": 76
+    },
+    "support": {
+        "media": 60,
+        "oligarchs": 42,
+        "military": 32,
+        "foreign": 0,
+        "religious": 37
+    },
+    "track": 6,
+    "mind": 105,
+    "old_age": 73,
+    "citizenship": [
+        "Берендейская Империя"
+    ],
+    "place_of_residence": [
+        "Смоляная область, Ельники"
+    ],
+    "nationality": "берендей",
+    "location": "Смоляная область, Ельники",
+    "political_hour": 80,
+    "reputation": 68,
+    "ambitions": 39,
+    "bio": "Родился в 2003 году (родной город — Ельники).\nБыл лесничим.\nМэр с 2033 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Смоляная область, Ельники": 1.14
+    }
+}

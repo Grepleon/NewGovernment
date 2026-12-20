@@ -1,0 +1,65 @@
+{
+    "name": "Зарина Бекева Арслановна",
+    "nickname": null,
+    "year": 62,
+    "position": "mayor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": -5
+    },
+    "money": 20000,
+    "party": "Золотой курултай",
+    "characteristics": [
+        "caution",
+        "clever",
+        "vindictiveness",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 30,
+        "middle-aged": 52,
+        "elderly": 50,
+        "in_power": 47,
+        "poor": 38,
+        "rich": 68
+    },
+    "support": {
+        "media": 36,
+        "oligarchs": 40,
+        "military": 30,
+        "foreign": 22,
+        "religious": 42
+    },
+    "track": 1,
+    "mind": 110,
+    "old_age": 82,
+    "citizenship": [
+        "Таргутская Конфедерация"
+    ],
+    "place_of_residence": [
+        "Серебряная степь, Сарыкуль"
+    ],
+    "nationality": "таргут",
+    "location": "Серебряная степь, Сарыкуль",
+    "political_hour": 120,
+    "reputation": 56,
+    "ambitions": 61,
+    "bio": "Родилась в 1991 году (родной город — Сарыкуль).\nРаботала на речных перевозках.\nМэр с 2021 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Серебряная степь, Сарыкуль": 1.28
+    }
+}

@@ -1,0 +1,74 @@
+{
+    "name": "Вольный",
+    "mayor": "Роман Лебединов Глебович",
+    "population": 28,
+    "budget": 37000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 775,
+        "y": 170
+    },
+    "infrastructure": {},
+    "nations": {
+        "Алдоанцы": 0.83,
+        "Нордяне": 0.09,
+        "Вреконы": 0.08
+    },
+    "products": 7000,
+    "geography": {
+        "height": 13,
+        "forests": 0.25,
+        "average_temperature": -11,
+        "purity": 0.85,
+        "resources": {
+            "natural_gas": {
+                "explored": {
+                    "quantity": 1600,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 7429,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 393,
+                    "quality": 1
+                }
+            },
+            "oil": {
+                "explored": {
+                    "quantity": 800,
+                    "quality": 0.71
+                },
+                "unexplored": {
+                    "quantity": 2096,
+                    "quality": 0.71
+                },
+                "extracted": {
+                    "quantity": 39,
+                    "quality": 0.71
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 14102
+                },
+                "extracted": {
+                    "quantity": 1292
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 210
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": -1,
+        "freedom": 10
+    },
+    "autonomy": 25,
+    "": ""
+}

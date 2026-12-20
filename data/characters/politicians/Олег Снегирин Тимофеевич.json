@@ -1,0 +1,63 @@
+{
+    "name": "Олег Снегирин Тимофеевич",
+    "nickname": null,
+    "year": 63,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -1,
+        "freedom": 3
+    },
+    "money": 68000,
+    "party": "Герцогский совет",
+    "characteristics": [
+        "lisp_speech",
+        "caution",
+        "erudition",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 70,
+        "middle-aged": 43,
+        "elderly": 57,
+        "in_power": 50,
+        "poor": 60,
+        "rich": 44
+    },
+    "support": {
+        "media": 43,
+        "oligarchs": 47,
+        "military": 48,
+        "foreign": 23,
+        "religious": 8
+    },
+    "track": 1,
+    "mind": 106,
+    "old_age": 82,
+    "citizenship": [
+        "Алдеция"
+    ],
+    "place_of_residence": [
+        "Герцогская область, Алдеград"
+    ],
+    "nationality": "алдоанец",
+    "location": "Герцогская область, Алдеград",
+    "political_hour": 160,
+    "reputation": 70,
+    "ambitions": 17,
+    "bio": "Родился в 1990 году (родной город — Алдеград).\nСоздавал армию страны с нуля.\nМинистр обороны с 2042 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

@@ -1,0 +1,62 @@
+{
+    "name": "Прохор Холодин Родионович",
+    "nickname": null,
+    "year": 38,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": -5
+    },
+    "money": 53000,
+    "party": "Княжья дружина",
+    "characteristics": [
+        "erudition",
+        "good_health",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 54,
+        "middle-aged": 66,
+        "elderly": 48,
+        "in_power": 49,
+        "poor": 45,
+        "rich": 47
+    },
+    "support": {
+        "media": 58,
+        "oligarchs": 40,
+        "military": 74,
+        "foreign": 24,
+        "religious": 16
+    },
+    "track": 2,
+    "mind": 108,
+    "old_age": 82,
+    "citizenship": [
+        "Алдарское Княжество"
+    ],
+    "place_of_residence": [
+        "Княжеская область, Алдар"
+    ],
+    "nationality": "алдоанец",
+    "location": "Княжеская область, Алдар",
+    "political_hour": 70,
+    "reputation": 83,
+    "ambitions": 43,
+    "bio": "Родился в 2015 году (родной город — Алдар).\nУчаствовал в войне 2034 года на стороне своей страны.\nМинистр обороны с 2050 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

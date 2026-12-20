@@ -1,0 +1,64 @@
+{
+    "name": "Глеб Кузнецев Любомирович",
+    "nickname": null,
+    "year": 55,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 5,
+        "freedom": -8
+    },
+    "money": 56000,
+    "party": null,
+    "characteristics": [
+        "clever",
+        "charisma",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 53,
+        "middle-aged": 72,
+        "elderly": 89,
+        "in_power": 48,
+        "poor": 46,
+        "rich": 65
+    },
+    "support": {
+        "media": 74,
+        "oligarchs": 50,
+        "military": 39,
+        "foreign": 6,
+        "religious": 30
+    },
+    "track": 3,
+    "mind": 110,
+    "old_age": 84,
+    "citizenship": [
+        "Алдавское Ханство"
+    ],
+    "place_of_residence": [
+        "Ханская область, Алдавск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Ханская область, Алдавск",
+    "political_hour": 160,
+    "reputation": 69,
+    "ambitions": 28,
+    "bio": "Родился в 1998 году (родной город — Алдавск).\nУправлял областным хозяйством.\nГубернатор области с 2044 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Ханская область, Алдавск": 1.11
+    }
+}

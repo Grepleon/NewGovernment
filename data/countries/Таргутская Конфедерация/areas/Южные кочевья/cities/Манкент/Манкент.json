@@ -1,0 +1,78 @@
+{
+    "name": "Манкент",
+    "mayor": "Мунира Джигитина Ильдаровна",
+    "population": 90,
+    "budget": 319000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 325,
+        "y": 355
+    },
+    "infrastructure": {},
+    "nations": {
+        "Таргуты": 0.94,
+        "Кармиры": 0.01,
+        "Алдоанцы": 0.01,
+        "Великоземцы": 0.01,
+        "Чернешцы": 0.03
+    },
+    "products": 25000,
+    "geography": {
+        "height": 69,
+        "forests": 0.02,
+        "average_temperature": 13,
+        "purity": 0.85,
+        "resources": {
+            "oil": {
+                "explored": {
+                    "quantity": 650,
+                    "quality": 0.37
+                },
+                "unexplored": {
+                    "quantity": 3406,
+                    "quality": 0.37
+                },
+                "extracted": {
+                    "quantity": 86,
+                    "quality": 0.37
+                }
+            },
+            "uranium": {
+                "explored": {
+                    "quantity": 1800,
+                    "quality": 0.59,
+                    "open-pit_extraction": 0.74
+                },
+                "unexplored": {
+                    "quantity": 9243,
+                    "quality": 0.59,
+                    "open-pit_extraction": 0.74
+                },
+                "extracted": {
+                    "quantity": 181,
+                    "quality": 0.59
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 978
+                },
+                "extracted": {
+                    "quantity": 165
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 760
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 3,
+        "freedom": -1
+    },
+    "autonomy": 25,
+    "": ""
+}

@@ -1,0 +1,62 @@
+{
+    "name": "Семён Лебединев Добрыняович",
+    "nickname": null,
+    "year": 54,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 1,
+        "freedom": -4
+    },
+    "money": 45000,
+    "party": "Княжья дружина",
+    "characteristics": [
+        "charisma",
+        "erudition",
+        "lisp_speech"
+    ],
+    "popularity": {
+        "youth": 56,
+        "middle-aged": 62,
+        "elderly": 80,
+        "in_power": 72,
+        "poor": 60,
+        "rich": 52
+    },
+    "support": {
+        "media": 58,
+        "oligarchs": 47,
+        "military": 15,
+        "foreign": 27,
+        "religious": 28
+    },
+    "track": 0,
+    "mind": 111,
+    "old_age": 79,
+    "citizenship": [
+        "Алдарское Княжество"
+    ],
+    "place_of_residence": [
+        "Княжеская область, Алдар"
+    ],
+    "nationality": "алдоанец",
+    "location": "Княжеская область, Алдар",
+    "political_hour": 60,
+    "reputation": 66,
+    "ambitions": 17,
+    "bio": "Родился в 1999 году (родной город — Алдар).\nБыл председателем профсоюза.\nМинистр социальной политики с 2037 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

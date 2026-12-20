@@ -1,0 +1,92 @@
+{
+    "name": "Тёмный Яр",
+    "mayor": "Семён Орловов Матвеевич",
+    "population": 150,
+    "budget": 575000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 490,
+        "y": 485
+    },
+    "infrastructure": {},
+    "nations": {
+        "Чернешцы": 0.87,
+        "Великоземцы": 0.02,
+        "Мирзаты": 0.11
+    },
+    "products": 37000,
+    "geography": {
+        "height": 85,
+        "forests": 0.3,
+        "average_temperature": 27,
+        "purity": 0.85,
+        "resources": {
+            "oil": {
+                "explored": {
+                    "quantity": 1850,
+                    "quality": 0.42
+                },
+                "unexplored": {
+                    "quantity": 5703,
+                    "quality": 0.42
+                },
+                "extracted": {
+                    "quantity": 208,
+                    "quality": 0.42
+                }
+            },
+            "coal": {
+                "explored": {
+                    "quantity": 2050,
+                    "quality": 0.56,
+                    "open-pit_extraction": 0.45
+                },
+                "unexplored": {
+                    "quantity": 8918,
+                    "quality": 0.56,
+                    "open-pit_extraction": 0.45
+                },
+                "extracted": {
+                    "quantity": 331,
+                    "quality": 0.56
+                }
+            },
+            "iron": {
+                "explored": {
+                    "quantity": 1300,
+                    "quality": 0.71,
+                    "open-pit_extraction": 0.59
+                },
+                "unexplored": {
+                    "quantity": 5880,
+                    "quality": 0.71,
+                    "open-pit_extraction": 0.59
+                },
+                "extracted": {
+                    "quantity": 109,
+                    "quality": 0.71
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 20049
+                },
+                "extracted": {
+                    "quantity": 3543
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 1620
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": -7,
+        "freedom": -1
+    },
+    "autonomy": 25,
+    "": ""
+}

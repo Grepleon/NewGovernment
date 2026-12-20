@@ -1,0 +1,63 @@
+{
+    "name": "Святогор Холодев Романович",
+    "nickname": null,
+    "year": 59,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 6,
+        "freedom": -6
+    },
+    "money": 78000,
+    "party": null,
+    "characteristics": [
+        "good_health",
+        "paranoia",
+        "lisp_speech",
+        "charisma"
+    ],
+    "popularity": {
+        "youth": 63,
+        "middle-aged": 67,
+        "elderly": 65,
+        "in_power": 58,
+        "poor": 50,
+        "rich": 73
+    },
+    "support": {
+        "media": 74,
+        "oligarchs": 89,
+        "military": 32,
+        "foreign": 17,
+        "religious": 44
+    },
+    "track": 0,
+    "mind": 102,
+    "old_age": 84,
+    "citizenship": [
+        "Олдоанская Марка"
+    ],
+    "place_of_residence": [
+        "Пограничная область, Олдоанск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Пограничная область, Олдоанск",
+    "political_hour": 120,
+    "reputation": 72,
+    "ambitions": 49,
+    "bio": "Родился в 1994 году (родной город — Олдоанск).\nРуководил крупной компанией.\nПремьер-министр с 2027 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

@@ -1,0 +1,107 @@
+{
+    "name": "Касим-Шар",
+    "mayor": "Фарид Рашидов Фаридович",
+    "population": 210,
+    "budget": 584000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 615,
+        "y": 570
+    },
+    "infrastructure": {},
+    "nations": {
+        "Мирзаты": 0.97,
+        "Фарийцы": 0.01,
+        "Таргуты": 0.01,
+        "Великоземцы": 0.01
+    },
+    "products": 81000,
+    "geography": {
+        "height": 259,
+        "forests": 0.02,
+        "average_temperature": 33,
+        "purity": 0.85,
+        "resources": {
+            "oil": {
+                "explored": {
+                    "quantity": 150,
+                    "quality": 0.41
+                },
+                "unexplored": {
+                    "quantity": 721,
+                    "quality": 0.41
+                },
+                "extracted": {
+                    "quantity": 27,
+                    "quality": 0.41
+                }
+            },
+            "natural_gas": {
+                "explored": {
+                    "quantity": 1700,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 3970,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 295,
+                    "quality": 1
+                }
+            },
+            "uranium": {
+                "explored": {
+                    "quantity": 3000,
+                    "quality": 0.37,
+                    "open-pit_extraction": 0.73
+                },
+                "unexplored": {
+                    "quantity": 13185,
+                    "quality": 0.37,
+                    "open-pit_extraction": 0.73
+                },
+                "extracted": {
+                    "quantity": 373,
+                    "quality": 0.37
+                }
+            },
+            "gold": {
+                "explored": {
+                    "quantity": 2450,
+                    "quality": 0.69,
+                    "open-pit_extraction": 0.77
+                },
+                "unexplored": {
+                    "quantity": 12329,
+                    "quality": 0.69,
+                    "open-pit_extraction": 0.77
+                },
+                "extracted": {
+                    "quantity": 151,
+                    "quality": 0.69
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 1024
+                },
+                "extracted": {
+                    "quantity": 180
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 1710
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 9,
+        "freedom": -7
+    },
+    "autonomy": 25,
+    "": ""
+}

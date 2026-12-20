@@ -1,0 +1,63 @@
+{
+    "name": "Прохор Осинин Тихонович",
+    "nickname": null,
+    "year": 60,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -5,
+        "freedom": 2
+    },
+    "money": 101000,
+    "party": "Общинный круг",
+    "characteristics": [
+        "vindictiveness",
+        "erudition",
+        "lisp_speech",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 47,
+        "middle-aged": 50,
+        "elderly": 56,
+        "in_power": 46,
+        "poor": 64,
+        "rich": 35
+    },
+    "support": {
+        "media": 47,
+        "oligarchs": 34,
+        "military": 0,
+        "foreign": 25,
+        "religious": 8
+    },
+    "track": 0,
+    "mind": 106,
+    "old_age": 77,
+    "citizenship": [
+        "Алдинский Союз Общин"
+    ],
+    "place_of_residence": [
+        "Общинная область, Алдинск"
+    ],
+    "nationality": "берендей",
+    "location": "Общинная область, Алдинск",
+    "political_hour": 120,
+    "reputation": 65,
+    "ambitions": 34,
+    "bio": "Родился в 1993 году (родной город — Алдинск).\nОкончил экономический факультет и много лет вёл бюджет.\nМинистр финансов с 2030 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

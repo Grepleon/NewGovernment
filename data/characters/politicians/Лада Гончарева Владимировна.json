@@ -1,0 +1,63 @@
+{
+    "name": "Лада Гончарева Владимировна",
+    "nickname": null,
+    "year": 57,
+    "position": "head_cb",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -1,
+        "freedom": 0
+    },
+    "money": 112000,
+    "party": null,
+    "characteristics": [
+        "caution",
+        "poor_health",
+        "lisp_speech",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 46,
+        "middle-aged": 52,
+        "elderly": 57,
+        "in_power": 60,
+        "poor": 58,
+        "rich": 40
+    },
+    "support": {
+        "media": 64,
+        "oligarchs": 33,
+        "military": 6,
+        "foreign": 30,
+        "religious": 13
+    },
+    "track": 0,
+    "mind": 115,
+    "old_age": 70,
+    "citizenship": [
+        "Алдарское Княжество"
+    ],
+    "place_of_residence": [
+        "Княжеская область, Алдар"
+    ],
+    "nationality": "великоземец",
+    "location": "Княжеская область, Алдар",
+    "political_hour": 160,
+    "reputation": 78,
+    "ambitions": 51,
+    "bio": "Родилась в 1996 году (родной город — Алдар).\nРаботала аналитиком в банке.\nГлава Центробанка с 2037 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

@@ -1,0 +1,61 @@
+{
+    "name": "Прохор Горнин Романович",
+    "nickname": null,
+    "year": 52,
+    "position": "deputy",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -5,
+        "freedom": 7
+    },
+    "money": 31000,
+    "party": "Совет мурз",
+    "characteristics": [
+        "stupid",
+        "lisp_speech"
+    ],
+    "popularity": {
+        "youth": 45,
+        "middle-aged": 46,
+        "elderly": 28,
+        "in_power": 35,
+        "poor": 63,
+        "rich": 42
+    },
+    "support": {
+        "media": 33,
+        "oligarchs": 13,
+        "military": 0,
+        "foreign": 33,
+        "religious": 7
+    },
+    "track": 0,
+    "mind": 89,
+    "old_age": 79,
+    "citizenship": [
+        "Алдавское Ханство"
+    ],
+    "place_of_residence": [
+        "Ханская область, Алдавск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Ханская область, Алдавск",
+    "political_hour": 80,
+    "reputation": 74,
+    "ambitions": 67,
+    "bio": "Родился в 2001 году (родной город — Алдавск).\nОрганизовал протесты против властей.\nЛидер партии «Совет мурз».",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

@@ -1,0 +1,79 @@
+{
+    "name": "Берендеево",
+    "mayor": "Велеслава Грибова Бериславовна",
+    "population": 720,
+    "budget": 2834000,
+    "is_capital": true,
+    "is_regional_capital": true,
+    "location": {
+        "x": 840,
+        "y": 315
+    },
+    "infrastructure": {},
+    "nations": {
+        "Берендеи": 0.96,
+        "Великоземцы": 0.02,
+        "Нордяне": 0.01,
+        "Чернешцы": 0.01
+    },
+    "products": 366000,
+    "geography": {
+        "height": 144,
+        "forests": 0.69,
+        "average_temperature": 7,
+        "purity": 0.85,
+        "resources": {
+            "iron": {
+                "explored": {
+                    "quantity": 1500,
+                    "quality": 0.59,
+                    "open-pit_extraction": 0.44
+                },
+                "unexplored": {
+                    "quantity": 3449,
+                    "quality": 0.59,
+                    "open-pit_extraction": 0.44
+                },
+                "extracted": {
+                    "quantity": 295,
+                    "quality": 0.59
+                }
+            },
+            "coal": {
+                "explored": {
+                    "quantity": 850,
+                    "quality": 0.64,
+                    "open-pit_extraction": 0.68
+                },
+                "unexplored": {
+                    "quantity": 5097,
+                    "quality": 0.64,
+                    "open-pit_extraction": 0.68
+                },
+                "extracted": {
+                    "quantity": 85,
+                    "quality": 0.64
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 43609
+                },
+                "extracted": {
+                    "quantity": 9696
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 6780
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 5,
+        "freedom": -4
+    },
+    "autonomy": 25,
+    "": ""
+}

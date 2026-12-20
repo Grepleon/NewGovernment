@@ -1,0 +1,78 @@
+{
+    "name": "Дубравск",
+    "mayor": "Захар Пчелев Прохорович",
+    "population": 180,
+    "budget": 708000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 880,
+        "y": 270
+    },
+    "infrastructure": {},
+    "nations": {
+        "Берендеи": 0.83,
+        "Великоземцы": 0.02,
+        "Нордяне": 0.15
+    },
+    "products": 75000,
+    "geography": {
+        "height": 223,
+        "forests": 0.65,
+        "average_temperature": 2,
+        "purity": 0.85,
+        "resources": {
+            "coal": {
+                "explored": {
+                    "quantity": 2500,
+                    "quality": 0.4,
+                    "open-pit_extraction": 0.56
+                },
+                "unexplored": {
+                    "quantity": 4681,
+                    "quality": 0.4,
+                    "open-pit_extraction": 0.56
+                },
+                "extracted": {
+                    "quantity": 472,
+                    "quality": 0.4
+                }
+            },
+            "iron": {
+                "explored": {
+                    "quantity": 2050,
+                    "quality": 0.93,
+                    "open-pit_extraction": 0.35
+                },
+                "unexplored": {
+                    "quantity": 5364,
+                    "quality": 0.93,
+                    "open-pit_extraction": 0.35
+                },
+                "extracted": {
+                    "quantity": 432,
+                    "quality": 0.93
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 29986
+                },
+                "extracted": {
+                    "quantity": 5995
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 2150
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 7,
+        "freedom": -6
+    },
+    "autonomy": 25,
+    "": ""
+}

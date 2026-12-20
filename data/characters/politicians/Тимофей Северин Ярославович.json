@@ -1,0 +1,62 @@
+{
+    "name": "Тимофей Северин Ярославович",
+    "nickname": null,
+    "year": 37,
+    "position": "deputy",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": 2
+    },
+    "money": 30000,
+    "party": "Частники",
+    "characteristics": [
+        "caution",
+        "clever",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 55,
+        "middle-aged": 62,
+        "elderly": 40,
+        "in_power": 25,
+        "poor": 44,
+        "rich": 70
+    },
+    "support": {
+        "media": 29,
+        "oligarchs": 66,
+        "military": 11,
+        "foreign": 36,
+        "religious": 31
+    },
+    "track": 0,
+    "mind": 110,
+    "old_age": 81,
+    "citizenship": [
+        "Алдинский Союз Общин"
+    ],
+    "place_of_residence": [
+        "Общинная область, Алдинск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Общинная область, Алдинск",
+    "political_hour": 160,
+    "reputation": 82,
+    "ambitions": 39,
+    "bio": "Родился в 2016 году (родной город — Алдинск).\nОрганизовал протесты против властей.\nЛидер партии «Частники».",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

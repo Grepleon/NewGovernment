@@ -1,0 +1,62 @@
+{
+    "name": "Ингвар Нильссен Олафович",
+    "nickname": null,
+    "year": 44,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -2,
+        "freedom": 7
+    },
+    "money": 84000,
+    "party": "Ледяной тинг",
+    "characteristics": [
+        "lisp_speech",
+        "poor_health",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 73,
+        "middle-aged": 41,
+        "elderly": 50,
+        "in_power": 47,
+        "poor": 60,
+        "rich": 55
+    },
+    "support": {
+        "media": 32,
+        "oligarchs": 53,
+        "military": 16,
+        "foreign": 51,
+        "religious": 5
+    },
+    "track": 4,
+    "mind": 114,
+    "old_age": 70,
+    "citizenship": [
+        "Нордянский Союз"
+    ],
+    "place_of_residence": [
+        "Фьордовая область, Северный Фьорд"
+    ],
+    "nationality": "нордянин",
+    "location": "Фьордовая область, Северный Фьорд",
+    "political_hour": 70,
+    "reputation": 83,
+    "ambitions": 30,
+    "bio": "Родился в 2009 году (родной город — Северный Фьорд).\nБыл следователем по особо важным делам.\nМинистр внутренних дел с 2040 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

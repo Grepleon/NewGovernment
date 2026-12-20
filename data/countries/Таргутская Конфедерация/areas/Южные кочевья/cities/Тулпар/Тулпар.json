@@ -1,0 +1,75 @@
+{
+    "name": "Тулпар",
+    "mayor": "Рустам Алтынев Тимурович",
+    "population": 180,
+    "budget": 486000,
+    "is_capital": false,
+    "is_regional_capital": true,
+    "location": {
+        "x": 385,
+        "y": 385
+    },
+    "infrastructure": {},
+    "nations": {
+        "Таргуты": 0.77,
+        "Чернешцы": 0.23
+    },
+    "products": 46000,
+    "geography": {
+        "height": 295,
+        "forests": 0.06,
+        "average_temperature": 16,
+        "purity": 0.85,
+        "resources": {
+            "coal": {
+                "explored": {
+                    "quantity": 1700,
+                    "quality": 0.46,
+                    "open-pit_extraction": 0.99
+                },
+                "unexplored": {
+                    "quantity": 8413,
+                    "quality": 0.46,
+                    "open-pit_extraction": 0.99
+                },
+                "extracted": {
+                    "quantity": 364,
+                    "quality": 0.46
+                }
+            },
+            "natural_gas": {
+                "explored": {
+                    "quantity": 50,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 318,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 8,
+                    "quality": 1
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 2693
+                },
+                "extracted": {
+                    "quantity": 425
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 1090
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 0,
+        "freedom": -4
+    },
+    "autonomy": 25,
+    "": ""
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Алдунское Царство",
+  "name_capital": "Алдун",
+  "areas": [
+    "Царская область"
+  ],
+  "officials": {
+    "ruler": "Велена Дубровина Милошовна",
+    "ministry_of_finance": "Алёна Кремнова Матвеевна",
+    "ministry_of_internal_affairs": "Ярослав Бондаров Владимирович",
+    "ministry_of_foreign_affairs": "Радомир Метелин Захарович",
+    "ministry_of_defence": "Милош Заречнов Станиславович",
+    "ministry_of_social_policy": "Роман Снегиров Миронович",
+    "ministry_of_justice": "Ингрид Эриксен Ингваровна",
+    "prime_minister": "Алёна Ястребова Ярославовна",
+    "head_of_cb": "Мстислав Стрельцев Тимофеевич"
+  },
+  "budget": 53000000,
+  "costs": {},
+  "color": "#e678e6",
+  "falsifications": {
+    "ruler": 1.5,
+    "ruling_party": 1.4
+  },
+  "next_vote": "09:00 19.2.2056"
+}

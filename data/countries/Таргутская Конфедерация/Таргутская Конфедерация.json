@@ -1,0 +1,28 @@
+{
+  "name": "Таргутская Конфедерация",
+  "name_capital": "Ак-Тарган",
+  "areas": [
+    "Серебряная степь",
+    "Восточные пастбища",
+    "Южные кочевья"
+  ],
+  "officials": {
+    "ruler": "Вадим Луговев Богданович",
+    "ministry_of_finance": "Мунира Тулпарева Касымовна",
+    "ministry_of_internal_affairs": "Тимур Булгаров Касымович",
+    "ministry_of_foreign_affairs": "Сабира Улуина Тимуровна",
+    "ministry_of_defence": "Темир Тохтамбаев Азатович",
+    "ministry_of_social_policy": "Алтын Акбаева Ильдаровна",
+    "ministry_of_justice": "Рустам Джигитев Муратович",
+    "prime_minister": "Азат Сайгаков Азатович",
+    "head_of_cb": "Ануш Ашотянц Тиграновна"
+  },
+  "budget": 507000000,
+  "costs": {},
+  "color": "#cda064",
+  "falsifications": {
+    "ruler": 1.2,
+    "ruling_party": 1.1
+  },
+  "next_vote": "09:00 11.8.2057"
+}

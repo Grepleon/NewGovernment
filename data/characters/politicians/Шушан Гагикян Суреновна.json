@@ -1,0 +1,63 @@
+{
+    "name": "Шушан Гагикян Суреновна",
+    "nickname": null,
+    "year": 63,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -3,
+        "freedom": 6
+    },
+    "money": 65000,
+    "party": "Алдонская лига",
+    "characteristics": [
+        "generosity",
+        "charisma",
+        "caution",
+        "vindictiveness"
+    ],
+    "popularity": {
+        "youth": 77,
+        "middle-aged": 72,
+        "elderly": 44,
+        "in_power": 68,
+        "poor": 81,
+        "rich": 54
+    },
+    "support": {
+        "media": 52,
+        "oligarchs": 29,
+        "military": 0,
+        "foreign": 43,
+        "religious": 6
+    },
+    "track": 0,
+    "mind": 106,
+    "old_age": 82,
+    "citizenship": [
+        "Алдонская Республика"
+    ],
+    "place_of_residence": [
+        "Алдонская земля, Алдон"
+    ],
+    "nationality": "кармир",
+    "location": "Алдонская земля, Алдон",
+    "political_hour": 60,
+    "reputation": 79,
+    "ambitions": 21,
+    "bio": "Родилась в 1990 году (родной город — Алдон).\nПрошла путь от чиновника до главы правительства.\nПремьер-министр с 2036 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

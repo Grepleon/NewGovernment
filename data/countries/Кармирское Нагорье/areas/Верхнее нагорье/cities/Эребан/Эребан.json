@@ -1,0 +1,111 @@
+{
+    "name": "Эребан",
+    "mayor": "Мариам Варданян Ашотовна",
+    "population": 260,
+    "budget": 806000,
+    "is_capital": true,
+    "is_regional_capital": true,
+    "location": {
+        "x": 400,
+        "y": 150
+    },
+    "infrastructure": {},
+    "nations": {
+        "Кармиры": 0.86,
+        "Таргуты": 0.01,
+        "Алдоанцы": 0.12,
+        "Великоземцы": 0.01
+    },
+    "products": 246000,
+    "geography": {
+        "height": 2194,
+        "forests": 0.28,
+        "average_temperature": -22,
+        "purity": 0.85,
+        "resources": {
+            "iron": {
+                "explored": {
+                    "quantity": 150,
+                    "quality": 0.36,
+                    "open-pit_extraction": 0.55
+                },
+                "unexplored": {
+                    "quantity": 1140,
+                    "quality": 0.36,
+                    "open-pit_extraction": 0.55
+                },
+                "extracted": {
+                    "quantity": 8,
+                    "quality": 0.36
+                }
+            },
+            "coal": {
+                "explored": {
+                    "quantity": 1100,
+                    "quality": 0.42,
+                    "open-pit_extraction": 0.71
+                },
+                "unexplored": {
+                    "quantity": 2348,
+                    "quality": 0.42,
+                    "open-pit_extraction": 0.71
+                },
+                "extracted": {
+                    "quantity": 62,
+                    "quality": 0.42
+                }
+            },
+            "rare_earths": {
+                "explored": {
+                    "quantity": 2250,
+                    "quality": 0.89,
+                    "open-pit_extraction": 0.96
+                },
+                "unexplored": {
+                    "quantity": 5494,
+                    "quality": 0.89,
+                    "open-pit_extraction": 0.96
+                },
+                "extracted": {
+                    "quantity": 511,
+                    "quality": 0.89
+                }
+            },
+            "gems": {
+                "explored": {
+                    "quantity": 2050,
+                    "quality": 0.78,
+                    "open-pit_extraction": 0.95
+                },
+                "unexplored": {
+                    "quantity": 6428,
+                    "quality": 0.78,
+                    "open-pit_extraction": 0.95
+                },
+                "extracted": {
+                    "quantity": 105,
+                    "quality": 0.78
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 11365
+                },
+                "extracted": {
+                    "quantity": 1556
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 2990
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": -2,
+        "freedom": 3
+    },
+    "autonomy": 25,
+    "": ""
+}

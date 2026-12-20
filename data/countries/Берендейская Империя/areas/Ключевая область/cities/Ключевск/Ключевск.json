@@ -1,0 +1,93 @@
+{
+    "name": "Ключевск",
+    "mayor": "Радмила Глухарина Станиславовна",
+    "population": 200,
+    "budget": 354000,
+    "is_capital": false,
+    "is_regional_capital": true,
+    "location": {
+        "x": 920,
+        "y": 335
+    },
+    "infrastructure": {},
+    "nations": {
+        "Берендеи": 0.96,
+        "Великоземцы": 0.02,
+        "Нордяне": 0.01,
+        "Чернешцы": 0.01
+    },
+    "products": 95000,
+    "geography": {
+        "height": 139,
+        "forests": 0.25,
+        "average_temperature": 11,
+        "purity": 0.85,
+        "resources": {
+            "natural_gas": {
+                "explored": {
+                    "quantity": 2250,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 9405,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 405,
+                    "quality": 1
+                }
+            },
+            "iron": {
+                "explored": {
+                    "quantity": 400,
+                    "quality": 0.79,
+                    "open-pit_extraction": 0.27
+                },
+                "unexplored": {
+                    "quantity": 2143,
+                    "quality": 0.79,
+                    "open-pit_extraction": 0.27
+                },
+                "extracted": {
+                    "quantity": 53,
+                    "quality": 0.79
+                }
+            },
+            "coal": {
+                "explored": {
+                    "quantity": 1750,
+                    "quality": 0.51,
+                    "open-pit_extraction": 0.56
+                },
+                "unexplored": {
+                    "quantity": 8904,
+                    "quality": 0.51,
+                    "open-pit_extraction": 0.56
+                },
+                "extracted": {
+                    "quantity": 43,
+                    "quality": 0.51
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 13858
+                },
+                "extracted": {
+                    "quantity": 3130
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 1110
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 7,
+        "freedom": -4
+    },
+    "autonomy": 25,
+    "": ""
+}

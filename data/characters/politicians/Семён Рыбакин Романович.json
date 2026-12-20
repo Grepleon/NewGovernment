@@ -1,0 +1,61 @@
+{
+    "name": "Семён Рыбакин Романович",
+    "nickname": null,
+    "year": 43,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 5,
+        "freedom": -2
+    },
+    "money": 52000,
+    "party": "Пограничная стража",
+    "characteristics": [
+        "lisp_speech",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 47,
+        "middle-aged": 59,
+        "elderly": 62,
+        "in_power": 61,
+        "poor": 45,
+        "rich": 70
+    },
+    "support": {
+        "media": 50,
+        "oligarchs": 73,
+        "military": 21,
+        "foreign": 38,
+        "religious": 41
+    },
+    "track": 0,
+    "mind": 103,
+    "old_age": 82,
+    "citizenship": [
+        "Олдоанская Марка"
+    ],
+    "place_of_residence": [
+        "Пограничная область, Олдоанск"
+    ],
+    "nationality": "великоземец",
+    "location": "Пограничная область, Олдоанск",
+    "political_hour": 80,
+    "reputation": 61,
+    "ambitions": 45,
+    "bio": "Родился в 2010 году (родной город — Олдоанск).\nМного лет служил послом в соседних странах.\nМинистр иностранных дел с 2040 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

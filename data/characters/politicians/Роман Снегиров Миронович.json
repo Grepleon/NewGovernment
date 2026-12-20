@@ -1,0 +1,63 @@
+{
+    "name": "Роман Снегиров Миронович",
+    "nickname": null,
+    "year": 62,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 5,
+        "freedom": -7
+    },
+    "money": 49000,
+    "party": "Царская воля",
+    "characteristics": [
+        "erudition",
+        "poor_health",
+        "generosity",
+        "lisp_speech"
+    ],
+    "popularity": {
+        "youth": 31,
+        "middle-aged": 44,
+        "elderly": 60,
+        "in_power": 54,
+        "poor": 37,
+        "rich": 75
+    },
+    "support": {
+        "media": 46,
+        "oligarchs": 85,
+        "military": 40,
+        "foreign": 17,
+        "religious": 44
+    },
+    "track": 0,
+    "mind": 112,
+    "old_age": 71,
+    "citizenship": [
+        "Алдунское Царство"
+    ],
+    "place_of_residence": [
+        "Царская область, Алдун"
+    ],
+    "nationality": "алдоанец",
+    "location": "Царская область, Алдун",
+    "political_hour": 80,
+    "reputation": 82,
+    "ambitions": 47,
+    "bio": "Родился в 1991 году (родной город — Алдун).\nРаботал врачом в сельской больнице.\nМинистр социальной политики с 2027 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

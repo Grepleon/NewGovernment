@@ -1,0 +1,27 @@
+{
+  "name": "Нордянский Союз",
+  "name_capital": "Северный Фьорд",
+  "areas": [
+    "Фьордовая область",
+    "Ледяная область"
+  ],
+  "officials": {
+    "ruler": "Торвальд Сигурсон Бьорнович",
+    "ministry_of_finance": "Свен Рагнарсон Гуннарович",
+    "ministry_of_internal_affairs": "Ингвар Нильссен Олафович",
+    "ministry_of_foreign_affairs": "Гуннар Ларссон Эрикович",
+    "ministry_of_defence": "Бьорн Хальварсен Олафович",
+    "ministry_of_social_policy": "Олаф Свенсен Гуннарович",
+    "ministry_of_justice": "Милена Ветрева Родионовна",
+    "prime_minister": "Олаф Нильссон Эрикович",
+    "head_of_cb": "Харальд Харальдсен Олафович"
+  },
+  "budget": 137000000,
+  "costs": {},
+  "color": "#aae6ff",
+  "falsifications": {
+    "ruler": 1.05,
+    "ruling_party": 1.02
+  },
+  "next_vote": "09:00 15.9.2058"
+}

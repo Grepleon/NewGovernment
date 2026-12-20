@@ -1,0 +1,63 @@
+{
+    "name": "Захар Вьюгев Добрыняович",
+    "nickname": null,
+    "year": 60,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -3,
+        "freedom": 3
+    },
+    "money": 73000,
+    "party": "Алдонская лига",
+    "characteristics": [
+        "caution",
+        "clever",
+        "charisma",
+        "vindictiveness"
+    ],
+    "popularity": {
+        "youth": 61,
+        "middle-aged": 60,
+        "elderly": 63,
+        "in_power": 70,
+        "poor": 67,
+        "rich": 58
+    },
+    "support": {
+        "media": 74,
+        "oligarchs": 48,
+        "military": 35,
+        "foreign": 34,
+        "religious": 0
+    },
+    "track": 1,
+    "mind": 112,
+    "old_age": 82,
+    "citizenship": [
+        "Алдонская Республика"
+    ],
+    "place_of_residence": [
+        "Алдонская земля, Алдон"
+    ],
+    "nationality": "алдоанец",
+    "location": "Алдонская земля, Алдон",
+    "political_hour": 60,
+    "reputation": 54,
+    "ambitions": 38,
+    "bio": "Родился в 1993 году (родной город — Алдон).\nУчаствовал в войне 2034 года на стороне своей страны.\nМинистр обороны с 2029 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

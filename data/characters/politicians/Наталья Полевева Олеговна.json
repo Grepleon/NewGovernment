@@ -1,0 +1,64 @@
+{
+    "name": "Наталья Полевева Олеговна",
+    "nickname": null,
+    "year": 51,
+    "position": "governor",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -4,
+        "freedom": 3
+    },
+    "money": 67000,
+    "party": "Алдонская лига",
+    "characteristics": [
+        "generosity",
+        "caution",
+        "poor_health"
+    ],
+    "popularity": {
+        "youth": 55,
+        "middle-aged": 65,
+        "elderly": 43,
+        "in_power": 47,
+        "poor": 72,
+        "rich": 37
+    },
+    "support": {
+        "media": 37,
+        "oligarchs": 28,
+        "military": 0,
+        "foreign": 39,
+        "religious": 15
+    },
+    "track": 0,
+    "mind": 107,
+    "old_age": 70,
+    "citizenship": [
+        "Алдонская Республика"
+    ],
+    "place_of_residence": [
+        "Алдонская земля, Алдон"
+    ],
+    "nationality": "алдоанец",
+    "location": "Алдонская земля, Алдон",
+    "political_hour": 70,
+    "reputation": 71,
+    "ambitions": 55,
+    "bio": "Родилась в 2002 году (родной город — Алдон).\nБыла директором крупного предприятия.\nГубернатор области с 2039 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Алдонская земля, Алдон": 1.11
+    }
+}

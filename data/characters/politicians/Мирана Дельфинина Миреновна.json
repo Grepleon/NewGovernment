@@ -1,0 +1,63 @@
+{
+    "name": "Мирана Дельфинина Миреновна",
+    "nickname": null,
+    "year": 53,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": 6
+    },
+    "money": 99000,
+    "party": "Прибрежная коалиция",
+    "characteristics": [
+        "erudition",
+        "charisma",
+        "good_health",
+        "lisp_speech"
+    ],
+    "popularity": {
+        "youth": 81,
+        "middle-aged": 74,
+        "elderly": 51,
+        "in_power": 67,
+        "poor": 50,
+        "rich": 50
+    },
+    "support": {
+        "media": 66,
+        "oligarchs": 41,
+        "military": 7,
+        "foreign": 47,
+        "religious": 3
+    },
+    "track": 0,
+    "mind": 108,
+    "old_age": 81,
+    "citizenship": [
+        "Фарийская Республика"
+    ],
+    "place_of_residence": [
+        "Западные острова, Порт-Фар"
+    ],
+    "nationality": "фариец",
+    "location": "Западные острова, Порт-Фар",
+    "political_hour": 120,
+    "reputation": 71,
+    "ambitions": 16,
+    "bio": "Родилась в 2000 году (родной город — Порт-Фар).\nБыла председателем профсоюза.\nМинистр социальной политики с 2043 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

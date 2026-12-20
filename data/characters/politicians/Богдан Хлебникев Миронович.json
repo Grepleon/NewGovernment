@@ -1,0 +1,63 @@
+{
+    "name": "Богдан Хлебникев Миронович",
+    "nickname": null,
+    "year": 52,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -3,
+        "freedom": 6
+    },
+    "money": 90000,
+    "party": "Алдонская лига",
+    "characteristics": [
+        "clever",
+        "lisp_speech",
+        "paranoia",
+        "good_health"
+    ],
+    "popularity": {
+        "youth": 50,
+        "middle-aged": 45,
+        "elderly": 53,
+        "in_power": 65,
+        "poor": 54,
+        "rich": 52
+    },
+    "support": {
+        "media": 45,
+        "oligarchs": 33,
+        "military": 21,
+        "foreign": 39,
+        "religious": 0
+    },
+    "track": 0,
+    "mind": 116,
+    "old_age": 83,
+    "citizenship": [
+        "Алдонская Республика"
+    ],
+    "place_of_residence": [
+        "Алдонская земля, Алдон"
+    ],
+    "nationality": "алдоанец",
+    "location": "Алдонская земля, Алдон",
+    "political_hour": 60,
+    "reputation": 73,
+    "ambitions": 51,
+    "bio": "Родился в 2001 году (родной город — Алдон).\nКомандовал внутренними войсками.\nМинистр внутренних дел с 2043 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

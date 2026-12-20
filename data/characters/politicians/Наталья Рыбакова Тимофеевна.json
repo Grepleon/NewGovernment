@@ -1,0 +1,62 @@
+{
+    "name": "Наталья Рыбакова Тимофеевна",
+    "nickname": null,
+    "year": 41,
+    "position": "deputy",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": 4
+    },
+    "money": 20000,
+    "party": "Чернешские либералы",
+    "characteristics": [
+        "good_health",
+        "erudition",
+        "caution"
+    ],
+    "popularity": {
+        "youth": 59,
+        "middle-aged": 44,
+        "elderly": 36,
+        "in_power": 25,
+        "poor": 44,
+        "rich": 62
+    },
+    "support": {
+        "media": 47,
+        "oligarchs": 37,
+        "military": 15,
+        "foreign": 41,
+        "religious": 17
+    },
+    "track": 0,
+    "mind": 110,
+    "old_age": 84,
+    "citizenship": [
+        "Чернешская Федерация"
+    ],
+    "place_of_residence": [
+        "Черноводная область, Черноводск"
+    ],
+    "nationality": "чернешец",
+    "location": "Черноводная область, Черноводск",
+    "political_hour": 120,
+    "reputation": 66,
+    "ambitions": 61,
+    "bio": "Родилась в 2012 году (родной город — Черноводск).\nВела независимую газету.\nЛидер партии «Чернешские либералы».",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

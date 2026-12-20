@@ -1,0 +1,28 @@
+{
+  "name": "Мирзатский Эмират",
+  "name_capital": "Аль-Мирзат",
+  "areas": [
+    "Столичный вилайет",
+    "Песчаный вилайет",
+    "Прибрежный вилайет"
+  ],
+  "officials": {
+    "ruler": "Назар Сафиади Идрисович",
+    "ministry_of_finance": "Темир Башов Арсланович",
+    "ministry_of_internal_affairs": "Темир Кырымбаев Касымович",
+    "ministry_of_foreign_affairs": "Карим Маликин Идрисович",
+    "ministry_of_defence": "Рашид Рашидин Рашидович",
+    "ministry_of_social_policy": "Назар Хасанов Рашидович",
+    "ministry_of_justice": "Назира Халидова Хасановна",
+    "prime_minister": "Рашид Сафиов Идрисович",
+    "head_of_cb": "Фарид Идрисов Рашидович"
+  },
+  "budget": 594000000,
+  "costs": {},
+  "color": "#ffc850",
+  "falsifications": {
+    "ruler": 1.45,
+    "ruling_party": 1.35
+  },
+  "next_vote": "09:00 22.6.2056"
+}

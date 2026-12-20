@@ -1,0 +1,73 @@
+{
+    "name": "Алдор",
+    "mayor": "Елена Рябинина Тимофеевна",
+    "population": 40,
+    "budget": 316000,
+    "is_capital": true,
+    "is_regional_capital": true,
+    "location": {
+        "x": 770,
+        "y": 125
+    },
+    "infrastructure": {},
+    "nations": {
+        "Алдоанцы": 0.96,
+        "Нордяне": 0.04
+    },
+    "products": 20000,
+    "geography": {
+        "height": 3,
+        "forests": 0.31,
+        "average_temperature": -17,
+        "purity": 0.85,
+        "resources": {
+            "natural_gas": {
+                "explored": {
+                    "quantity": 350,
+                    "quality": 1
+                },
+                "unexplored": {
+                    "quantity": 2252,
+                    "quality": 1
+                },
+                "extracted": {
+                    "quantity": 12,
+                    "quality": 1
+                }
+            },
+            "oil": {
+                "explored": {
+                    "quantity": 650,
+                    "quality": 0.87
+                },
+                "unexplored": {
+                    "quantity": 2241,
+                    "quality": 0.87
+                },
+                "extracted": {
+                    "quantity": 36,
+                    "quality": 0.87
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 12685
+                },
+                "extracted": {
+                    "quantity": 2793
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 330
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": -2,
+        "freedom": 7
+    },
+    "autonomy": 25,
+    "": ""
+}

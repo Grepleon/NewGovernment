@@ -1,0 +1,92 @@
+{
+    "name": "Угольный",
+    "mayor": "Добрыня Бобрин Вадимович",
+    "population": 120,
+    "budget": 165000,
+    "is_capital": false,
+    "is_regional_capital": false,
+    "location": {
+        "x": 385,
+        "y": 475
+    },
+    "infrastructure": {},
+    "nations": {
+        "Чернешцы": 0.94,
+        "Великоземцы": 0.02,
+        "Таргуты": 0.04
+    },
+    "products": 27000,
+    "geography": {
+        "height": 111,
+        "forests": 0.29,
+        "average_temperature": 26,
+        "purity": 0.85,
+        "resources": {
+            "coal": {
+                "explored": {
+                    "quantity": 1450,
+                    "quality": 0.88,
+                    "open-pit_extraction": 0.48
+                },
+                "unexplored": {
+                    "quantity": 4597,
+                    "quality": 0.88,
+                    "open-pit_extraction": 0.48
+                },
+                "extracted": {
+                    "quantity": 120,
+                    "quality": 0.88
+                }
+            },
+            "iron": {
+                "explored": {
+                    "quantity": 1300,
+                    "quality": 0.38,
+                    "open-pit_extraction": 0.62
+                },
+                "unexplored": {
+                    "quantity": 5131,
+                    "quality": 0.38,
+                    "open-pit_extraction": 0.62
+                },
+                "extracted": {
+                    "quantity": 160,
+                    "quality": 0.38
+                }
+            },
+            "oil": {
+                "explored": {
+                    "quantity": 750,
+                    "quality": 0.87
+                },
+                "unexplored": {
+                    "quantity": 2881,
+                    "quality": 0.87
+                },
+                "extracted": {
+                    "quantity": 73,
+                    "quality": 0.87
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 15568
+                },
+                "extracted": {
+                    "quantity": 1654
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 1190
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": -7,
+        "freedom": -5
+    },
+    "autonomy": 25,
+    "": ""
+}

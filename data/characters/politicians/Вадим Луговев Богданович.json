@@ -1,0 +1,65 @@
+{
+    "name": "Вадим Луговев Богданович",
+    "nickname": null,
+    "year": 70,
+    "position": "ruler",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": -3
+    },
+    "money": 412000,
+    "party": "Золотой курултай",
+    "characteristics": [
+        "vindictiveness",
+        "caution",
+        "poor_health",
+        "generosity"
+    ],
+    "popularity": {
+        "youth": 43,
+        "middle-aged": 60,
+        "elderly": 42,
+        "in_power": 70,
+        "poor": 50,
+        "rich": 54
+    },
+    "support": {
+        "media": 50,
+        "oligarchs": 55,
+        "military": 48,
+        "foreign": 29,
+        "religious": 27
+    },
+    "track": 0,
+    "mind": 105,
+    "old_age": 74,
+    "citizenship": [
+        "Таргутская Конфедерация"
+    ],
+    "place_of_residence": [
+        "Серебряная степь, Ак-Тарган"
+    ],
+    "nationality": "алдоанец",
+    "location": "Серебряная степь, Ак-Тарган",
+    "political_hour": 50,
+    "reputation": 70,
+    "ambitions": 46,
+    "bio": "Родился в 1983 году (родной город — Ак-Тарган).\nБыл купцом и общественным деятелем, стал лицом нации.\nК власти пришёл объединив степные племена после распада соседних держав.\nКаган с 2034 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Серебряная степь, Ак-Тарган": 1.08
+    }
+}

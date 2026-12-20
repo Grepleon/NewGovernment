@@ -1,0 +1,62 @@
+{
+    "name": "Темир Кырымбаев Касымович",
+    "nickname": null,
+    "year": 38,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 6,
+        "freedom": -10
+    },
+    "money": 62000,
+    "party": null,
+    "characteristics": [
+        "erudition",
+        "good_health",
+        "charisma"
+    ],
+    "popularity": {
+        "youth": 29,
+        "middle-aged": 81,
+        "elderly": 87,
+        "in_power": 54,
+        "poor": 33,
+        "rich": 81
+    },
+    "support": {
+        "media": 66,
+        "oligarchs": 72,
+        "military": 62,
+        "foreign": 9,
+        "religious": 52
+    },
+    "track": 0,
+    "mind": 110,
+    "old_age": 80,
+    "citizenship": [
+        "Мирзатский Эмират"
+    ],
+    "place_of_residence": [
+        "Столичный вилайет, Аль-Мирзат"
+    ],
+    "nationality": "таргут",
+    "location": "Столичный вилайет, Аль-Мирзат",
+    "political_hour": 60,
+    "reputation": 56,
+    "ambitions": 29,
+    "bio": "Родился в 2015 году (родной город — Аль-Мирзат).\nРуководил службой безопасности порта.\nМинистр внутренних дел с 2050 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

@@ -1,0 +1,64 @@
+{
+    "name": "Салим Маликади Рашидович",
+    "nickname": null,
+    "year": 63,
+    "position": "ruler",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 2,
+        "freedom": 9
+    },
+    "money": 300000,
+    "party": "Прибрежная коалиция",
+    "characteristics": [
+        "erudition",
+        "vindictiveness",
+        "poor_health"
+    ],
+    "popularity": {
+        "youth": 68,
+        "middle-aged": 62,
+        "elderly": 21,
+        "in_power": 65,
+        "poor": 32,
+        "rich": 53
+    },
+    "support": {
+        "media": 27,
+        "oligarchs": 61,
+        "military": 20,
+        "foreign": 39,
+        "religious": 25
+    },
+    "track": 0,
+    "mind": 114,
+    "old_age": 70,
+    "citizenship": [
+        "Фарийская Республика"
+    ],
+    "place_of_residence": [
+        "Западные острова, Порт-Фар"
+    ],
+    "nationality": "мирзат",
+    "location": "Западные острова, Порт-Фар",
+    "political_hour": 120,
+    "reputation": 62,
+    "ambitions": 55,
+    "bio": "Родился в 1990 году (родной город — Порт-Фар).\nБыл купцом и общественным деятелем, стал лицом нации.\nК власти пришёл после отделения от материковых государств.\nПрезидент с 2042 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {
+        "Западные острова, Порт-Фар": 1.1
+    }
+}

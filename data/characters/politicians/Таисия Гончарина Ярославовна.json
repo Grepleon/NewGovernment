@@ -1,0 +1,62 @@
+{
+    "name": "Таисия Гончарина Ярославовна",
+    "nickname": null,
+    "year": 40,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 5,
+        "freedom": -8
+    },
+    "money": 57000,
+    "party": null,
+    "characteristics": [
+        "erudition",
+        "generosity",
+        "charisma"
+    ],
+    "popularity": {
+        "youth": 36,
+        "middle-aged": 70,
+        "elderly": 64,
+        "in_power": 64,
+        "poor": 55,
+        "rich": 60
+    },
+    "support": {
+        "media": 64,
+        "oligarchs": 63,
+        "military": 62,
+        "foreign": 13,
+        "religious": 49
+    },
+    "track": 0,
+    "mind": 111,
+    "old_age": 81,
+    "citizenship": [
+        "Берендейская Империя"
+    ],
+    "place_of_residence": [
+        "Дубравная область, Берендеево"
+    ],
+    "nationality": "чернешец",
+    "location": "Дубравная область, Берендеево",
+    "political_hour": 120,
+    "reputation": 82,
+    "ambitions": 54,
+    "bio": "Родилась в 2013 году (родной город — Берендеево).\nБыла следователем по особо важным делам.\nМинистр внутренних дел с 2050 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

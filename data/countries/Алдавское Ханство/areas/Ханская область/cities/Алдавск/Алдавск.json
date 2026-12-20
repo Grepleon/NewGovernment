@@ -1,0 +1,77 @@
+{
+    "name": "Алдавск",
+    "mayor": "Добрыня Щукин Игоревич",
+    "population": 60,
+    "budget": 206000,
+    "is_capital": true,
+    "is_regional_capital": true,
+    "location": {
+        "x": 580,
+        "y": 120
+    },
+    "infrastructure": {},
+    "nations": {
+        "Алдоанцы": 0.99,
+        "Таргуты": 0.01
+    },
+    "products": 25000,
+    "geography": {
+        "height": 127,
+        "forests": 0.23,
+        "average_temperature": -18,
+        "purity": 0.85,
+        "resources": {
+            "gold": {
+                "explored": {
+                    "quantity": 400,
+                    "quality": 0.85,
+                    "open-pit_extraction": 0.96
+                },
+                "unexplored": {
+                    "quantity": 1999,
+                    "quality": 0.85,
+                    "open-pit_extraction": 0.96
+                },
+                "extracted": {
+                    "quantity": 64,
+                    "quality": 0.85
+                }
+            },
+            "gems": {
+                "explored": {
+                    "quantity": 1500,
+                    "quality": 0.73,
+                    "open-pit_extraction": 0.75
+                },
+                "unexplored": {
+                    "quantity": 6291,
+                    "quality": 0.73,
+                    "open-pit_extraction": 0.75
+                },
+                "extracted": {
+                    "quantity": 123,
+                    "quality": 0.73
+                }
+            },
+            "wood": {
+                "explored": {
+                    "quantity": 10301
+                },
+                "extracted": {
+                    "quantity": 2009
+                }
+            },
+            "electricity": {
+                "extracted": {
+                    "quantity": 430
+                }
+            }
+        }
+    },
+    "popular_ideas": {
+        "left-right": 2,
+        "freedom": -5
+    },
+    "autonomy": 25,
+    "": ""
+}

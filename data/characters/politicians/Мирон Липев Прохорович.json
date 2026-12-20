@@ -1,0 +1,62 @@
+{
+    "name": "Мирон Липев Прохорович",
+    "nickname": null,
+    "year": 41,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 4,
+        "freedom": -6
+    },
+    "money": 101000,
+    "party": "Дубовый престол",
+    "characteristics": [
+        "good_health",
+        "erudition",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 34,
+        "middle-aged": 44,
+        "elderly": 56,
+        "in_power": 49,
+        "poor": 34,
+        "rich": 59
+    },
+    "support": {
+        "media": 62,
+        "oligarchs": 62,
+        "military": 32,
+        "foreign": 18,
+        "religious": 42
+    },
+    "track": 10,
+    "mind": 119,
+    "old_age": 81,
+    "citizenship": [
+        "Берендейская Империя"
+    ],
+    "place_of_residence": [
+        "Дубравная область, Берендеево"
+    ],
+    "nationality": "берендей",
+    "location": "Дубравная область, Берендеево",
+    "political_hour": 120,
+    "reputation": 84,
+    "ambitions": 29,
+    "bio": "Родился в 2012 году (родной город — Берендеево).\nРаботал переводчиком и стал дипломатом.\nМинистр иностранных дел с 2042 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

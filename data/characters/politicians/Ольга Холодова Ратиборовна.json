@@ -1,0 +1,63 @@
+{
+    "name": "Ольга Холодова Ратиборовна",
+    "nickname": null,
+    "year": 64,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 3,
+        "freedom": -2
+    },
+    "money": 85000,
+    "party": "Княжья дружина",
+    "characteristics": [
+        "charisma",
+        "clever",
+        "vindictiveness",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 63,
+        "middle-aged": 76,
+        "elderly": 54,
+        "in_power": 68,
+        "poor": 42,
+        "rich": 65
+    },
+    "support": {
+        "media": 70,
+        "oligarchs": 72,
+        "military": 20,
+        "foreign": 24,
+        "religious": 39
+    },
+    "track": 6,
+    "mind": 123,
+    "old_age": 82,
+    "citizenship": [
+        "Алдарское Княжество"
+    ],
+    "place_of_residence": [
+        "Княжеская область, Алдар"
+    ],
+    "nationality": "алдоанец",
+    "location": "Княжеская область, Алдар",
+    "political_hour": 120,
+    "reputation": 73,
+    "ambitions": 49,
+    "bio": "Родилась в 1989 году (родной город — Алдар).\nОкончила экономический факультет и много лет вела бюджет.\nМинистр финансов с 2021 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

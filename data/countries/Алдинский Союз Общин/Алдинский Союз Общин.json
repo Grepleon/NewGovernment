@@ -1,0 +1,26 @@
+{
+  "name": "Алдинский Союз Общин",
+  "name_capital": "Алдинск",
+  "areas": [
+    "Общинная область"
+  ],
+  "officials": {
+    "ruler": "Добрыня Озёрин Мстиславович",
+    "ministry_of_finance": "Прохор Осинин Тихонович",
+    "ministry_of_internal_affairs": "Зорана Ветрина Олеговна",
+    "ministry_of_foreign_affairs": "Наталья Ловчева Добрыняовна",
+    "ministry_of_defence": "Мирон Желудов Лазаревич",
+    "ministry_of_social_policy": "Святогор Горнев Романович",
+    "ministry_of_justice": "Мирон Ястребев Прохорович",
+    "prime_minister": "Велена Пастухева Родионовна",
+    "head_of_cb": "Надежда Плотникева Фёдоровна"
+  },
+  "budget": 35000000,
+  "costs": {},
+  "color": "#96ffc8",
+  "falsifications": {
+    "ruler": 1.02,
+    "ruling_party": 1.01
+  },
+  "next_vote": "07:00 23.2.2055"
+}

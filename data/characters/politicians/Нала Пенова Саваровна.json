@@ -1,0 +1,63 @@
+{
+    "name": "Нала Пенова Саваровна",
+    "nickname": null,
+    "year": 46,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 0,
+        "freedom": 10
+    },
+    "money": 96000,
+    "party": "Прибрежная коалиция",
+    "characteristics": [
+        "caution",
+        "paranoia",
+        "generosity",
+        "vindictiveness"
+    ],
+    "popularity": {
+        "youth": 68,
+        "middle-aged": 62,
+        "elderly": 33,
+        "in_power": 47,
+        "poor": 65,
+        "rich": 55
+    },
+    "support": {
+        "media": 31,
+        "oligarchs": 54,
+        "military": 29,
+        "foreign": 40,
+        "religious": 10
+    },
+    "track": 5,
+    "mind": 106,
+    "old_age": 79,
+    "citizenship": [
+        "Фарийская Республика"
+    ],
+    "place_of_residence": [
+        "Западные острова, Порт-Фар"
+    ],
+    "nationality": "фариец",
+    "location": "Западные острова, Порт-Фар",
+    "political_hour": 60,
+    "reputation": 72,
+    "ambitions": 38,
+    "bio": "Родилась в 2007 году (родной город — Порт-Фар).\nКомандовала пограничной стражей.\nМинистр обороны с 2045 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

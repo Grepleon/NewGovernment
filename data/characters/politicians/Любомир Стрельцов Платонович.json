@@ -1,0 +1,63 @@
+{
+    "name": "Любомир Стрельцов Платонович",
+    "nickname": null,
+    "year": 48,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -5,
+        "freedom": -3
+    },
+    "money": 107000,
+    "party": "Союз трудящихся",
+    "characteristics": [
+        "good_health",
+        "clever",
+        "paranoia",
+        "erudition"
+    ],
+    "popularity": {
+        "youth": 58,
+        "middle-aged": 64,
+        "elderly": 63,
+        "in_power": 62,
+        "poor": 72,
+        "rich": 27
+    },
+    "support": {
+        "media": 55,
+        "oligarchs": 19,
+        "military": 56,
+        "foreign": 15,
+        "religious": 21
+    },
+    "track": 0,
+    "mind": 117,
+    "old_age": 83,
+    "citizenship": [
+        "Чернешская Федерация"
+    ],
+    "place_of_residence": [
+        "Черноводная область, Черноводск"
+    ],
+    "nationality": "чернешец",
+    "location": "Черноводная область, Черноводск",
+    "political_hour": 160,
+    "reputation": 63,
+    "ambitions": 28,
+    "bio": "Родился в 2005 году (родной город — Черноводск).\nКомандовал пограничной стражей.\nМинистр обороны с 2042 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

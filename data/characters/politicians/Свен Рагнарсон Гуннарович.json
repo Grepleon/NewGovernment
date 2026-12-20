@@ -1,0 +1,63 @@
+{
+    "name": "Свен Рагнарсон Гуннарович",
+    "nickname": null,
+    "year": 62,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": -2,
+        "freedom": 3
+    },
+    "money": 103000,
+    "party": null,
+    "characteristics": [
+        "generosity",
+        "paranoia",
+        "charisma",
+        "lisp_speech"
+    ],
+    "popularity": {
+        "youth": 82,
+        "middle-aged": 66,
+        "elderly": 42,
+        "in_power": 67,
+        "poor": 78,
+        "rich": 58
+    },
+    "support": {
+        "media": 47,
+        "oligarchs": 49,
+        "military": 7,
+        "foreign": 37,
+        "religious": 11
+    },
+    "track": 7,
+    "mind": 103,
+    "old_age": 81,
+    "citizenship": [
+        "Нордянский Союз"
+    ],
+    "place_of_residence": [
+        "Фьордовая область, Северный Фьорд"
+    ],
+    "nationality": "нордянин",
+    "location": "Фьордовая область, Северный Фьорд",
+    "political_hour": 60,
+    "reputation": 55,
+    "ambitions": 56,
+    "bio": "Родился в 1991 году (родной город — Северный Фьорд).\nБыл налоговым инспектором, затем стал экономическим советником.\nМинистр финансов с 2031 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}

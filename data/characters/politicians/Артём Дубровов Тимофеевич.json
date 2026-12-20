@@ -1,0 +1,62 @@
+{
+    "name": "Артём Дубровов Тимофеевич",
+    "nickname": null,
+    "year": 39,
+    "position": "minister",
+    "alive": true,
+    "at_large": true,
+    "political_compass": {
+        "left-right": 3,
+        "freedom": -6
+    },
+    "money": 85000,
+    "party": "Ханская орда",
+    "characteristics": [
+        "good_health",
+        "lisp_speech",
+        "clever"
+    ],
+    "popularity": {
+        "youth": 31,
+        "middle-aged": 62,
+        "elderly": 66,
+        "in_power": 66,
+        "poor": 52,
+        "rich": 50
+    },
+    "support": {
+        "media": 31,
+        "oligarchs": 66,
+        "military": 38,
+        "foreign": 2,
+        "religious": 43
+    },
+    "track": 0,
+    "mind": 112,
+    "old_age": 81,
+    "citizenship": [
+        "Алдавское Ханство"
+    ],
+    "place_of_residence": [
+        "Ханская область, Алдавск"
+    ],
+    "nationality": "алдоанец",
+    "location": "Ханская область, Алдавск",
+    "political_hour": 60,
+    "reputation": 77,
+    "ambitions": 59,
+    "bio": "Родился в 2014 году (родной город — Алдавск).\nБыл налоговым инспектором, затем стал экономическим советником.\nМинистр финансов с 2047 года.",
+    "participating": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "blocked": {
+        "ruler": false,
+        "governor": false,
+        "mayor": false,
+        "deputy": false
+    },
+    "local_popularity": {}
+}
