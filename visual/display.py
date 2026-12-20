@@ -1,4 +1,5 @@
 from tkinter import *
+import re
 import config
 
 class Display:
@@ -44,6 +45,12 @@ class Display:
         self.buttons_roots(self.root)
 
         self.tact = 0
+
+    @staticmethod
+    def _t(tag) -> str:
+        # Tk делит тег по пробелам на несколько тегов и воспринимает &, |, !, ^, ( ) как выражение.
+        # Поэтому «Малый Брод» нельзя использовать как тег: заменяем такие символы одним и тем же образом везде.
+        return re.sub(r"[\s&|!^()]", "_", str(tag))
 
     def buttons_roots(self, root):
         root.bind('<Button-1>', self.on_press)
@@ -164,7 +171,7 @@ class Display:
             self.canvas.create_rectangle(x1, y1, x2, y2, fill=color, outline=outline,
                                          tags=self.pref_tag + str(self.id_objects))
             return self.pref_tag + str(self.id_objects)
-        self.canvas.create_rectangle(x1, y1, x2, y2, fill=color, outline=outline, tags=str(tag))
+        self.canvas.create_rectangle(x1, y1, x2, y2, fill=color, outline=outline, tags=self._t(tag))
         return str(tag)
 
     def create_circle(self, x1, y1, x2, y2, color, outline, tag=None) -> int | str:
@@ -173,7 +180,7 @@ class Display:
             self.canvas.create_oval(x1, y1, x2, y2, fill=color, outline=outline,
                                     tags=self.pref_tag + str(self.id_objects))
             return self.pref_tag + str(self.id_objects)
-        self.canvas.create_oval(x1, y1, x2, y2, fill=color, outline=outline, tags=str(tag))
+        self.canvas.create_oval(x1, y1, x2, y2, fill=color, outline=outline, tags=self._t(tag))
         return str(tag)
 
     def create_line(self, x1, y1, x2, y2, color, tag=None) -> int | str:
@@ -182,7 +189,7 @@ class Display:
             self.canvas.create_line(x1, y1, x2, y2, fill=color,
                                     tags=self.pref_tag + str(self.id_objects))
             return self.pref_tag + str(self.id_objects)
-        self.canvas.create_line(x1, y1, x2, y2, fill=color, tags=str(tag))
+        self.canvas.create_line(x1, y1, x2, y2, fill=color, tags=self._t(tag))
         return str(tag)
 
     def create_text(self, x1, y1, text, color, tag=None) -> int | str:
@@ -191,7 +198,7 @@ class Display:
             self.canvas.create_text(x1, y1, text=text, fill=color,
                                     tags=self.pref_tag + str(self.id_objects), font=self.font)
             return self.pref_tag + str(self.id_objects)
-        self.canvas.create_text(x1, y1, text=text, fill=color, tags=str(tag), font=self.font)
+        self.canvas.create_text(x1, y1, text=text, fill=color, tags=self._t(tag), font=self.font)
         return str(tag)
 
     def create_image(self, x1, y1, path, tag=None) -> int | str:
@@ -204,7 +211,7 @@ class Display:
                                      tags=self.pref_tag + str(self.id_objects))
             return self.pref_tag + str(self.id_objects)
         self.canvas.create_image(x1, y1, anchor=NW, image=image,
-                                 tags=self.pref_tag + str(tag))
+                                 tags=self._t(self.pref_tag + str(tag)))
         return str(tag)
 
     def create_polygon(self, points, color, outline="black", tag=None):
@@ -213,7 +220,7 @@ class Display:
         if tag is None:
             self.id_objects += 1
             id_object = self.pref_tag + str(self.id_objects)
-        self.canvas.create_polygon(*coordinates, fill=color, outline=outline, tags=id_object)
+        self.canvas.create_polygon(*coordinates, fill=color, outline=outline, tags=self._t(id_object))
 
         return id_object
 
@@ -222,34 +229,34 @@ class Display:
         return self.pref_tag + str(self.id_objects)
 
     def delete(self, tag):
-        self.canvas.delete(str(tag))
+        self.canvas.delete(self._t(tag))
 
     def recolor(self, color, tag):
-        self.canvas.itemconfig(str(tag), fill=color)
+        self.canvas.itemconfig(self._t(tag), fill=color)
 
     def recolor_outline(self, color, tag):
-        self.canvas.itemconfig(str(tag), outline=color)
+        self.canvas.itemconfig(self._t(tag), outline=color)
 
     def rewrite_text(self, text, tag):
-        self.canvas.itemconfig(str(tag), text=text)
+        self.canvas.itemconfig(self._t(tag), text=text)
 
     def update_fun(self, fun, sec):
         self.canvas.after(sec, fun)
 
     def show(self, tag):
-        self.canvas.itemconfig(tag, state='normal')
+        self.canvas.itemconfig(self._t(tag), state='normal')
 
     def hide(self, tag):
-        self.canvas.itemconfig(tag, state='hidden')
+        self.canvas.itemconfig(self._t(tag), state='hidden')
 
     def move_to_coord(self, tag, new_x1, new_y1, new_x2, new_y2):
-        self.canvas.coords(tag, new_x1, new_y1, new_x2, new_y2)
+        self.canvas.coords(self._t(tag), new_x1, new_y1, new_x2, new_y2)
 
     def move_to_coord2(self, tag, new_x1, new_y1):
-        self.canvas.coords(tag, new_x1, new_y1)
+        self.canvas.coords(self._t(tag), new_x1, new_y1)
 
     def move(self, tag, dx, dy):
-        self.canvas.move(tag, dx, dy)
+        self.canvas.move(self._t(tag), dx, dy)
 
     def get_bbox(self, tag):
-        return self.canvas.bbox(tag)
+        return self.canvas.bbox(self._t(tag))
